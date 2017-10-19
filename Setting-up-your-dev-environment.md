@@ -2,3 +2,19 @@
     CDSS/setup.sh
 
 If the script outputs "Success!" you're ready to go.
+
+## Amazon AWS
+Use the lab credentials in LastPass (stanford.healthrex@gmail.com).
+On the EC2 dashboard, create a new instance (default to a free tier instance for simple uses).
+Create a new SSH keypair if necessary.
+
+    ssh -i path/to/private/ssh/key.pem ec2-user@xxx.xxx.xxx.xxx
+
+After successfully logging in...
+
+    sudo yum install git
+    mkdir ~/healthrex
+    git clone 
+
+    
+
