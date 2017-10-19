@@ -19,15 +19,9 @@ After successfully logging in...
     git clone https://github.com/HealthRex/CDSS.git
     cd ~/healthrex/CDSS
 
-    sudo -u postgres psql postgres
-    postgres=# \password postgres
-
-_Enter password..._
-
-    postgres=# \q
-
     ./setup.sh
 
+Edit /var/lib/pgsql/9.6/data/pg_hba.conf
 
     
 
