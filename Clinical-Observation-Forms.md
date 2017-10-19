@@ -8,8 +8,12 @@ In order for non-clinical students to observe in the hospital, they must meet ce
 
 3. Students must be trained in HIPAA. If you have not previously been trained in HIPAA at Stanford, please self-enroll in AXESS to complete it:  
 
-Log into AXESS with your SUNet ID and password.
-Select the STARS (TRAINING)
-Use Search Catalog to find the course by name HIPAA/Protecting Patient Privacy or number PRIV-0010.
+	Log into AXESS with your SUNet ID and password.
+	Select the STARS (TRAINING)
+	Use Search Catalog to find the course by name HIPAA/Protecting Patient Privacy or number PRIV-0010.
 
 4. Students must read the observer policies, then sign and return the required compliance attestation.
+
+Attachments:
+- [SHC Observer Clearance]("forms/SHC Visiting Observer Clearance.pdf" "SHC Observer Clearance")
+- [Observer Attestation Packet]("forms/BMI Observer Packet.pdf" "Observer Attestation Packet")
