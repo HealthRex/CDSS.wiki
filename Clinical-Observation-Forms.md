@@ -15,5 +15,5 @@ In order for non-clinical students to observe in the hospital, they must meet ce
 4. Students must read the observer policies, then sign and return the required compliance attestation.
 
 Attachments:
-- [SHC Observer Clearance]("forms/SHC Visiting Observer Clearance.pdf" "SHC Observer Clearance")
-- [Observer Attestation Packet]("forms/BMI Observer Packet.pdf" "Observer Attestation Packet")
+- [SHC Observer Clearance](forms/SHC Visiting Observer Clearance.pdf)
+- [Observer Attestation Packet](forms/BMI Observer Packet.pdf)
