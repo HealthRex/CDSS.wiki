@@ -17,6 +17,12 @@ After successfully logging in...
     cd ~/healthrex
     git clone https://github.com/HealthRex/CDSS.git
     cd ~/healthrex/CDSS
+
+    sudo -u postgres psql postgres
+    \password postgres
+    _Enter password..._
+    \q
+
     ./setup.sh
 
 
