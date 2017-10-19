@@ -19,9 +19,11 @@ After successfully logging in...
     cd ~/healthrex/CDSS
 
     sudo -u postgres psql postgres
-    \password postgres
-    _Enter password..._
-    \q
+    postgres=# \password postgres
+
+_Enter password..._
+
+    postgres=# \q
 
     ./setup.sh
 
