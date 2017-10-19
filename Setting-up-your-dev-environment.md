@@ -13,6 +13,7 @@ Create a new SSH keypair if necessary.
 After successfully logging in...
 
     sudo yum install git
+    sudo yum install emacs
     mkdir ~/healthrex
     cd ~/healthrex
     git clone https://github.com/HealthRex/CDSS.git
