@@ -14,7 +14,11 @@ After successfully logging in...
 
     sudo yum install git
     mkdir ~/healthrex
-    git clone 
+    cd ~/healthrex
+    git clone https://github.com/HealthRex/CDSS.git
+    cd ~/healthrex/CDSS
+    ./setup.sh
+
 
     
 
