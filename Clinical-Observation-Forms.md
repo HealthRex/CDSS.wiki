@@ -1,11 +1,16 @@
-If you would like to do some clinical observations (i.e., follow along with the medical team in the hospital or clinics, observe how and what they do), you primarily just need a medical center badge and get cleared through occupational health (verify up-to-date vaccinations and TB screening). Notes from prior BIOMEDIN 304 Clinical Experience Series
+If you would like to do some clinical observations (i.e., follow along with the medical team in the hospital or clinics, observe how and what they do), you primarily need a medical center badge and get cleared through occupational health (verify up-to-date vaccinations and TB screening).
+
 
 In order for non-clinical students to observe in the hospital, they must meet certain compliance criteria:
 
+- Contact the compliance department: visistingobserver@stanfordhealthcare.org
+
+It is apparently easier if you're already part of the School of Medicine, but still doable if not.
+
+Notes from BIOMEDIN 304 clinical experience series:
+
 1. Students must have a medical center badge.
-
 2. You must have a normal TB screening and up-to-date immunizations, cleared through the Occupational Health.
-
 3. Students must be trained in HIPAA. If you have not previously been trained in HIPAA at Stanford, please self-enroll in AXESS to complete it:  
 
 	Log into AXESS with your SUNet ID and password.
