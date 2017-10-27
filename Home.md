@@ -1,3 +1,5 @@
-Welcome to the CDSS wiki!
+Getting Started
 
-Test initial page
+- Github.com/HealthRex
+- HealthRex.Slack.com
+- Shared Calendar: stanford.healthrex@gmail.com 
