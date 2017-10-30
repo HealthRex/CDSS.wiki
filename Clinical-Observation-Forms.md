@@ -3,7 +3,7 @@ If you would like to do some clinical observations (i.e., follow along with the 
 
 In order for non-clinical students to observe in the hospital, they must meet certain compliance criteria:
 
-- Contact the compliance department: visistingobserver@stanfordhealthcare.org
+- Contact the compliance department: visitingobserver@stanfordhealthcare.org
 
 It is apparently easier if you're already part of the School of Medicine, but still doable if not.
 
