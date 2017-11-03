@@ -13,7 +13,7 @@ Use the following command to ssh into the EC2 instance.
 
     ssh -i path/to/private/ssh/key.pem ec2-user@xxx.xxx.xxx.xxx
 
-After successfully logging in...
+After successfully logging in, run the following commands:
 
     sudo yum install git
     sudo yum install emacs
@@ -22,9 +22,12 @@ After successfully logging in...
     git clone https://github.com/HealthRex/CDSS.git
     cd ~/healthrex/CDSS
 
+Now run the setup script to download required third-party libraries and initialize the database.
+
     ./setup.sh
 
-Edit /var/lib/pgsql/9.6/data/pg_hba.conf
+Recommended production database configuration: `Prod PostgreSQL DB Config` in LastPass.
+Recommended test database configuration: `Test PostgreSQL DB Config`.
 
-    
-
+If the production RDS instance is not running, you can initialize
+We have a shared RDS instance for querying the EHR database.
