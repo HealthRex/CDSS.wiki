@@ -39,3 +39,4 @@ To build and access this database:
 TODO(sbala): Explain the process for running schema definition, index creation, and data insertion scripts.
 
 # How do I query that?
+For examples of how to answer specific clinical research questions, see [STRIDE SQL Tutorial](https://github.com/HealthRex/CDSS/wiki/STRIDE-SQL-Tutorial)
