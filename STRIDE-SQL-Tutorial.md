@@ -116,9 +116,41 @@ The next level of the query does simple aggregations like previous queries, thou
 
 ## What percentage of patients who are admitted to the hospital for a heart attack pass away?
 
-First, we need to know which patients are admitted to the hospital for a heart attack.
+```
+SELECT 
+    SUM(CASE WHEN ami_codes > 0 AND death_codes = 0 THEN 1 ELSE 0 END) AS survivals, 
+    SUM(CASE WHEN ami_codes > 0 AND death_codes > 0 THEN 1 ELSE 0 END) AS mortalities 
+FROM 
+    (
+    SELECT 
+        patient_id, 
+        SUM(CASE WHEN description LIKE '%myocardial infarction%' THEN 1 ELSE 0 END) AS ami_codes, 
+        SUM(CASE WHEN description LIKE '%Death%' THEN 1 ELSE 0 END) AS death_codes 
+    FROM 
+        patient_item AS pi 
+    JOIN 
+        (
+        SELECT 
+            clinical_item_id, 
+            description 
+        FROM 
+            clinical_item 
+        WHERE 
+            (name LIKE '%410.9%' AND clinical_item_category_id = 2) OR 
+            (name LIKE '%Death')
+        ) AS cis 
+    ON 
+        pi.clinical_item_id = cis.clinical_item_id 
+    GROUP BY 
+        pi.patient_id
+    ) AS foo;
+```
 
-SELECT ci.clinical_item_id, ci.clinical_item_category_id FROM clinical_item AS ci JOIN (SELECT clinical_item_category_id FROM clinical_item_category WHERE description LIKE '%ADMIT%') AS admit_ids ON ci.clinical_item_category_id = admit_ids.clinical_item_category_id JOIN (SELECT clinical_item_id FROM clinical_item WHERE name LIKE `%410.9%') AS mi_ids ON ci.clinical_item_id = mi_ids.clinical_item_id;
+The two main tables in this query are `clinical_item`, which contains a list of possible clinical events that could happen in the clinic, and `patient_item`, which contains the list of clinical events that occurred with specific patients. We join the two based on `clinical_item_id` and look for patients who experienced at least one event of "admission with acute myocardial infarction" and either 0 or 1 death dates.
+
+The query includes a few magic numbers, including 410.9 (the ICD9 code for acute myocardial infarction) and 2 (the clinical item category for admit diagnoses).
+
+Note that this query will slightly overestimate the mortality rate, because patients who pass away months after their heart attack for unrelated reasons will still be counted as "mortalities" in this query.
 
 ## How do I export data from a query?
 
