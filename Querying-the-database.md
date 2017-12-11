@@ -1,6 +1,6 @@
 # STRIDE
 Much of our research is based on the Stanford Clinical Data Warehouse (aka STARR, formerly STRIDE).
-Our primary data source within STARR is [Epic "Clarity" database](https://www.med.upenn.edu/dac/epic-clarity-data-warehousing.html), based on Stanford hospital patients from 2008 onward.
+Our primary data source within STARR is [Epic "Clarity" database](https://www.med.upenn.edu/dac/epic-clarity-data-warehousing.html), from which STARR has provided us data for all Stanford hospital _inpatients_ from 2008 onward.
 For more information about the STARR data warehouse, see [this overview](https://med.stanford.edu/researchit/services/clinical-data-warehouse.html).
 
 # PostgreSQL
@@ -26,9 +26,15 @@ To access this database:
 3. Note the *Endpoint*, *Port*, *Username*, and *DB Name* configuration details.
 4. Under the "Instance Actions" dropdown, select "Start" to start the RDS instance (this will take a few minutes; the instance "Status" will change to "available" when complete).
 5. Use Postgres.app (Mac), pgAdmin (Windows), or `psql` (command-line) along with the above configuration details to connect to the RDS instance.
-6. After you are done using the RDS instance, return to the RDS instance and select "Stop" under the "Instance Actions" dropdown (do not create a snapshot).
+6. After you are done using the RDS instance, return to the RDS instance and select "Stop" under the "Instance Actions" dropdown (do not create a snapshot). We pay ~$1 per hour the database is running, so this is important =)
 
 ## Local (recommended)
+If you have at least 75 GB of free disk storage on your local computer, we recommend that you load the database locally (the database will be faster for you and there's less risk of breaking the cloud database).
 
+To build and access this database:
+1. Obtain access to the shared [STRIDE-Inpatient-2008-2014](https://stanfordmedicine.app.box.com/folder/2798256323) Box folder from Dr. Chen or Santhosh.
+2. Download the folder to your local hard drive.
+
+TODO(sbala): Explain the process for running schema definition, index creation, and data insertion scripts.
 
 # How do I query that?
