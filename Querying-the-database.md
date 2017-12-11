@@ -24,7 +24,7 @@ To access this database:
 1. Obtain the group Amazon credentials from Dr. Chen or Santhosh.
 2. In the [RDS dashboard](https://console.aws.amazon.com/rds/home?region=us-east-1#dbinstances:), highlight the `healthrex-db` instance and the "Configuration Details" tab below it.
 3. Note the *Endpoint*, *Port*, *Username*, and *DB Name* configuration details.
-4. Under the "Instance Actions" dropdown, select "Start" to start the RDS instance (this will take a few minutes).
+4. Under the "Instance Actions" dropdown, select "Start" to start the RDS instance (this will take a few minutes; the instance "Status" will change to "available" when complete).
 5. Use Postgres.app (Mac), pgAdmin (Windows), or `psql` (command-line) along with the above configuration details to connect to the RDS instance.
 6. After you are done using the RDS instance, return to the RDS instance and select "Stop" under the "Instance Actions" dropdown (do not create a snapshot).
 
