@@ -7,8 +7,8 @@ In particular, this tutorial will focus on the following:
 1. How do I figure out what's even *in* the database?
 2. How do I answer questions about change over time? 
 3. How do I compare across patient populations?
-4. How do I connect physician decisions to patient conditions?
-5. 
+4. How do I connect patient conditions to physician decisions?
+5. How do I connect physician decisions to patient outcomes?
 
 # Questions
 
@@ -28,16 +28,100 @@ This command will list the column name, column type, and any indices/constraints
 
 ## How many unique patients are there in the database?
 
-`SELECT COUNT(DISTINCT pat_id) FROM stride_patient;`
+```
+SELECT 
+    COUNT(DISTINCT pat_id) 
+FROM 
+    stride_patient;
+```
 
 Note the use of the `DISTINCT` qualifier in this command, which ensures we don't double-count if the same `pat_id` is listed in two separate records within this table.
 
-## How many patients were admitted 
+## What is the patient demographic breakdown?
+```
+SELECT 
+    SUM(CASE WHEN gender = 'MALE' THEN 1 ELSE 0 END) AS males,
+    SUM(CASE WHEN gender = 'FEMALE' THEN 1 ELSE 0 END) AS females
+    SUM(CASE WHEN race LIKE '%WHITE%' THEN 1 ELSE 0 END) AS whites,
+    SUM(CASE WHEN race LIKE '%ASIAN%' THEN 1 ELSE 0 END) AS asians,
+    SUM(CASE WHEN race LIKE '% HISPANIC%' THEN 1 ELSE 0 END) AS hispanics,
+    SUM(CASE WHEN race LIKE '%BLACK%' THEN 1 ELSE 0 END) AS blacks,
+    SUM(CASE WHEN race LIKE '%PACIFIC ISLANDER%' THEN 1 ELSE 0 END) AS pacific_islanders,
+    SUM(CASE WHEN race LIKE '%OTHER%' THEN 1 ELSE 0 END) AS race_others,
+    SUM(CASE WHEN race LIKE '%UNKNOWN%' THEN 1 ELSE 0 END) AS race_unknowns,
+FROM
+    stride_patient;
+```
 
-## How often do patients 
+The `SUM(CASE...END)` idiom is extremely helpful for succinctly transforming tables. In particular, it is useful for taking a single variable (`gender`) and transforming it into multiple variables (`males` and `females`).
+
+Note the difference in the string comparison for `gender` vs. `race`. In particular, there are only two possible values in the database for `gender`, but there are multiple possible values for `race` which might be of interest in identifying Asians. In particular, the regular expression '%ASIAN%' captures each of the following possible values: `ASIAN, HISPANIC`, `ASIAN, NON-HISPANIC`, `ASIAN`, and `ASIAN - HISTORICAL CONV`.
+
+Also, note the fact that there's an explicit value in the database for individuals whose race is `UNKNOWN`, a simple demonstration of the limitations in patient data collection.
+
+## How have patient demographics changed over time?
+```
+SELECT 
+    COUNT(DISTINCT patient_id) AS num_patients,
+    SUM(male) AS num_males,
+    SUM(female) AS num_females,
+    SUM(white) AS num_white,
+    SUM(asian) AS num_asian,
+    SUM(hispanic) AS num_hispanic,
+    SUM(black) AS num_black,
+    SUM(pacific_islander) AS num_pacific_islander,
+    SUM(other) AS num_other,
+    SUM(unknown) AS num_unknown,
+    SUM(CASE WHEN admit_year - birth_year <= 5 THEN 1 ELSE 0 END) AS num_lt_5,
+    SUM(CASE WHEN admit_year - birth_year > 5 AND admit_year - birth_year <= 17 THEN 1 ELSE 0 END) AS num_5_17,
+    SUM(CASE WHEN admit_year - birth_year > 17 AND admit_year - birth_year <= 24 THEN 1 ELSE 0 END) AS num_18_24,
+    SUM(CASE WHEN admit_year - birth_year > 24 AND admit_year - birth_year <= 34 THEN 1 ELSE 0 END) AS num_25_34,
+    SUM(CASE WHEN admit_year - birth_year > 34 AND admit_year - birth_year <= 54 THEN 1 ELSE 0 END) AS num_35_54,
+    SUM(CASE WHEN admit_year - birth_year > 54 AND admit_year - birth_year <= 64 THEN 1 ELSE 0 END) AS num_55_64,
+    SUM(CASE WHEN admit_year - birth_year > 64 AND admit_year - birth_year <= 80 THEN 1 ELSE 0 END) AS num_65_80,
+    SUM(CASE WHEN admit_year - birth_year > 80 THEN 1 ELSE 0 END) AS num_gt_80
+FROM
+    (
+    SELECT
+        p.pat_id AS patient_id,
+        CAST(EXTRACT(YEAR FROM dl.noted_date) AS INT) AS admit_year,
+        CASE WHEN p.gender = 'MALE' THEN 1 ELSE 0 END AS male,
+        CASE WHEN p.gender = 'FEMALE' THEN 1 ELSE 0 END AS female,
+        CASE WHEN p.race LIKE '%WHITE%' THEN 1 ELSE 0 END AS white,
+        CASE WHEN p.race LIKE '%ASIAN%' THEN 1 ELSE 0 END AS asian,
+        CASE WHEN p.race LIKE '% HISPANIC%' THEN 1 ELSE 0 END AS hispanic,
+        CASE WHEN p.race LIKE '%BLACK%' THEN 1 ELSE 0 END AS black,
+        CASE WHEN p.race LIKE '%PACIFIC ISLANDER%' THEN 1 ELSE 0 END AS pacific_islander,
+        CASE WHEN p.race LIKE '%OTHER%' THEN 1 ELSE 0 END AS other,
+        CASE WHEN p.race LIKE '%UNKNOWN%' THEN 1 ELSE 0 END AS unknown,
+        p.birth_year AS birth_year
+    FROM
+        stride_dx_list AS 
+    JOIN
+        stride_patient AS 
+    ON
+        dl.pat_id = p.pat_id
+    WHERE
+        data_source = 'ADMIT_DX'
+) patient_diagnoses
+```
+
+Note how much longer this query is than the last =) The clinical research question is not much more complex than the question before it, but the query is significantly more difficult to read and write. Let's break down a few of the more interesting elements.
+
+First, as soon as we introduce the notion of time, we need to be more specific about how we define that time. Are we aggregating and comparing over days? Weeks? Months? Years? Also, how do we assign each patient to a specific time point? Do we base it off the time they first arrived at the hospital? The time they were admitted? Their first encounter with a doctor? Let's decide to aggregate by year, based on time of inpatient admission.
+
+The original table we were querying (`stride_patient`) only contains demographic information about the patient, without any information about their care. To answer our question, we must combine data from `stride_patient` with `stride_dx_list` using a `JOIN`. The resulting intermediate table (`patient_diagnoses`) contains both demographic and `admit_year` data.
+
+The next level of the query does simple aggregations like previous queries, though note the additional complexity in translating the continuous variable birth_year into a discrete age bracket.
+
+## What percentage of patients who are admitted to the hospital for a heart attack pass away?
+
+First, we need to know which patients are admitted to the hospital for a heart attack.
+
+SELECT ci.clinical_item_id, ci.clinical_item_category_id FROM clinical_item AS ci JOIN (SELECT clinical_item_category_id FROM clinical_item_category WHERE description LIKE '%ADMIT%') AS admit_ids ON ci.clinical_item_category_id = admit_ids.clinical_item_category_id JOIN (SELECT clinical_item_id FROM clinical_item WHERE name LIKE `%410.9%') AS mi_ids ON ci.clinical_item_id = mi_ids.clinical_item_id;
 
 ## How do I export data from a query?
 
 `\COPY (SELECT COUNT(DISTINCT pat_id) FROM stride_patient) TO '/local/path/to/destination/file.csv' WITH CSV`
 
-Replace `SELECT...stride_patient` with the query of interest to export any data to local CSV.
+Replace `SELECT...stride_patient` with the query of interest to export any data to local CSV. Note the absence of a trailing semicolon.
