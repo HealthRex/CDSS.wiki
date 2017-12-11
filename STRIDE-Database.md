@@ -11,6 +11,7 @@ For our purposes, PostgreSQL is mostly identical to MySQL or vanilla SQL.
 If you are not familiar with SQL, please refer to the following resources.
 * **Free online SQL courses:** [Codecademy](https://www.codecademy.com/learn/learn-sql), [Khan Academy](https://www.khanacademy.org/computing/computer-programming/sql), and [w3schools](https://www.w3schools.com/sql/default.asp)
 * **SQL syntax reference:** [w3schools](https://www.w3schools.com/sql/sql_quickref.asp)
+* **psql command-line tool reference:** [PostgreSQL](https://www.postgresql.org/docs/current/static/app-psql.html)
 
 # Accessing the database
 Before attempting to access the database, please ensure you have completed the required [data usage training and agreements](https://github.com/HealthRex/CDSS/wiki/Data-usage-training-and-agreements).
