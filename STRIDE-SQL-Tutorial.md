@@ -10,6 +10,34 @@ In particular, this tutorial will focus on the following:
 4. How do I connect physician decisions to patient conditions?
 5. 
 
-# How many unique patients were admitted in November 2012?
+# Questions
 
-# How has 
+For each of the answers below, anything with the prefix `psql=>` is a `psql` [meta-command](https://www.postgresql.org/docs/current/static/app-psql.html).
+
+## What tables exist in the database?
+
+`psql=> \d`
+
+This command will list all tables in the database.
+
+## What's the schema for table `stride_patient`?
+
+`psql=> \d stride_patient`
+
+This command will list the column name, column type, and any indices/constraints on the table.
+
+## How many unique patients are there in the database?
+
+`SELECT COUNT(DISTINCT pat_id) FROM stride_patient;`
+
+Note the use of the `DISTINCT` qualifier in this command, which ensures we don't double-count if the same `pat_id` is listed in two separate records within this table.
+
+## How many patients were admitted 
+
+## How often do patients 
+
+## How do I export data from a query?
+
+`\COPY (SELECT COUNT(DISTINCT pat_id) FROM stride_patient) TO '/local/path/to/destination/file.csv' WITH CSV`
+
+Replace `SELECT...stride_patient` with the query of interest to export any data to local CSV.
