@@ -1,4 +1,4 @@
-# Purpose
+## Purpose
 One of the main challenges in working with a clinical database is translating a clinical research question into the SQL query/queries necessary to address it. Doing so requires you to build familiarity with clinical nomenclature, SQL syntax, database schema, data collection limitations, etc.
 
 This tutorial is *not* meant to provide a comprehensive overview of any of those things. Instead, it simply walks through a sequence of increasingly complex questions to demonstrate techniques for figuring out how to answer them.
@@ -10,23 +10,23 @@ In particular, this tutorial will focus on the following:
 4. How do I connect patient conditions to physician decisions?
 5. How do I connect physician decisions to patient outcomes?
 
-# Questions
+## Questions
 
 For each of the answers below, anything with the prefix `psql=>` is a `psql` [meta-command](https://www.postgresql.org/docs/current/static/app-psql.html).
 
-## What tables exist in the database?
+### What tables exist in the database?
 
 `psql=> \d`
 
 This command will list all tables in the database.
 
-## What's the schema for table `stride_patient`?
+### What's the schema for table `stride_patient`?
 
 `psql=> \d stride_patient`
 
 This command will list the column name, column type, and any indices/constraints on the table.
 
-## How many unique patients are there in the database?
+### How many unique patients are there in the database?
 
 ```
 SELECT 
@@ -37,7 +37,7 @@ FROM
 
 Note the use of the `DISTINCT` qualifier in this command, which ensures we don't double-count if the same `pat_id` is listed in two separate records within this table.
 
-## What is the patient demographic breakdown?
+### What is the patient demographic breakdown?
 ```
 SELECT 
     SUM(CASE WHEN gender = 'MALE' THEN 1 ELSE 0 END) AS males,
@@ -59,7 +59,7 @@ Note the difference in the string comparison for `gender` vs. `race`. In particu
 
 Also, note the fact that there's an explicit value in the database for individuals whose race is `UNKNOWN`, a simple demonstration of the limitations in patient data collection.
 
-## How have patient demographics changed over time?
+### How have patient demographics changed over time?
 ```
 SELECT 
     COUNT(DISTINCT patient_id) AS num_patients,
@@ -152,7 +152,7 @@ The query includes a few magic numbers, including 410.9 (the ICD9 code for acute
 
 Note that this query will slightly overestimate the mortality rate, because patients who pass away months after their heart attack for unrelated reasons will still be counted as "mortalities" in this query.
 
-## How do I export data from a query?
+### How do I export data from a query?
 
 `\COPY (SELECT COUNT(DISTINCT pat_id) FROM stride_patient) TO '/local/path/to/destination/file.csv' WITH CSV`
 
