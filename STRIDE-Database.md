@@ -1,9 +1,9 @@
-# STRIDE
+## STRIDE
 Much of our research is based on the Stanford Clinical Data Warehouse (aka STARR, formerly STRIDE).
 Our primary data source within STARR is [Epic "Clarity" database](https://www.med.upenn.edu/dac/epic-clarity-data-warehousing.html), from which STARR has provided us data for all Stanford hospital _inpatients_ from 2008 onward.
 For more information about the STARR data warehouse, see [this overview](https://med.stanford.edu/researchit/services/clinical-data-warehouse.html).
 
-# PostgreSQL
+## PostgreSQL
 STARR delivers the data to us as compressed `.csv` files.
 We have extracted and loaded the data from these files into a [PostgreSQL](https://www.postgresql.org/about/) database.
 For our purposes, PostgreSQL is mostly identical to MySQL or vanilla SQL.
@@ -13,12 +13,12 @@ If you are not familiar with SQL, please refer to the following resources.
 * **SQL syntax reference:** [w3schools](https://www.w3schools.com/sql/sql_quickref.asp)
 * **psql command-line tool reference:** [PostgreSQL](https://www.postgresql.org/docs/current/static/app-psql.html)
 
-# Accessing the database
+## Accessing the database
 Before attempting to access the database, please ensure you have completed the required [data usage training and agreements](https://github.com/HealthRex/CDSS/wiki/Data-usage-training-and-agreements).
 
 There are two ways to access the data: (a) cloud storage or (b) local storage.
 
-## Cloud
+### Cloud
 For convenience, we have hosted a copy of the database in the cloud using [Amazon Relational Database Service (RDS)](https://aws.amazon.com/rds/).
 
 To access this database:
@@ -29,7 +29,7 @@ To access this database:
 5. Use Postgres.app (Mac), pgAdmin (Windows), or `psql` (command-line) along with the above configuration details to connect to the RDS instance.
 6. After you are done using the RDS instance, return to the RDS instance and select "Stop" under the "Instance Actions" dropdown (do not create a snapshot). We pay ~$1 per hour the database is running, so this is important =)
 
-## Local (recommended)
+### Local (recommended)
 If you have at least 75 GB of free disk storage on your local computer, we recommend that you load the database locally (the database will be faster for you and there's less risk of breaking the cloud database).
 
 To build and access this database:
@@ -38,5 +38,5 @@ To build and access this database:
 
 TODO(sbala): Explain the process for running schema definition, index creation, and data insertion scripts.
 
-# How do I query that?
+## How do I query that?
 For examples of how to answer specific clinical research questions, see [STRIDE SQL Tutorial](https://github.com/HealthRex/CDSS/wiki/STRIDE-SQL-Tutorial).
