@@ -24,7 +24,7 @@ This command will list all tables in the database.
 
 `psql=> \d stride_patient`
 
-This command will list the column name, column type, and any indices/constraints on the table.
+This command lists the column name, column type, and any indices/constraints on the table.
 
 ### How many unique patients are there in the database?
 
@@ -36,6 +36,10 @@ FROM
 ```
 
 Note the use of the `DISTINCT` qualifier in this command, which ensures we don't double-count if the same `pat_id` is listed in two separate records within this table.
+
+### What is the most common admission diagnosis?
+
+### How long does it take to get results from a standard metabolic panel?
 
 ### What is the patient demographic breakdown?
 ```
@@ -114,7 +118,7 @@ The original table we were querying (`stride_patient`) only contains demographic
 
 The next level of the query does simple aggregations like previous queries, though note the additional complexity in translating the continuous variable birth_year into a discrete age bracket.
 
-## What percentage of patients who are admitted to the hospital for a heart attack pass away?
+### What percentage of patients who are admitted to the hospital for a heart attack pass away?
 
 ```
 SELECT 
