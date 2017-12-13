@@ -238,7 +238,7 @@ ORDER BY
 
 The original table we were querying (`stride_patient`) only contains demographic information about the patient, without any information about their care. To answer our question, we must combine data from `stride_patient` with `stride_dx_list` using a `JOIN`. The resulting intermediate table (`patient_diagnoses`) contains both demographic and `admit_year` data.
 
-The next level of the query does simple aggregations like previous queries, though note the additional complexity in translating the continuous variable birth_year into a discrete age bracket.
+The next level of the query does simple aggregations like previous queries, though note the additional complexity in translating the continuous variable `birth_year` into a discrete age bracket.
 
 This simple change over time analysis illustrates that we probably don't have all the data for 2009 and 2014.
 
