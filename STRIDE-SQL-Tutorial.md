@@ -171,21 +171,20 @@ To ensure we're only counting admit diagnoses, we must filter for `clinical_item
 
 To get the top 10 admit diagnoses, we ask `psql` to `ORDER BY num_patients DESC` and only return the top 10 rows.
 
-### How long does it take to get results from a standard metabolic panel?
-
-
 
 ### How have patient demographics changed over time?
+**Query**
 ```
 SELECT 
+    admit_year,
     COUNT(DISTINCT patient_id) AS num_patients,
     SUM(male) AS num_males,
     SUM(female) AS num_females,
-    SUM(white) AS num_white,
     SUM(asian) AS num_asian,
-    SUM(hispanic) AS num_hispanic,
     SUM(black) AS num_black,
+    SUM(hispanic) AS num_hispanic,
     SUM(pacific_islander) AS num_pacific_islander,
+    SUM(white) AS num_white,
     SUM(other) AS num_other,
     SUM(unknown) AS num_unknown,
     SUM(CASE WHEN admit_year - birth_year <= 5 THEN 1 ELSE 0 END) AS num_lt_5,
@@ -203,28 +202,43 @@ FROM
         CAST(EXTRACT(YEAR FROM dl.noted_date) AS INT) AS admit_year,
         CASE WHEN p.gender = 'MALE' THEN 1 ELSE 0 END AS male,
         CASE WHEN p.gender = 'FEMALE' THEN 1 ELSE 0 END AS female,
-        CASE WHEN p.race LIKE '%WHITE%' THEN 1 ELSE 0 END AS white,
         CASE WHEN p.race LIKE '%ASIAN%' THEN 1 ELSE 0 END AS asian,
-        CASE WHEN p.race LIKE '% HISPANIC%' THEN 1 ELSE 0 END AS hispanic,
         CASE WHEN p.race LIKE '%BLACK%' THEN 1 ELSE 0 END AS black,
+        CASE WHEN p.race LIKE '% HISPANIC%' THEN 1 ELSE 0 END AS hispanic,
         CASE WHEN p.race LIKE '%PACIFIC ISLANDER%' THEN 1 ELSE 0 END AS pacific_islander,
+        CASE WHEN p.race LIKE '%WHITE%' THEN 1 ELSE 0 END AS white,
         CASE WHEN p.race LIKE '%OTHER%' THEN 1 ELSE 0 END AS other,
         CASE WHEN p.race LIKE '%UNKNOWN%' THEN 1 ELSE 0 END AS unknown,
         p.birth_year AS birth_year
     FROM
-        stride_dx_list AS 
+        stride_dx_list AS dl
     JOIN
-        stride_patient AS 
+        stride_patient AS p
     ON
         dl.pat_id = p.pat_id
     WHERE
         data_source = 'ADMIT_DX'
 ) patient_diagnoses
+GROUP BY
+    admit_year
+ORDER BY
+    admit_year;
 ```
 
-Note how much longer this query is than the last =) The clinical research question is not much more complex than the question before it, but the query is significantly more difficult to read and write. Let's break down a few of the more interesting elements.
+**Output**
+```
+admit_year | num_patients | num_males | num_females | num_asian | num_black | num_hispanic | num_pacific_islander | num_white | num_other | num_unknown | num_lt_5 | num_5_17 | num_18_24 | num_25_34 | num_35_54 | num_55_64 | num_65_80 | num_gt_80 
+------------+--------------+-----------+-------------+-----------+-----------+--------------+----------------------+-----------+-----------+-------------+----------+----------+-----------+-----------+-----------+-----------+-----------+-----------
+       2009 |         6855 |      4128 |        4312 |      1006 |       435 |            8 |                  107 |      5351 |      1422 |         174 |        1 |       22 |       410 |       734 |      2423 |      1780 |      2025 |      1045
+       2010 |        18208 |     11925 |       12490 |      2804 |      1327 |            4 |                  397 |     15710 |      4223 |         177 |        0 |       85 |      1192 |      1971 |      6860 |      4939 |      6185 |      3183
+       2011 |        18805 |     12186 |       12941 |      2824 |      1329 |            1 |                  378 |     16082 |      4512 |         205 |        0 |       90 |      1198 |      1993 |      6618 |      5255 |      6729 |      3245
+       2012 |        19033 |     12523 |       12703 |      3055 |      1255 |            1 |                  336 |     15685 |      4800 |         255 |        0 |       75 |      1180 |      2095 |      6503 |      5232 |      6956 |      3186
+       2013 |        19245 |     12764 |       12683 |      3034 |      1305 |            0 |                  375 |     15206 |      5317 |         365 |        0 |       69 |      1129 |      2076 |      6680 |      5241 |      7166 |      3087
+       2014 |          978 |       454 |         551 |       121 |        33 |            0 |                   12 |       634 |       197 |           9 |        0 |        3 |        36 |        74 |       268 |       202 |       317 |       105
 
-First, as soon as we introduce the notion of time, we need to be more specific about how we define that time. Are we aggregating and comparing over days? Weeks? Months? Years? Also, how do we assign each patient to a specific time point? Do we base it off the time they first arrived at the hospital? The time they were admitted? Their first encounter with a doctor? Let's decide to aggregate by year, based on time of inpatient admission.
+```
+
+**Notes**
 
 The original table we were querying (`stride_patient`) only contains demographic information about the patient, without any information about their care. To answer our question, we must combine data from `stride_patient` with `stride_dx_list` using a `JOIN`. The resulting intermediate table (`patient_diagnoses`) contains both demographic and `admit_year` data.
 
