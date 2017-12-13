@@ -13,7 +13,7 @@ In particular, this tutorial will focus on the following:
 ## Tutorial
 
 1. [What tables exist in the database?](https://github.com/HealthRex/CDSS/wiki/STRIDE-SQL-Tutorial#what-tables-exist-in-the-database)
-2. [What's the schema for the table `stride_patient`?]
+2. [What's the schema for the table `stride_patient`?](https://github.com/HealthRex/CDSS/wiki/STRIDE-SQL-Tutorial#whats-the-schema-for-the-table-stride_patient)
 3. [How many unique patients are there in the database?]
 4. [What is the patient demographic breakdown?]
 5. [What were the 10 most common admission diagnoses in 2012?]
