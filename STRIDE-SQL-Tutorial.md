@@ -1,5 +1,5 @@
 ## Purpose
-One of the main challenges in working with a clinical database is translating a clinical research question into the SQL query/queries necessary to address it. Doing so requires you to build familiarity with clinical nomenclature, SQL syntax, database schema, data collection limitations, etc.
+One of the main challenges in working with a clinical database is translating a clinical research question into the structured data query/queries necessary to address it. Doing so requires you to build familiarity with clinical nomenclature, SQL syntax, database schema, data collection limitations, etc.
 
 This tutorial is *not* meant to provide a comprehensive overview of any of those things. Instead, it simply walks through a sequence of increasingly complex questions to demonstrate techniques for figuring out how to answer them.
 
@@ -12,22 +12,54 @@ In particular, this tutorial will focus on the following:
 
 ## Questions
 
-For each of the answers below, anything with the prefix `psql=>` is a `psql` [meta-command](https://www.postgresql.org/docs/current/static/app-psql.html).
-
 ### What tables exist in the database?
 
-`psql=> \d`
+**Query**
+```
+psql=> \d
+```
 
-This command will list all tables in the database.
+**Output**
+```
+                                     List of relations
+ Schema |                              Name                               |   Type   |  Owner  
+--------+-----------------------------------------------------------------+----------+---------
+ public | backup_link_patient_item                                        | table    | jonc101
+ public | backup_link_patient_item_backup_link_patient_item_id_seq        | sequence | jonc101
+ public | clinical_item                                                   | table    | jonc101
+ public | clinical_item_association                                       | table    | jonc101
+ public | clinical_item_association_clinical_item_association_id_seq      | sequence | jonc101
+ public | clinical_item_category                                          | table    | jonc101
+ public | clinical_item_category_clinical_item_category_id_seq            | sequence | jonc101
+ public | clinical_item_clinical_item_id_seq                              | sequence | jonc101
+ public | clinical_item_link                                              | table    | jonc101
+ public | clinical_item_link_clinical_item_link_id_seq                    | sequence | jonc101
+:
+```
 
-### What's the schema for table `stride_patient`?
+**Notes**
 
-`psql=> \d stride_patient`
+In addition to executing SQL commands, `psql` can execute a number of [meta-commands](https://www.postgresql.org/docs/current/static/app-psql.html), the most important of which are `\d` (**d**escribe the database) and `\q' (**q**uit the `psql` shell).
+
+For the rest of this tutorial, queries with the prefix `psql=>` are actually meta-commands executed via the `psql` shell. A trailing `:` in the output indicates there are more lines (we'll only show the first 10).
+
+### What's the schema for the table `stride_patient`?
+
+**Query**
+```
+psql=> \d stride_patient
+```
+
+Output:
+```
+ 
+```
 
 This command lists the column name, column type, and any indices/constraints on the table.
 
 ### How many unique patients are there in the database?
 
+Query:
 ```
 SELECT 
     COUNT(DISTINCT pat_id) 
@@ -35,11 +67,11 @@ FROM
     stride_patient;
 ```
 
+Output:
+```
+```
+
 Note the use of the `DISTINCT` qualifier in this command, which ensures we don't double-count if the same `pat_id` is listed in two separate records within this table.
-
-### What is the most common admission diagnosis?
-
-### How long does it take to get results from a standard metabolic panel?
 
 ### What is the patient demographic breakdown?
 ```
@@ -57,11 +89,40 @@ FROM
     stride_patient;
 ```
 
+Output:
+```
+```
+
 The `SUM(CASE...END)` idiom is extremely helpful for succinctly transforming tables. In particular, it is useful for taking a single variable (`gender`) and transforming it into multiple variables (`males` and `females`).
 
 Note the difference in the string comparison for `gender` vs. `race`. In particular, there are only two possible values in the database for `gender`, but there are multiple possible values for `race` which might be of interest in identifying Asians. In particular, the regular expression '%ASIAN%' captures each of the following possible values: `ASIAN, HISPANIC`, `ASIAN, NON-HISPANIC`, `ASIAN`, and `ASIAN - HISTORICAL CONV`.
 
 Also, note the fact that there's an explicit value in the database for individuals whose race is `UNKNOWN`, a simple demonstration of the limitations in patient data collection.
+
+### What are the 10 most common admission diagnoses?
+Query:
+```
+SELECT
+    
+FROM
+    patient_item as pi
+JOIN
+    clinical_item AS ci
+ON
+    pi.clinical_item_id = ci.clinical_item_id
+
+```
+
+Output:
+
+
+Note the JOIN
+
+Note th
+
+### How long does it take to get results from a standard metabolic panel?
+
+
 
 ### How have patient demographics changed over time?
 ```
