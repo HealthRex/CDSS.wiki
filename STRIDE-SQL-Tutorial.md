@@ -17,8 +17,8 @@ In particular, this tutorial will focus on the following:
 3. [How many unique patients are there in the database?](https://github.com/HealthRex/CDSS/wiki/STRIDE-SQL-Tutorial#how-many-unique-patients-are-there-in-the-database)
 4. [What is the patient demographic breakdown?](https://github.com/HealthRex/CDSS/wiki/STRIDE-SQL-Tutorial#what-is-the-patient-demographic-breakdown)
 5. [What were the 10 most common admission diagnoses in 2012?](https://github.com/HealthRex/CDSS/wiki/STRIDE-SQL-Tutorial#what-were-the-10-most-common-admission-diagnoses-in-2012)
-6. [How have patient demographics changed over time?]
-7. [What percentage of patients who are admitted to the hospital for a heart attack pass away?]
+6. [How have patient demographics changed over time?](
+7. [What percentage of patients who are admitted to the hospital for a heart attack pass away?](https://github.com/HealthRex/CDSS/wiki/STRIDE-SQL-Tutorial#what-percentage-of-patients-who-are-admitted-to-the-hospital-for-a-heart-attack-pass-away)
 8. [How do I export data from a query?]
 
 ### What tables exist in the database?
