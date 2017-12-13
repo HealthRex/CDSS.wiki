@@ -10,7 +10,16 @@ In particular, this tutorial will focus on the following:
 4. How do I connect patient conditions to physician decisions?
 5. How do I connect physician decisions to patient outcomes?
 
-## Questions
+## Tutorial
+
+1. [What tables exist in the database?](https://github.com/HealthRex/CDSS/wiki/STRIDE-SQL-Tutorial#what-tables-exist-in-the-database)
+2. [What's the schema for the table `stride_patient`?]
+3. [How many unique patients are there in the database?]
+4. [What is the patient demographic breakdown?]
+5. [What were the 10 most common admission diagnoses in 2012?]
+6. [How have patient demographics changed over time?]
+7. [What percentage of patients who are admitted to the hospital for a heart attack pass away?]
+8. [How do I export data from a query?]
 
 ### What tables exist in the database?
 
