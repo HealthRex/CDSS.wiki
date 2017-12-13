@@ -223,7 +223,9 @@ FROM
     ON
         dl.pat_id = p.pat_id
     WHERE
-        data_source = 'ADMIT_DX'
+        data_source = 'ADMIT_DX' AND
+        admit_year != 2009 AND
+        admit_year != 2014
 ) patient_diagnoses
 GROUP BY
     admit_year
@@ -235,12 +237,10 @@ ORDER BY
 ```
  admit_year | num_patients | num_males | num_females | num_asian | num_black | num_pacific_islander | num_white | num_other | num_unknown | num_5_17 | num_18_24 | num_25_34 | num_35_54 | num_55_64 | num_65_80 | num_gt_80 
 ------------+--------------+-----------+-------------+-----------+-----------+----------------------+-----------+-----------+-------------+----------+-----------+-----------+-----------+-----------+-----------+-----------
-       2009 |         6855 |      4128 |        4312 |      1006 |       435 |                  107 |      5351 |      1422 |         174 |       22 |       410 |       734 |      2423 |      1780 |      2025 |      1045
        2010 |        18208 |     11925 |       12490 |      2804 |      1327 |                  397 |     15710 |      4223 |         177 |       85 |      1192 |      1971 |      6860 |      4939 |      6185 |      3183
        2011 |        18805 |     12186 |       12941 |      2824 |      1329 |                  378 |     16082 |      4512 |         205 |       90 |      1198 |      1993 |      6618 |      5255 |      6729 |      3245
        2012 |        19033 |     12523 |       12703 |      3055 |      1255 |                  336 |     15685 |      4800 |         255 |       75 |      1180 |      2095 |      6503 |      5232 |      6956 |      3186
        2013 |        19245 |     12764 |       12683 |      3034 |      1305 |                  375 |     15206 |      5317 |         365 |       69 |      1129 |      2076 |      6680 |      5241 |      7166 |      3087
-       2014 |          978 |       454 |         551 |       121 |        33 |                   12 |       634 |       197 |           9 |        3 |        36 |        74 |       268 |       202 |       317 |       105
 ```
 
 **Notes**
@@ -249,7 +249,7 @@ The original table we were querying (`stride_patient`) only contains demographic
 
 The next level of the query does simple aggregations like previous queries, though note the additional complexity in translating the continuous variable `birth_year` into a discrete age bracket.
 
-This simple change over time analysis illustrates that we probably don't have all the data for 2009 and 2014.
+We omitted the data from 2009 and 2014 because we lack a full year's worth of data for those years.
 
 ### What percentage of patients who are admitted to the hospital for a heart attack pass away?
 
