@@ -284,7 +284,7 @@ FROM
 
 **Notes**
 
-The two main tables in this query are `clinical_item`, which contains a list of possible clinical events that could happen in the clinic, and `patient_item`, which contains the list of clinical events that occurred with specific patients. We join the two based on `clinical_item_id` and look for patients who experienced at least one event of "admission with acute myocardial infarction" and either 0 or 1 death dates.
+We join `clinical_item` and `patient_item` based on `clinical_item_id` and look for patients who experienced at least one event of "admission with acute myocardial infarction" and either 0 or 1 death dates.
 
 The query includes a few magic numbers, including 410.9 (the ICD9 code for acute myocardial infarction) and 2 (the admit diagnosis `clinical_item_category_id`).
 
