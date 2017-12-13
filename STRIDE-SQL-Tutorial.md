@@ -50,7 +50,7 @@ For the rest of this tutorial, queries with the prefix `psql=>` are actually met
 psql=> \d stride_patient
 ```
 
-Output:
+**Output**
 ```
   Table "public.stride_patient"
    Column   |  Type   | Modifiers 
