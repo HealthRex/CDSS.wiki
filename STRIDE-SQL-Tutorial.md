@@ -165,7 +165,7 @@ LIMIT
 
 **Notes**
 
-No single table in the database has all the information needed to answer this query. Therefore, we must use a `JOIN` to combine data from multiple sources. In particular, `patient_item` has a `clinical_item_id` column, but those numbers are not clinically meaningful, so to retrieve the data in a format we can understand, we must `JOIN` the `patient_item` table with the `clinical_item` table.
+No single table in the database has all the information needed to answer this query. Therefore, we must use a `JOIN` to combine data from multiple sources. The two main tables in this query are `clinical_item`, which contains a list of possible clinical events that could happen in the clinic, and `patient_item`, which contains the list of clinical events that occurred with specific patients.
 
 To ensure we're only counting admit diagnoses, we must filter for `clinical_item_category = 2`. Because `2` is an arbitrary number, we've left a comment indicating that `2` is the `clinical_item_category_id` for `ADMIT_DX`.
 
@@ -182,12 +182,10 @@ SELECT
     SUM(female) AS num_females,
     SUM(asian) AS num_asian,
     SUM(black) AS num_black,
-    SUM(hispanic) AS num_hispanic,
     SUM(pacific_islander) AS num_pacific_islander,
     SUM(white) AS num_white,
     SUM(other) AS num_other,
     SUM(unknown) AS num_unknown,
-    SUM(CASE WHEN admit_year - birth_year <= 5 THEN 1 ELSE 0 END) AS num_lt_5,
     SUM(CASE WHEN admit_year - birth_year > 5 AND admit_year - birth_year <= 17 THEN 1 ELSE 0 END) AS num_5_17,
     SUM(CASE WHEN admit_year - birth_year > 17 AND admit_year - birth_year <= 24 THEN 1 ELSE 0 END) AS num_18_24,
     SUM(CASE WHEN admit_year - birth_year > 24 AND admit_year - birth_year <= 34 THEN 1 ELSE 0 END) AS num_25_34,
@@ -204,7 +202,6 @@ FROM
         CASE WHEN p.gender = 'FEMALE' THEN 1 ELSE 0 END AS female,
         CASE WHEN p.race LIKE '%ASIAN%' THEN 1 ELSE 0 END AS asian,
         CASE WHEN p.race LIKE '%BLACK%' THEN 1 ELSE 0 END AS black,
-        CASE WHEN p.race LIKE '% HISPANIC%' THEN 1 ELSE 0 END AS hispanic,
         CASE WHEN p.race LIKE '%PACIFIC ISLANDER%' THEN 1 ELSE 0 END AS pacific_islander,
         CASE WHEN p.race LIKE '%WHITE%' THEN 1 ELSE 0 END AS white,
         CASE WHEN p.race LIKE '%OTHER%' THEN 1 ELSE 0 END AS other,
@@ -227,14 +224,14 @@ ORDER BY
 
 **Output**
 ```
- admit_year | num_patients | num_males | num_females | num_asian | num_black | num_hispanic | num_pacific_islander | num_white | num_other | num_unknown | num_lt_5 | num_5_17 | num_18_24 | num_25_34 | num_35_54 | num_55_64 | num_65_80 | num_gt_80 
-------------+--------------+-----------+-------------+-----------+-----------+--------------+----------------------+-----------+-----------+-------------+----------+----------+-----------+-----------+-----------+-----------+-----------+-----------
-       2009 |         6855 |      4128 |        4312 |      1006 |       435 |            8 |                  107 |      5351 |      1422 |         174 |        1 |       22 |       410 |       734 |      2423 |      1780 |      2025 |      1045
-       2010 |        18208 |     11925 |       12490 |      2804 |      1327 |            4 |                  397 |     15710 |      4223 |         177 |        0 |       85 |      1192 |      1971 |      6860 |      4939 |      6185 |      3183
-       2011 |        18805 |     12186 |       12941 |      2824 |      1329 |            1 |                  378 |     16082 |      4512 |         205 |        0 |       90 |      1198 |      1993 |      6618 |      5255 |      6729 |      3245
-       2012 |        19033 |     12523 |       12703 |      3055 |      1255 |            1 |                  336 |     15685 |      4800 |         255 |        0 |       75 |      1180 |      2095 |      6503 |      5232 |      6956 |      3186
-       2013 |        19245 |     12764 |       12683 |      3034 |      1305 |            0 |                  375 |     15206 |      5317 |         365 |        0 |       69 |      1129 |      2076 |      6680 |      5241 |      7166 |      3087
-       2014 |          978 |       454 |         551 |       121 |        33 |            0 |                   12 |       634 |       197 |           9 |        0 |        3 |        36 |        74 |       268 |       202 |       317 |       105
+ admit_year | num_patients | num_males | num_females | num_asian | num_black | num_pacific_islander | num_white | num_other | num_unknown | num_5_17 | num_18_24 | num_25_34 | num_35_54 | num_55_64 | num_65_80 | num_gt_80 
+------------+--------------+-----------+-------------+-----------+-----------+----------------------+-----------+-----------+-------------+----------+-----------+-----------+-----------+-----------+-----------+-----------
+       2009 |         6855 |      4128 |        4312 |      1006 |       435 |                  107 |      5351 |      1422 |         174 |       22 |       410 |       734 |      2423 |      1780 |      2025 |      1045
+       2010 |        18208 |     11925 |       12490 |      2804 |      1327 |                  397 |     15710 |      4223 |         177 |       85 |      1192 |      1971 |      6860 |      4939 |      6185 |      3183
+       2011 |        18805 |     12186 |       12941 |      2824 |      1329 |                  378 |     16082 |      4512 |         205 |       90 |      1198 |      1993 |      6618 |      5255 |      6729 |      3245
+       2012 |        19033 |     12523 |       12703 |      3055 |      1255 |                  336 |     15685 |      4800 |         255 |       75 |      1180 |      2095 |      6503 |      5232 |      6956 |      3186
+       2013 |        19245 |     12764 |       12683 |      3034 |      1305 |                  375 |     15206 |      5317 |         365 |       69 |      1129 |      2076 |      6680 |      5241 |      7166 |      3087
+       2014 |          978 |       454 |         551 |       121 |        33 |                   12 |       634 |       197 |           9 |        3 |        36 |        74 |       268 |       202 |       317 |       105
 ```
 
 **Notes**
@@ -243,8 +240,11 @@ The original table we were querying (`stride_patient`) only contains demographic
 
 The next level of the query does simple aggregations like previous queries, though note the additional complexity in translating the continuous variable birth_year into a discrete age bracket.
 
+This simple change over time analysis illustrates that we probably don't have all the data for 2009 and 2014.
+
 ### What percentage of patients who are admitted to the hospital for a heart attack pass away?
 
+**Query**
 ```
 SELECT 
     SUM(CASE WHEN ami_codes > 0 AND death_codes = 0 THEN 1 ELSE 0 END) AS survivals, 
@@ -272,12 +272,21 @@ FROM
         pi.clinical_item_id = cis.clinical_item_id 
     GROUP BY 
         pi.patient_id
-    ) AS foo;
+    ) AS patient_items;
 ```
+
+**Output**
+```
+ survivals | mortalities 
+-----------+-------------
+       103 |          25
+```
+
+**Notes**
 
 The two main tables in this query are `clinical_item`, which contains a list of possible clinical events that could happen in the clinic, and `patient_item`, which contains the list of clinical events that occurred with specific patients. We join the two based on `clinical_item_id` and look for patients who experienced at least one event of "admission with acute myocardial infarction" and either 0 or 1 death dates.
 
-The query includes a few magic numbers, including 410.9 (the ICD9 code for acute myocardial infarction) and 2 (the clinical item category for admit diagnoses).
+The query includes a few magic numbers, including 410.9 (the ICD9 code for acute myocardial infarction) and 2 (the admit diagnosis `clinical_item_category_id`).
 
 Note that this query will slightly overestimate the mortality rate, because patients who pass away months after their heart attack for unrelated reasons will still be counted as "mortalities" in this query.
 
