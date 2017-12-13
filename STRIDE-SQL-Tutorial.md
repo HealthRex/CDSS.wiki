@@ -165,7 +165,7 @@ LIMIT
 
 **Notes**
 
-No single table in the database has all the information needed to answer this query. Therefore, we must use a `JOIN` to combine data from multiple sources. The two main tables in this query are `clinical_item`, which contains a list of possible clinical events that could happen in the clinic, and `patient_item`, which contains the list of clinical events that occurred with specific patients.
+No single table in the database has all the information needed to answer this query. Therefore, we must use a `JOIN` to combine data from multiple sources. The two main tables in this query are `clinical_item`, which contains a list of possible events that could happen in the clinic, and `patient_item`, which contains the list of clinical events that occurred with specific patients.
 
 To ensure we're only counting admit diagnoses, we must filter for `clinical_item_category = 2`. Because `2` is an arbitrary number, we've left a comment indicating that `2` is the `clinical_item_category_id` for `ADMIT_DX`.
 
