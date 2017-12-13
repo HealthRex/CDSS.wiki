@@ -122,26 +122,54 @@ Note the difference in the string comparison for `gender` vs. `race`. There are 
 
 Also, note that there's an explicit value in the database for individuals whose race is `UNKNOWN`, a simple demonstration of the limitations in patient data collection.
 
-### What are the 10 most common admission diagnoses?
+### What were the 10 most common admission diagnoses in 2012?
 Query:
 ```
 SELECT
-    
+    ci.name AS icd9_code,
+    ci.description AS description,
+    COUNT(DISTINCT pi.patient_item_id) AS num_patients
 FROM
     patient_item as pi
 JOIN
     clinical_item AS ci
 ON
     pi.clinical_item_id = ci.clinical_item_id
-
+WHERE
+    EXTRACT(YEAR FROM pi.item_date) = 2012 AND
+    ci.clinical_item_category_id = 2 --ADMIT_DX
+GROUP BY
+    icd9_code,
+    description
+ORDER BY
+    num_patients DESC
+LIMIT
+    10;
 ```
 
-Output:
+**Output**
+```
+  icd9_code  |                              description                              | num_patients 
+-------------+-----------------------------------------------------------------------+--------------
+ ICD9.780    | General symptoms                                                      |         1801
+ ICD9.786    | Symptoms involving respiratory system and other chest symptoms        |         1603
+ ICD9.715    | Osteoarthrosis and allied disorders                                   |         1200
+ ICD9.789    | Other symptoms involving abdomen and pelvis                           |          971
+ ICD9.789.0  | Abdominal pain                                                        |          861
+ ICD9.786.0  | Dyspnea and respiratory abnormalities                                 |          856
+ ICD9.996    | Complications peculiar to certain specified procedures                |          708
+ ICD9.786.05 | Shortness of breath                                                   |          692
+ ICD9.V58    | Encounter for other and unspecified procedures and aftercare          |          669
+ ICD9.715.3  | Osteoarthrosis, localized, not specified whether primary or secondary |          667
+```
 
+**Notes**
 
-Note the JOIN
+No single table in the database has all the information needed to answer this query. Therefore, we must use a `JOIN` to combine data from multiple sources. In particular, `patient_item` has a `clinical_item_id` column, but those numbers are not clinically meaningful, so to retrieve the data in a format we can understand, we must `JOIN` the `patient_item` table with the `clinical_item` table.
 
-Note th
+To ensure we're only counting admit diagnoses, we must filter for `clinical_item_category = 2`. Because `2` is an arbitrary number, we've left a comment indicating that `2` is the `clinical_item_category_id` for `ADMIT_DX`.
+
+To get the top 10 admit diagnoses, we ask `psql` to `ORDER BY num_patients DESC` and only return the top 10 rows.
 
 ### How long does it take to get results from a standard metabolic panel?
 
