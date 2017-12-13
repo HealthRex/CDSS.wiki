@@ -52,14 +52,24 @@ psql=> \d stride_patient
 
 Output:
 ```
- 
+  Table "public.stride_patient"
+   Column   |  Type   | Modifiers 
+------------+---------+-----------
+ pat_id     | text    | 
+ death_date | date    | 
+ birth_year | integer | 
+ gender     | text    | 
+ race       | text    | 
+ ethnicity  | text    | 
 ```
 
-This command lists the column name, column type, and any indices/constraints on the table.
+**Notes**
+
+Appending the name of a table to the `\d` meta-command lists its column names, column types, and any indices/constraints on the table. The `Modifiers` column lists constraints on the column values (e.g. that a certain value cannot be NULL).
 
 ### How many unique patients are there in the database?
 
-Query:
+**Query**
 ```
 SELECT 
     COUNT(DISTINCT pat_id) 
@@ -67,37 +77,50 @@ FROM
     stride_patient;
 ```
 
-Output:
+**Output**
 ```
+ count 
+-------
+ 74880
 ```
 
-Note the use of the `DISTINCT` qualifier in this command, which ensures we don't double-count if the same `pat_id` is listed in two separate records within this table.
+**Notes**
+
+SQL commands must be terminated with a `;` – otherwise they won't execute when you hit ENTER.
+
+The `DISTINCT` qualifier ensures we don't double-count if the same `pat_id` is listed in two separate records within this table.
 
 ### What is the patient demographic breakdown?
+**Query**
 ```
 SELECT 
     SUM(CASE WHEN gender = 'MALE' THEN 1 ELSE 0 END) AS males,
-    SUM(CASE WHEN gender = 'FEMALE' THEN 1 ELSE 0 END) AS females
-    SUM(CASE WHEN race LIKE '%WHITE%' THEN 1 ELSE 0 END) AS whites,
+    SUM(CASE WHEN gender = 'FEMALE' THEN 1 ELSE 0 END) AS females,
     SUM(CASE WHEN race LIKE '%ASIAN%' THEN 1 ELSE 0 END) AS asians,
     SUM(CASE WHEN race LIKE '% HISPANIC%' THEN 1 ELSE 0 END) AS hispanics,
-    SUM(CASE WHEN race LIKE '%BLACK%' THEN 1 ELSE 0 END) AS blacks,
+    SUM(CASE WHEN race LIKE '%BLACK%' THEN 1 ELSE 0 END) AS blacks,    
     SUM(CASE WHEN race LIKE '%PACIFIC ISLANDER%' THEN 1 ELSE 0 END) AS pacific_islanders,
-    SUM(CASE WHEN race LIKE '%OTHER%' THEN 1 ELSE 0 END) AS race_others,
-    SUM(CASE WHEN race LIKE '%UNKNOWN%' THEN 1 ELSE 0 END) AS race_unknowns,
+    SUM(CASE WHEN race LIKE '%WHITE%' THEN 1 ELSE 0 END) AS whites,
+    SUM(CASE WHEN race LIKE '%OTHER%' THEN 1 ELSE 0 END) AS race_other,
+    SUM(CASE WHEN race LIKE '%UNKNOWN%' THEN 1 ELSE 0 END) AS race_unknown
 FROM
     stride_patient;
 ```
 
-Output:
+**Output**
 ```
+ males | females | asians | hispanics | blacks | pacific_islanders | whites | race_other | race_unknown 
+-------+---------+--------+-----------+--------+-------------------+--------+------------+--------------
+ 36479 |   38396 |   8568 |       328 |   3225 |               929 |  47176 |      13552 |         1699
 ```
+
+**Notes**
 
 The `SUM(CASE...END)` idiom is extremely helpful for succinctly transforming tables. In particular, it is useful for taking a single variable (`gender`) and transforming it into multiple variables (`males` and `females`).
 
-Note the difference in the string comparison for `gender` vs. `race`. In particular, there are only two possible values in the database for `gender`, but there are multiple possible values for `race` which might be of interest in identifying Asians. In particular, the regular expression '%ASIAN%' captures each of the following possible values: `ASIAN, HISPANIC`, `ASIAN, NON-HISPANIC`, `ASIAN`, and `ASIAN - HISTORICAL CONV`.
+Note the difference in the string comparison for `gender` vs. `race`. There are only two possible values in the database for `gender`, but there are multiple possible values for `race` which might be of interest in identifying Asians. In particular, the regular expression '%ASIAN%' captures each of the following possible values: `ASIAN, HISPANIC`, `ASIAN, NON-HISPANIC`, `ASIAN`, and `ASIAN - HISTORICAL CONV`.
 
-Also, note the fact that there's an explicit value in the database for individuals whose race is `UNKNOWN`, a simple demonstration of the limitations in patient data collection.
+Also, note that there's an explicit value in the database for individuals whose race is `UNKNOWN`, a simple demonstration of the limitations in patient data collection.
 
 ### What are the 10 most common admission diagnoses?
 Query:
