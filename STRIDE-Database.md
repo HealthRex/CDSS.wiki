@@ -38,7 +38,12 @@ To build and access this database:
 
 TODO(sbala): Explain the process for running schema definition, index creation, and data insertion scripts.
 
+#### Source "Raw" Data
+As a convention, database tables named "stride_***" are essentially direct dump/restores of the files provided by the clinical data warehouse.
+- See (and preferably run) insertData.py script downloaded with the data files in the shared Box folder.
+
 #### Derived / Pre-Processed Data
+The medinfo/dataconversion package contains several scripts to pre-process the raw data above into a single "one true code table" (clinical_item) that records the overall "vocabulary" of possible events that can happen on a patient timeline (e.g., medication X is ordered, lab result Y returns, diagnosis code Z is assigned). In this way, most patient records can be summarized in a single transaction table of patient-event-timestamp records (patient_item), similar to an entity-attribute-value structure. Note that these can both be problematic approaches to general database design, but here facilitates many association studies of clinical data spanning different categories (e.g., meds, diagnoses, outcomes, demographics, etc.).
 - Install a local PostgreSQL database server instance
 - Create a blank test database with the schema definition in cpoeStats.sql.
   > psql -f medinfo/db/definition/cpoeStats.sql -U <YourDBUsername> testdb
@@ -47,8 +52,6 @@ TODO(sbala): Explain the process for running schema definition, index creation, 
 - Restore Script Driver: restoreCPOETables.sh
 - This can take hours (overnight) to all finish patient_item and clinical_item_association tables. Make sure you start with a blank database and that the Indexes and Constraints don't yet exist, otherwise it will drag down the insert/population process
 
-#### Source "Raw" Data
-- See (and preferably run) insertData.py script downloaded with the data files in the shared Box folder.
 
 ## How do I query that?
 For examples of how to answer specific clinical research questions, see [STRIDE SQL Tutorial](https://github.com/HealthRex/CDSS/wiki/STRIDE-SQL-Tutorial).
