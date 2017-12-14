@@ -4,11 +4,6 @@ Before accessing or analyzing patient health information, you must complete the 
 3. [Healthcare Cost and Utilization Project (HCUP)](https://www.hcup-us.ahrq.gov/) Data Use Agreement
 (Only necessary if you will be using the HCUP data sources that summarize nationwide hospitalizations)
 
-### HCUP Data Use Agreement (DUA)
-1. Read the [HCUP DUA Training Course](https://www.hcup-us.ahrq.gov/DUA/dua_508/DUA508version.jsp). At the bottom of the page, fill in your name to print out a course completion certificate.
-2. Complete the HCUP DUA forms ([nationwide](https://www.hcup-us.ahrq.gov/team/NationwideDUA.pdf) and [statewide](https://www.hcup-us.ahrq.gov/team/StateDUA.pdf)).
-3. Email the completed (1) training certificate, (2) nationwide DUA, and (3) statewide DUA to HCUPDistributor@ahrq.gov and cc jonc101@stanford.edu (subject: HCUP Data Use Training Certificate). Note in the email body that the data was purchased by Dr. Jonathan Chen.
-
 ### CITI Biomedical Research Training
 1. Register with your Stanford SUNet ID.
 1. Complete the course on "Biomedical Responsible Conduct of Research."
@@ -17,7 +12,10 @@ Before accessing or analyzing patient health information, you must complete the 
 ### STARS HIPAA Training
 1. Complete the self-paced course on HIPAA/Protecting Patient Privacy."
 
-
+### HCUP Data Use Agreement (DUA)
+1. Read the [HCUP DUA Training Course](https://www.hcup-us.ahrq.gov/DUA/dua_508/DUA508version.jsp). At the bottom of the page, fill in your name to print out a course completion certificate.
+2. Complete the HCUP DUA forms ([nationwide](https://www.hcup-us.ahrq.gov/team/NationwideDUA.pdf) and [statewide](https://www.hcup-us.ahrq.gov/team/StateDUA.pdf)).
+3. Email the completed (1) training certificate, (2) nationwide DUA, and (3) statewide DUA to HCUPDistributor@ahrq.gov and cc jonc101@stanford.edu (subject: HCUP Data Use Training Certificate). Note in the email body that the data was purchased by Dr. Jonathan Chen.
 
 ### Health Data Protection / Hard Drive Encryption
 - Any computers you use to work on health data should be encrypted. This is usually a transparent option that is easy to turn on in the background and is generally a good idea anyway in case your computer gets lost or stolen.
