@@ -38,5 +38,17 @@ To build and access this database:
 
 TODO(sbala): Explain the process for running schema definition, index creation, and data insertion scripts.
 
+#### Derived / Pre-Processed Data
+- Install a local PostgreSQL database server instance
+- Create a blank test database with the schema definition in cpoeStats.sql.
+  > psql -f medinfo/db/definition/cpoeStats.sql -U <YourDBUsername> testdb
+- Create another blank application database, but restore it with sample data:
+- Box Data Directory: STRIDE-Inpatient-2008-2014/dump2009-2014-5year-time
+- Restore Script Driver: restoreCPOETables.sh
+- This can take hours (overnight) to all finish patient_item and clinical_item_association tables. Make sure you start with a blank database and that the Indexes and Constraints don't yet exist, otherwise it will drag down the insert/population process
+
+#### Source "Raw" Data
+- See (and preferably run) insertData.py script downloaded with the data files in the shared Box folder.
+
 ## How do I query that?
 For examples of how to answer specific clinical research questions, see [STRIDE SQL Tutorial](https://github.com/HealthRex/CDSS/wiki/STRIDE-SQL-Tutorial).
