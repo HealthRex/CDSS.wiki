@@ -13,10 +13,10 @@
   Sharing mechanism for most clinical data files
 
 # Expectations
-- If you don't have or don't know what you are working on, consider this an emergency that you need Jonathan to advise you on.
-- Regular attendance to group meetings -> Be prepared to present or facilitate a meeting discussion ~once per quarter. Usually is just a review of what you've been working on and want feedback on, but can also be facilitating a discussion on a technique or paper / conference / topic you think the group will be interested in.
+- If you don't have or don't know what you are working on, consider this an emergency and ask for immediate advice.
 - Regular check-in (phone or in person) with Jonathan (generally every 1-2 weeks)
 - Weekly (Monday) updates to Slack on your personal Goals, Accomplishments, Objectives, Issues, and Miscellania
+- Regular attendance to group meetings -> Be prepared to present or facilitate a meeting discussion ~once per quarter. Usually is just a review of what you've been working on and want feedback on, but can also be facilitating a discussion on a technique or paper / conference / topic you think the group will be interested in.
 
 - Unit testing framework: For any non-trivial code / application development, respective unit tests are expected to validate the function and programming interface for your code. Before doing any initial development or committing new changes to central source control repository, run the full suite of unit tests to verify everything still works as expected and you didn't accidentally break something else.
 
