@@ -1,6 +1,7 @@
 Before accessing or analyzing patient health information, you must complete the following steps.
 1. [Collaborative Institutional Training Initiative (CITI)](https://about.citiprogram.org/en/homepage/) Biomedical Research Training
 2. [Stanford Training and Registration System (STARS)](https://axess.sahr.stanford.edu/group/guest/stars-training) HIPAA Training
+- Alternatively, complete the Population Health Sciences data security training and agreements process below
 
 ### CITI Biomedical Research Training
 1. Register with your Stanford SUNet ID.
@@ -29,7 +30,7 @@ https://med.stanford.edu/datasecurity/amie/
 ### Population Health Sciences Access
 If you want to access data sources available from the Population Health Sciences center (site-licenses aggregating many large data sources such as Truven and Optum claims data and working on Medicare).
 	 
-Here are detailed instructions for accessing PHS data. If your staff have completed their trainings and IRB, it should take about 10 minutes to complete these forms: https://tinyurl.com/PHS-Data-Access
+Here are detailed instructions for accessing PHS data. If you have completed trainings and IRB, it should take about 10 minutes to complete these forms: https://tinyurl.com/PHS-Data-Access
 	 
 In addition, all PHS Data Users are required to take the PHS Data Core Training and Quiz. This should take you 15 - 20 minutes (including quiz). Completion with 100% on the quiz will waive CITI and HIPAA training for most datasets. CITI and HIPAA take about 4 - 6 hours so we hope you view this as a good deal.
 	 
