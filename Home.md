@@ -3,18 +3,23 @@
   Get access here to the codebase, project and issue tracking tools, and shared Wiki
   See the Dev Environment section for more details on setting up your local dev environment https://github.com/HealthRex/CDSS/wiki/Dev-Environment
 - HealthRex.Slack.com
-  Get onboard here to facilitate intragroup communication, including weekly (Monday) updates on your personal Goals, Accomplishments, Objectives, Issues, and Miscellaneous
+  Get onboard here to facilitate intragroup communication
 - Shared Calendar: stanford.healthrex@gmail.com
   Publicly accessible to track group meetings, events, log when you will be out-of-town, etc.
 - HealthRex - Stanford Mailing List?
-- LastPass Share for AWS Server?
-  (Administrator to help manage access permissions?)
+- LastPass Share
+  Password management tool to, among other things, login to shared Amazon Web Server account
+- Box (Stanford Medicine)
+  Sharing mechanism for most clinical data files
 
 # Expectations
 - If you don't have or don't know what you are working on, consider this an emergency that you need Jonathan to advise you on.
 - Regular attendance to group meetings -> Be prepared to present or facilitate a meeting discussion ~once per quarter. Usually is just a review of what you've been working on and want feedback on, but can also be facilitating a discussion on a technique or paper / conference / topic you think the group will be interested in.
 - Regular check-in (phone or in person) with Jonathan (generally every 1-2 weeks)
+- Weekly (Monday) updates to Slack on your personal Goals, Accomplishments, Objectives, Issues, and Miscellania
 
 - Unit testing framework: For any non-trivial code / application development, respective unit tests are expected to validate the function and programming interface for your code. Before doing any initial development or committing new changes to central source control repository, run the full suite of unit tests to verify everything still works as expected and you didn't accidentally break something else.
 
 - Most data files will be shared by Stanford Medicine's Box system that is considered safe for PHI (Protected Health Information). Make sure you do not release this data beyond your own encrypted hardware. If you do not already have access, you may need to "opt-in" to access to Stanford Medicine's Box system.
+Complete the respective Data Usage and Training Agreements as needed first
+https://github.com/HealthRex/CDSS/wiki/Data-usage-training-and-agreements
