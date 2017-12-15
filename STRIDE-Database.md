@@ -38,24 +38,31 @@ To build and access this database:
 
 TODO(sbala): Explain the process for running schema definition, index creation, and data insertion scripts.
 
-#### Source "Raw" Data
-As a convention, database tables named "stride_***" are essentially direct dump/restores of the files provided by the clinical data warehouse.
-- Install a local PostgreSQL database server instance
-- Clone GitHub repo so you have access to the medinfo/db utility directory.
-- Edit your LocalEnv.py file to point to the database you created.
-- See (and preferably run) insertData.py script downloaded with the data files in the shared Box folder.
+## Source (Raw) vs. Derived Data
+Our database contains two types of tables: 
+1. source (raw) tables directly from STARR
+2. derived (processed) tables aggregated from source tables
 
-#### Derived / Pre-Processed Data
-The medinfo/dataconversion package contains several scripts to pre-process the raw data above into a cpoeStats.sql (computerized provider order entry statistics) schema with "one true code table" (clinical_item) that records the overall "vocabulary" of possible events that can happen on a patient timeline (e.g., medication X is ordered, lab result Y returns, diagnosis code Z is assigned). In this way, most patient records can be summarized in a single transaction table of patient-event-timestamp records (patient_item), similar to an entity-attribute-value structure. Note that these can both be problematic approaches to general database design, but here facilitates many association studies of clinical data spanning different categories (e.g., meds, diagnoses, outcomes, demographics, etc.).
+### Source Tables
+As a convention, source tables are named named `stride_***`. To load these table locally:
+1. Install a local PostgreSQL database server instance.
+2. Clone the `CDSS` GitHub repo so you have access to the `medinfo/db` utility directory.
+3. Edit the `LocalEnv.py` file to point to the database you created.
+4. Download shared Box folder "STRIDE-Inpatient-2008-2014".
+5. Run `insertData.py` script in Box folder.
 
-This conversion process will take a long time (potentially days), so usually just done in batch for major data updates. For convenience and speed, previously converted copies of the derived data have been dumped into a Box subfolder to just reload directly:
-- Create a blank test database with the schema definition in cpoeStats.sql.
-  > psql -f medinfo/db/definition/cpoeStats.sql -U <YourDBUsername> testdb
-- Create another blank application database, but restore it with sample data:
-- Box Data Directory: STRIDE-Inpatient-2008-2014/dump2009-2014-5year-time
-- Restore Script Driver: restoreCPOETables.sh
-- This can take hours (overnight) to all finish patient_item and clinical_item_association tables. Make sure you start with a blank database and that the Indexes and Constraints don't yet exist, otherwise it will drag down the insert/population process
+#### Derived Tables
+The `medinfo/dataconversion` package contains several scripts to pre-process the raw data above into a `cpoeStats.sql` (**C**omputerized **P**rovider **O**rder **E**ntry statistics) schema with "one true code table" (`clinical_item`) that records the overall "vocabulary" of possible events that can happen on a patient timeline (e.g., medication X is ordered, lab result Y returns, diagnosis code Z is assigned). In this way, most patient records can be summarized in a single transaction table of patient-event-timestamp records (`patient_item`), similar to an entity-attribute-value structure. Note that these can both be problematic approaches to general database design, but here facilitates many association studies of clinical data spanning different categories (e.g., meds, diagnoses, outcomes, demographics, etc.).
 
+This conversion process will take a long time (~days), so usually just done in batch for major data updates. For convenience and speed, previously converted copies of the derived data have been dumped into a Box subfolder. To load these tables:
+1. Create a blank test database with the schema definition in `cpoeStats.sql`:
+```  
+> psql -f medinfo/db/definition/cpoeStats.sql -U <YourDBUsername> testdb
+```
+2. Create another blank application database, but restore it with sample data:
+* Box Data Directory: STRIDE-Inpatient-2008-2014/dump2009-2014-5year-time
+* Restore Script Driver: restoreCPOETables.sh
+* This can take hours (overnight) to all finish `patient_item` and `clinical_item_association` tables. Make sure you start with a blank database and that the Indexes and Constraints don't yet exist, otherwise it will drag down the insert/population process
 
 ## How do I query that?
 For examples of how to answer specific clinical research questions, see [STRIDE SQL Tutorial](https://github.com/HealthRex/CDSS/wiki/STRIDE-SQL-Tutorial).
