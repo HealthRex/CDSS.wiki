@@ -36,9 +36,7 @@ To build and access this database:
 1. Obtain access to the shared [STRIDE-Inpatient-2008-2014](https://stanfordmedicine.app.box.com/folder/2798256323) Box folder from Dr. Chen or Santhosh.
 2. Download the folder to your local hard drive.
 
-TODO(sbala): Explain the process for running schema definition, index creation, and data insertion scripts.
-
-## Source (Raw) vs. Derived Data
+## Source vs. Derived Tables
 Our database contains two types of tables: 
 1. source (raw) tables directly from STARR
 2. derived (processed) tables aggregated from source tables
@@ -51,7 +49,7 @@ As a convention, source tables are named named `stride_***`. To load these table
 4. Download shared Box folder "STRIDE-Inpatient-2008-2014".
 5. Run `insertData.py` script in Box folder.
 
-#### Derived Tables
+### Derived Tables
 The `medinfo/dataconversion` package contains several scripts to pre-process the raw data above into a `cpoeStats.sql` (**C**omputerized **P**rovider **O**rder **E**ntry statistics) schema with "one true code table" (`clinical_item`) that records the overall "vocabulary" of possible events that can happen on a patient timeline (e.g., medication X is ordered, lab result Y returns, diagnosis code Z is assigned). In this way, most patient records can be summarized in a single transaction table of patient-event-timestamp records (`patient_item`), similar to an entity-attribute-value structure. Note that these can both be problematic approaches to general database design, but here facilitates many association studies of clinical data spanning different categories (e.g., meds, diagnoses, outcomes, demographics, etc.).
 
 This conversion process will take a long time (~days), so usually just done in batch for major data updates. For convenience and speed, previously converted copies of the derived data have been dumped into a Box subfolder. To load these tables:
