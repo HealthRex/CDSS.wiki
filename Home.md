@@ -20,6 +20,6 @@
 
 - Unit testing framework: For any non-trivial code / application development, respective unit tests are expected to validate the function and programming interface for your code. Before doing any initial development or committing new changes to central source control repository, run the full suite of unit tests to verify everything still works as expected and you didn't accidentally break something else.
 
-- Most data files will be shared by Stanford Medicine's Box system that is considered safe for PHI (Protected Health Information). Make sure you do not release this data beyond your own encrypted hardware. If you do not already have access, you may need to "opt-in" to access to Stanford Medicine's Box system.
+- Most data files will be shared by Stanford Medicine's Box system that is considered safe for PHI (Protected Health Information). Make sure you do not release this data beyond your own encrypted hardware. If you do not already have access, you may need to "opt-in" [here](http://med.stanford.edu/box/opt-in.html) to access to Stanford Medicine's Box system.
 Complete the respective Data Usage and Training Agreements as needed first
 https://github.com/HealthRex/CDSS/wiki/Data-usage-training-and-agreements
