@@ -5,8 +5,18 @@ In order to work with patient data, you'll need a Stanford-encrypted device with
 
 To order a new device:
 1. Get authorization from Dr. Chen.
-2. Get the payment account information from LastPass (Payment Account).
+2. Fill out request for standard models IRT has in stock?
+https://docs.google.com/a/stanford.edu/forms/d/e/1FAIpQLSfKtrM_ToL1fnzuFg8SWJ5TeuhbgABzVkiarHjaBBnirJlZvA/viewform?c=0&w=1
+
+OR
+
 3. Fill out this [Stanford IRT form](https://stanford.service-now.com/it_services?id=sc_cat_item&sys_id=29046c9f4f850300045a4e328110c70d). If that link does not work, you can navigate to it from https://stanford.service-now.com/it_services (Request Something > Computers & Mobile Devices > Computers & Laptops > Order a New SoM Computer).
 
 ### Stanford Medicine Box
 For undergraduates or those with previous Stanford University Box accounts, you will need to convert to a Stanford Medicine Box. To do so, opt-in to Stanford Medicine Box via this form here: http://med.stanford.edu/box/opt-in.html
+
+### Conferences / Travel
+If you get a first author paper accepted at a conference (or got a first author paper published in a journal), look for travel awards (often available for students), but otherwise the lab will generally cover travel expenses.
+
+### Publication Expenses
+If you get a paper accepted for publication with an option for Open Access, generally okay and better for us to just pay for Open Access (increases accessibility and citations).
