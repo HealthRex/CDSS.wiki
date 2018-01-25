@@ -16,7 +16,8 @@ OR
 For undergraduates or those with previous Stanford University Box accounts, you will need to convert to a Stanford Medicine Box. To do so, opt-in to Stanford Medicine Box via this form here: http://med.stanford.edu/box/opt-in.html
 
 ### Conferences / Travel
-If you get a first author paper accepted at a conference (or got a first author paper published in a journal), look for travel awards (often available for students), but otherwise the lab will generally cover travel expenses.
+If you want to attend a conference, the lab will generally cover expenses if you get a first author paper or oral presentation accepted at the conference (or have "credit" from a recent first author paper published in a journal).
+If you get a paper accepted at a conference, you're also in a very strong position to find a (student) travel award to cover expenses.
 
 ### Publication Expenses
 If you get a paper accepted for publication with an option for Open Access, generally okay and better for us to just pay for Open Access (increases accessibility and citations).
