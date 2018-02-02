@@ -1,7 +1,7 @@
 # Collaborative Work Tools
 - Github.com/HealthRex
   Get access here to the codebase, project and issue tracking tools, and shared Wiki
-  See the Dev Environment section for more details on setting up your local dev environment https://github.com/HealthRex/CDSS/wiki/Dev-Environment
+  See the Dev Environment section for more details on setting up your local dev environment https://github.com/HealthRex/CDSS/wiki/Dev-Environment-Setup
 - HealthRex.Slack.com
   Get onboard here to facilitate intragroup communication
 - Shared Calendar: stanford.healthrex@gmail.com
