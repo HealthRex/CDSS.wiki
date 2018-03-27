@@ -23,3 +23,5 @@
 - Most data files will be shared by Stanford Medicine's Box system that is considered safe for PHI (Protected Health Information). Make sure you do not release this data beyond your own encrypted hardware. If you do not already have access, you may need to "opt-in" [here](http://med.stanford.edu/box/opt-in.html) to access to Stanford Medicine's Box system.
 Complete the respective Data Usage and Training Agreements as needed first
 https://github.com/HealthRex/CDSS/wiki/Data-usage-training-and-agreements
+
+- Gari Clifford's lab site has a detailed and thoughtful perspective on academic (computational) work. E.g., What to expect for authorship, letters of reference, code sharing, etc. Most of it hopefully shouldn't be an issue, but I assume each point was written because it came up with someone before. http://gdclifford.info/ethics
