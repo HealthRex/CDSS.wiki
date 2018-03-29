@@ -2,6 +2,7 @@ Before accessing or analyzing patient health information, you must complete the 
 1. [Collaborative Institutional Training Initiative (CITI)](https://about.citiprogram.org/en/homepage/) Biomedical Research Training
 2. [Stanford Training and Registration System (STARS)](https://axess.sahr.stanford.edu/group/guest/stars-training) HIPAA Training
 - Alternatively, complete the Population Health Sciences data security training and agreements process below
+3. [Data Privacy Obligations Statement](https://redcap.stanford.edu/plugins/approvals/privacy/index.php?record=248) Link to "Collaborator Attestation"
 
 ### CITI Biomedical Research Training
 1. Register with your Stanford SUNet ID.
@@ -12,15 +13,15 @@ Before accessing or analyzing patient health information, you must complete the 
 1. Complete the self-paced course on HIPAA/Protecting Patient Privacy."
 
 ### HCUP Data Use Agreement (DUA)
-[Healthcare Cost and Utilization Project (HCUP)](https://www.hcup-us.ahrq.gov/) Data Use Agreement
-
 (Only necessary if you will be using the HCUP data sources that summarize nationwide hospitalizations)
+
+[Healthcare Cost and Utilization Project (HCUP)](https://www.hcup-us.ahrq.gov/) Data Use Agreement
 1. Read the [HCUP DUA Training Course](https://www.hcup-us.ahrq.gov/DUA/dua_508/DUA508version.jsp). At the bottom of the page, fill in your name to print out a course completion certificate.
 2. Complete the HCUP DUA forms ([nationwide](https://www.hcup-us.ahrq.gov/team/NationwideDUA.pdf) and [statewide](https://www.hcup-us.ahrq.gov/team/StateDUA.pdf)).
 3. Email the completed (1) training certificate, (2) nationwide DUA, and (3) statewide DUA to HCUPDistributor@ahrq.gov and cc jonc101@stanford.edu (subject: HCUP Data Use Training Certificate). Note in the email body that the data was purchased by Dr. Jonathan Chen.
 
 ### Health Data Protection / Hard Drive Encryption
-- Any computers you use to work on health data should be encrypted. This is usually a transparent option that is easy to turn on in the background and is generally a good idea anyway in case your computer gets lost or stolen.
+- Any computers you use to work on health data must be encrypted. This is usually a transparent option that is easy to turn on in the background and is generally a good idea anyway in case your computer gets lost or stolen.
 - Web link below should help you figure out if you’ve setup encryption properly. If you install Stanford’s BigFix program, it walks through most of the steps.
 https://med.stanford.edu/datasecurity/amie/
 - I'd recommend working on a (laptop) computer with at least 16gb RAM and 512gb hard drive. I can help you get this if you do not already have it.
