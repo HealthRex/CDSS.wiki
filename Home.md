@@ -6,7 +6,6 @@
   Get onboard here to facilitate intragroup communication
 - [Group Calendar](https://calendar.google.com/calendar/embed?src=stanford.healthrex%40gmail.com&ctz=America%2FLos_Angeles): 
   Publicly accessible to track group meetings, events, log when you will be out-of-town, etc. stanford.healthrex@gmail.com 
-- HealthRex - Stanford Mailing List?
 - LastPass Share
   Password management tool to, among other things, login to shared Amazon Web Server account
 - Box (Stanford Medicine)
@@ -14,6 +13,7 @@
 
 # Expectations
 - If you don't have or don't know what you are working on, consider this an emergency and ask for immediate advice.
+- If you want course credit, you can signup under BIOMEDIN 299.
 - Regular check-in (phone or in person) with Jonathan (generally every 1-2 weeks)
 - Weekly (Monday) updates to Slack on your personal Goals, Accomplishments, Objectives, Issues, and Miscellania
 - Regular attendance to group meetings -> Be prepared to present or facilitate a meeting discussion ~once per quarter. Usually is just a review of what you've been working on and want feedback on, but can also be facilitating a discussion on a technique or paper / conference / topic you think the group will be interested in.
