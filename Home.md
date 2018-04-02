@@ -1,11 +1,11 @@
 # Collaborative Work Tools
-- Github.com/HealthRex
+- [Github.com/HealthRex](https://Github.com/HealthRex)
   Get access here to the codebase, project and issue tracking tools, and shared Wiki
   See the Dev Environment section for more details on setting up your local dev environment https://github.com/HealthRex/CDSS/wiki/Dev-Environment-Setup
-- HealthRex.Slack.com
+- [HealthRex.Slack.com](https://HealthRex.Slack.com)
   Get onboard here to facilitate intragroup communication
-- Shared Calendar: stanford.healthrex@gmail.com
-  Publicly accessible to track group meetings, events, log when you will be out-of-town, etc.
+- [Group Calendar](https://calendar.google.com/calendar/embed?src=stanford.healthrex%40gmail.com&ctz=America%2FLos_Angeles): 
+  Publicly accessible to track group meetings, events, log when you will be out-of-town, etc. stanford.healthrex@gmail.com 
 - HealthRex - Stanford Mailing List?
 - LastPass Share
   Password management tool to, among other things, login to shared Amazon Web Server account
@@ -24,4 +24,4 @@
 Complete the respective Data Usage and Training Agreements as needed first
 https://github.com/HealthRex/CDSS/wiki/Data-usage-training-and-agreements
 
-- Gari Clifford's lab site has a detailed and thoughtful perspective on academic (computational) work. E.g., What to expect for authorship, letters of reference, code sharing, etc. Most of it hopefully shouldn't be an issue, but I assume each point was written because it came up with someone before. http://gdclifford.info/ethics
+- Gari Clifford's lab site has a detailed and thoughtful perspective on academic (computational) work. E.g., What to expect for authorship, letters of reference, code sharing, etc. Most of it shouldn't be an issue, yet each point was written because it came up with someone before. http://gdclifford.info/ethics
