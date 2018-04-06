@@ -3,7 +3,12 @@
 
 If the script outputs "Success!" you're ready to go.
 
+If not... See the contents of the setup script to figure out the steps it was trying to do for you. Otherwise, review notes on a more manual setup process if you're trying to pull together or debug certain elements are accessible under [scripts/CDSS/setupNotes.txt](https://github.com/HealthRex/CDSS/blob/master/scripts/CDSS/setupNotes.txt)
+
+
 ## Amazon EC2
+If you end up wanting to use some cloud (AWS) servers to do computation work for you, you'll need to setup some login credentials. This may not be necessary if you're able to get most work done on your local development environment.
+
 Use the lab credentials in LastPass (stanford[DOT]healthrex[AT]gmail[DOT]com).
 On the [EC2 dashboard](https://console.aws.amazon.com/ec2/v2/home), create a new instance (default to a free tier instance for anything simple).
 
@@ -31,11 +36,4 @@ Recommended test database configuration: `Test PostgreSQL DB Config`.
 
 If the production RDS instance is not running, you can initialize
 We have a shared RDS instance for querying the EHR database.
-
-
-
-***
-
-Historical notes on a more manual setup process if you're trying to pull together or debug certain elements are accessible under [scripts/CDSS/setupNotes.txt](https://github.com/HealthRex/CDSS/blob/master/scripts/CDSS/setupNotes.txt)
-
 
