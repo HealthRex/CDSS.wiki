@@ -4,6 +4,9 @@
   See the Dev Environment section for more details on setting up your local dev environment https://github.com/HealthRex/CDSS/wiki/Dev-Environment-Setup
 - [HealthRex.Slack.com](https://HealthRex.Slack.com)
   Get onboard here to facilitate intragroup communication
+    - group-meeting: Channel to subscribe to if you will be attending group meetings (time/place/subject announcements)
+    - weekly-update: Channel for posting your weekly updates
+    - aws-log: Channel to monitor if you'll be using Amazon Web Services
 - [Group Calendar](https://calendar.google.com/calendar/embed?src=stanford.healthrex%40gmail.com&ctz=America%2FLos_Angeles): 
   Publicly accessible to track group meetings, events, log when you will be out-of-town, etc. stanford.healthrex@gmail.com 
 - LastPass Share
