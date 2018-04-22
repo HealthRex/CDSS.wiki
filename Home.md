@@ -1,7 +1,7 @@
 # Collaborative Work Tools
 - [Github.com/HealthRex](https://Github.com/HealthRex)
   Get access here to the codebase, project and issue tracking tools, and shared Wiki
-  See the Dev Environment section for more details on setting up your local dev environment https://github.com/HealthRex/CDSS/wiki/Dev-Environment-Setup
+    - See the Dev Environment section for more details on setting up your local dev environment https://github.com/HealthRex/CDSS/wiki/Dev-Environment-Setup
 - [HealthRex.Slack.com](https://HealthRex.Slack.com)
   Get onboard here to facilitate intragroup communication
     - group-meeting: Channel to subscribe to if you will be attending group meetings (time/place/subject announcements)
