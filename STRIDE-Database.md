@@ -33,7 +33,7 @@ To access this database:
 If you have at least 75 GB of free disk storage on your local computer, we recommend that you load the database locally (the database will be faster for you and there's less risk of breaking the cloud database).
 
 To build and access this database:
-1. Obtain access to the shared [STRIDE-Inpatient-2008-2014](https://stanfordmedicine.app.box.com/folder/2798256323) Box folder from Dr. Chen or Santhosh.
+1. Obtain access to the shared [STRIDE-Inpatient-2008-2014](https://stanfordmedicine.app.box.com/folder/2798256323) (10GB) and [STRIDE-Inpatient-2014-2017](https://stanfordmedicine.box.com/s/7nj3e9hftb0djycqkqaenaoumfryd2vz) (5GB) Box folders from Dr. Chen or Santhosh.
 2. Download the folder to your local hard drive.
 
 ## Source vs. Derived Tables
@@ -45,9 +45,9 @@ Our database contains two types of tables:
 As a convention, source tables are named named `stride_***`. To load these table locally:
 1. Install a local PostgreSQL database server instance.
 2. Clone the `CDSS` GitHub repo so you have access to the `medinfo/db` utility directory.
-3. Edit the `LocalEnv.py` file to point to the database you created.
+3. Edit the `LocalEnv.py` file to point to a new blank database you created.
 4. Download shared Box folder "STRIDE-Inpatient-2008-2014".
-5. Run `insertData.py` script in Box folder.
+5. Run `insertData.py` script in Box folder. (This will take a long time. Plan to run at least overnight, if not a couple.)
 
 ### Derived Tables
 The `medinfo/dataconversion` package contains several scripts to pre-process the raw data above into a `cpoeStats.sql` (**C**omputerized **P**rovider **O**rder **E**ntry statistics) schema with "one true code table" (`clinical_item`) that records the overall "vocabulary" of possible events that can happen on a patient timeline (e.g., medication X is ordered, lab result Y returns, diagnosis code Z is assigned). In this way, most patient records can be summarized in a single transaction table of patient-event-timestamp records (`patient_item`), similar to an entity-attribute-value structure. Note that these can both be problematic approaches to general database design, but here facilitates many association studies of clinical data spanning different categories (e.g., meds, diagnoses, outcomes, demographics, etc.).
