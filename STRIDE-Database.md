@@ -27,7 +27,7 @@ To access this database:
 3. Note the *Endpoint*, *Port*, *Username*, and *DB Name* configuration details.
 4. Under the "Instance Actions" dropdown, select "Start" to start the RDS instance (this will take a few minutes; the instance "Status" will change to "available" when complete).
 5. Use Postgres.app (Mac), pgAdmin (Windows), or `psql` (command-line) along with the above configuration details to connect to the RDS instance.
-6. After you are done using the RDS instance, return to the RDS instance and select "Stop" under the "Instance Actions" dropdown (do not create a snapshot). We pay ~$1 per hour the database is running, so this is important =)
+6. After you are done using the RDS instance, return to the RDS instance and select "Terminate" under the "Instance Actions" dropdown (do not create a snapshot unless you made changes you want to retain). We pay ~$1 per hour = $100s per month the database is running, so this is important =)
 
 ### Local (recommended)
 If you have at least 75 GB of free disk storage on your local computer, we recommend that you load the database locally (the database will be faster for you and there's less risk of breaking the cloud database).
