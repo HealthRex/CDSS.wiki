@@ -19,7 +19,7 @@
 - If you want course credit, you can signup under BIOMEDIN 299.
 - Regular check-in (phone or in person) with Jonathan (generally every 1-2 weeks). Feel free to drop in if door's open as well.
 - Weekly (Monday) updates to Slack on your personal Goals, Accomplishments, Objectives, Issues, and Miscellania
-- Regular attendance to group meetings -> Be prepared to present or facilitate a meeting discussion ~once per quarter. Usually is just a review of what you've been working on and want feedback on, but can also be facilitating a discussion on a technique or paper / conference / topic you think the group will be interested in.
+- Regular attendance to group meetings -> Be prepared to present / facilitate ~once per quarter. Usually review what you've been working on and want feedback on, but can also be discussing a technique or paper / conference / topic you think the group will be interested in. Don't just show us something, *teach* us something. Interactive workshop, even better.
 
 - Unit testing framework: For any non-trivial code / application development, respective unit tests are expected to validate the function and programming interface for your code. Before doing any initial development or committing new changes to central source control repository, run the full suite of unit tests to verify everything still works as expected and you didn't accidentally break something else.
 
