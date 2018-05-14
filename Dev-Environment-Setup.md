@@ -7,8 +7,11 @@ If you're setting up a local environment on Mac OS or an Amazon Linux server, th
     git clone https://github.com/HealthRex/CDSS.git
     CDSS/setup/setup.sh
 
-See the contents of the setup script to figure out the steps it was trying to do for you. Otherwise, review notes on a more manual setup process if you're trying to pull together or debug certain elements are accessible under [scripts/CDSS/setupNotes.txt](https://github.com/HealthRex/CDSS/blob/master/scripts/CDSS/setupNotes.txt)
+See the contents of the setup script to figure out the steps it was trying to do for you. Otherwise, review notes on a more manual setup process if you're trying to pull together or debug certain elements
 
+[scripts/CDSS/setupNotes.txt](https://github.com/HealthRex/CDSS/blob/master/scripts/CDSS/setupNotes.txt)
+
+[DevWorkshop Notes](https://github.com/HealthRex/CDSS/blob/master/scripts/DevWorkshop/ReadMe.AWSDevEnvironment.txt) provides related step-by-step instructions for getting an Amazon Web Services compute and database instance off the ground.
 
 ## Amazon EC2
 If you end up wanting to use some cloud (AWS) servers to do computation work for you, you'll need to setup some login credentials. This may not be necessary if you're able to get most work done on your local development environment.
