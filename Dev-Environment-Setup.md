@@ -1,9 +1,13 @@
+TO DO - TO DO - TO DO - Expand out this documentation section to help people get setup under different environments (Linux, Mac OS, Windows), expectations (local vs. remote vs. no database), and purposes (web server or not).
+
+....................
+
+If you're setting up a local environment on Mac OS or an Amazon Linux server, the below may automate a lot, but process and documentation steps still need work.
+
     git clone https://github.com/HealthRex/CDSS.git
     CDSS/setup/setup.sh
 
-If the script outputs "Success!" you're ready to go.
-
-If not... See the contents of the setup script to figure out the steps it was trying to do for you. Otherwise, review notes on a more manual setup process if you're trying to pull together or debug certain elements are accessible under [scripts/CDSS/setupNotes.txt](https://github.com/HealthRex/CDSS/blob/master/scripts/CDSS/setupNotes.txt)
+See the contents of the setup script to figure out the steps it was trying to do for you. Otherwise, review notes on a more manual setup process if you're trying to pull together or debug certain elements are accessible under [scripts/CDSS/setupNotes.txt](https://github.com/HealthRex/CDSS/blob/master/scripts/CDSS/setupNotes.txt)
 
 
 ## Amazon EC2
