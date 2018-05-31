@@ -16,7 +16,7 @@
 
 # Expectations
 - If you don't have or don't know what you are working on, consider this an emergency and ask for immediate advice.
-- If you want course credit, you can signup under BIOMEDIN 299.
+- If you want course credit, you can signup under BIOMEDIN 299. Simpler to sign up for Credit/No Credit. If you sign up for a letter grade, then we'll need to work out grading criteria (e.g., A if you produce something ready to submit as a (conference) paper).
 - Regular check-in (phone or in person) with Jonathan (generally every 1-2 weeks). Feel free to drop in if door's open as well.
 - Weekly (Monday) updates to Slack on your personal Goals, Accomplishments, Objectives, Issues, and Miscellania
 - Regular attendance to group meetings -> Be prepared to present / facilitate ~once per quarter. Usually review what you've been working on and want feedback on, but can also be discussing a technique or paper / conference / topic you think the group will be interested in. Don't just show us something, *teach* us something. Interactive workshop, even better.
