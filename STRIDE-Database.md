@@ -36,6 +36,7 @@ If you have at least 75 GB of free disk storage on your local computer, we recom
 To build and access this database:
 1. Obtain access to the shared [STRIDE-Inpatient-2008-2014](https://stanfordmedicine.app.box.com/folder/2798256323) (10GB) and [STRIDE-Inpatient-2014-2017](https://stanfordmedicine.box.com/s/7nj3e9hftb0djycqkqaenaoumfryd2vz) (5GB) Box folders from Dr. Chen or Santhosh.
 2. Download the folder to your local hard drive.
+  (You may need to opt-in to use of Stanford MEDICINE Box first: http://med.stanford.edu/box/opt-in.html)
 
 ## Source vs. Derived Tables
 Our database contains two types of tables: 
