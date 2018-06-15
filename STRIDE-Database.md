@@ -66,3 +66,25 @@ This conversion process will take a long time (~days), so usually just done in b
 
 ## How do I query that?
 For examples of how to answer specific clinical research questions, see [STRIDE SQL Tutorial](https://github.com/HealthRex/CDSS/wiki/STRIDE-SQL-Tutorial).
+
+
+==============================================
+
+* stride_2008_2017
+Consolidated deidentified Stanford inpatient data from 2008-2017.
+https://stanfordmedicine.box.com/s/rck10343row27p24jsbpjs9ciajbyspc
+
+Directories (for most users, can skip to the final one that has gone through assorted pre-processing)
+- raw - Gzipped CSV files provided by STRIDE (Research IT)
+   Some manual corrections to clean up formatting errors ->
+- clean - Gzipped CSV files after some cleanup of misformatting by CDSS/stride
+  Use CDSS/stride/core/StrideLoader.py with script code to get into PostgreSQL database with schema definition
+  Use CDSSLoader scripts to run dataconversion modules into abstracted patient_item
+- medinfo_2008_2017 - PostgreSQL dumps of the above files for rapid reloading into PostgreSQL instance, as well as derived tables (e.g., patient_item).
+  Includes restore_...sql scripts to run restore commands to database instance
+
+
+
+
+
+
