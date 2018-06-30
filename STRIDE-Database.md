@@ -13,7 +13,9 @@ If you are not familiar with SQL, please refer to the following resources.
 * **SQL syntax reference:** [w3schools](https://www.w3schools.com/sql/sql_quickref.asp)
 * **psql command-line tool reference:** [PostgreSQL](https://www.postgresql.org/docs/current/static/app-psql.html)
 
-## Source vs. Derived Tables
+## Accessing the database
+Before attempting to access the database, please ensure you have completed the required [data usage training and agreements](https://github.com/HealthRex/CDSS/wiki/Data-usage-training-and-agreements).
+
 Our database contains two types of tables: 
 1. source (raw) tables directly from STARR
 2. derived (processed) tables aggregated from source tables
@@ -30,20 +32,7 @@ The `medinfo/dataconversion` package contains several scripts to pre-process the
 
 Follow the [instructions for building these tables locally](https://github.com/HealthRex/CDSS/blob/master/scripts/CDSS/cdss.md).
 
-## Accessing the database
-Before attempting to access the database, please ensure you have completed the required [data usage training and agreements](https://github.com/HealthRex/CDSS/wiki/Data-usage-training-and-agreements).
-
-There are two ways to access the data: (a) cloud storage or (b) local storage.
-
-### Local (recommended)
-If you have at least 75 GB of free disk storage on your local computer, we recommend that you load the database locally (the database will be faster for you and there's less risk of breaking the cloud database).
-
-To build and access this database:
-1. Obtain access to the shared [STRIDE-Inpatient-2008-2014](https://stanfordmedicine.app.box.com/folder/2798256323) (10GB) and [STRIDE-Inpatient-2014-2017](https://stanfordmedicine.box.com/s/7nj3e9hftb0djycqkqaenaoumfryd2vz) (5GB) Box folders from Dr. Chen or Santhosh.
-2. Download the folder to your local hard drive.
-  (You may need to opt-in to use of Stanford MEDICINE Box first: http://med.stanford.edu/box/opt-in.html)
-
-### Cloud
+### Cloud Access
 For convenience, we have hosted a copy of the database in the cloud using [Amazon Relational Database Service (RDS)](https://aws.amazon.com/rds/).
 
 To access this database:
@@ -56,22 +45,6 @@ To access this database:
 
 ## How do I query that?
 For examples of how to answer specific clinical research questions, see [STRIDE SQL Tutorial](https://github.com/HealthRex/CDSS/wiki/STRIDE-SQL-Tutorial).
-
-
-==============================================
-
-* stride_2008_2017
-Consolidated deidentified Stanford inpatient data from 2008-2017.
-https://stanfordmedicine.box.com/s/rck10343row27p24jsbpjs9ciajbyspc
-
-Directories (for most users, can skip to the final one that has gone through assorted pre-processing)
-- raw - Gzipped CSV files provided by STRIDE (Research IT)
-   Some manual corrections to clean up formatting errors ->
-- clean - Gzipped CSV files after some cleanup of misformatting by CDSS/stride
-  Use CDSS/stride/core/StrideLoader.py with script code to get into PostgreSQL database with schema definition
-  Use CDSSLoader scripts to run dataconversion modules into abstracted patient_item
-- medinfo_2008_2017 - PostgreSQL dumps of the above files for rapid reloading into PostgreSQL instance, as well as derived tables (e.g., patient_item).
-  Includes restore_...sql scripts to run restore commands to database instance
 
 
 
