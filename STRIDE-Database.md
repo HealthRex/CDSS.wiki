@@ -1,7 +1,7 @@
 ## STRIDE
 Much of our research is based on the Stanford Clinical Data Warehouse (aka STARR, formerly STRIDE).
 Our primary data source within STARR is [Epic "Clarity" database](https://www.med.upenn.edu/dac/epic-clarity-data-warehousing.html), from which STARR has provided us data for all Stanford hospital _inpatients_ from 2008 onward.
-For more information about the STARR data warehouse, see [this overview](https://med.stanford.edu/researchit/services/clinical-data-warehouse.html).
+For more information about the STARR data warehouse, see [this overview](https://med.stanford.edu/researchit/infrastructure/clinical-data-warehouse.html).
 
 ## PostgreSQL
 STARR delivers the data to us as compressed `.csv` files.
