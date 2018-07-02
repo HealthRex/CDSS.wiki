@@ -20,14 +20,14 @@ Our database contains two types of tables:
 1. source (raw) tables directly from STARR
 2. derived (processed) tables aggregated from source tables
 
-### Source Tables
+### Source Tables (STRIDE)
 As a convention, source tables are named named `stride_***`. To load these table locally, :
 1. Install a local PostgreSQL database server instance.
 2. Clone the `CDSS` GitHub repo so you have access to the `medinfo/db` utility directory.
 3. Edit the `LocalEnv.py` file to point to a new blank database you created.
 4. Follow the [instructions for loading STRIDE tables](https://github.com/HealthRex/CDSS/blob/master/stride/stride.md) either from raw CSVs or psql dump files.
 
-### Derived Tables
+### Derived Tables (CDSS / CPOE)
 The `medinfo/dataconversion` package contains several scripts to pre-process the raw data above into a `cpoeStats.sql` (**C**omputerized **P**rovider **O**rder **E**ntry statistics) schema with "one true code table" (`clinical_item`) that records the overall "vocabulary" of possible events that can happen on a patient timeline (e.g., medication X is ordered, lab result Y returns, diagnosis code Z is assigned). In this way, most patient records can be summarized in a single transaction table of patient-event-timestamp records (`patient_item`), similar to an entity-attribute-value structure. Note that these can both be problematic approaches to general database design, but here facilitates many association studies of clinical data spanning different categories (e.g., meds, diagnoses, outcomes, demographics, etc.).
 
 Generally, you will not need to do this conversion process yourself. It is very time intensive and will cause consistency problems if everyone does it separate. Typically it will be done once by a team member and the results dumped so that others can quickly just restore/copy the results. For those needing to run the conversion directly, follow the [instructions for building these tables locally](https://github.com/HealthRex/CDSS/blob/master/scripts/CDSS/cdss.md).
