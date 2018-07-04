@@ -1,7 +1,7 @@
 ### Laptop
 In order to work with patient data, you'll need a Stanford-encrypted device with the following specs:
 * 12GB+ RAM
-* 256GB+ SSD
+* 256GB+ SSD (Recommend 512GB or larger)
 
 To order a new device:
 1. Get authorization from Dr. Chen.
