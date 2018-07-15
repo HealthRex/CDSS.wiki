@@ -36,12 +36,16 @@ Generally, you will not need to do this conversion process yourself. It is very 
 For convenience, we will host copies of the database in the cloud using [Amazon Relational Database Service (RDS)](https://aws.amazon.com/rds/) or preloaded into an EC2 (Linux Server) instance.
 
 To access this database:
-1. Obtain the group Amazon credentials from Dr. Chen or Santhosh.
-2. In the [RDS dashboard](https://console.aws.amazon.com/rds/home?region=us-east-1#db-snapshots:), highlight the `healthrex-db-snapshot-2018-05-25` instance and restore a snapshot (Actions > "Restore Snapshot").
+1. Obtain the group Amazon credentials from Dr. Chen.
+2. In the [RDS dashboard](https://console.aws.amazon.com/rds/home?region=us-east-1#db-snapshots:), highlight the the database instance of instance and restore a snapshot (Actions > "Restore Snapshot").
+(`healthrex-db-snapshot-2018-05-25` has previously curated STRIDE inpatient data from 2008-2014. `stride-inpatient-2008-2017-assoc2016` has STRIDE inpatient data from 2008-2017, with AssociationAnalysis run on the 2016 data.)
 3. Note the *Endpoint*, *Port*, *Username*, and *DB Name* configuration details.
    (Retrieve default user-password combinations from shared LastPass account)
 4. Use Postgres.app (Mac), pgAdmin (Windows), or `psql` (command-line) along with the above configuration details to connect to the RDS instance.
 5. After you are done using the RDS instance, return to the RDS instance and select "Terminate" under the "Instance Actions" dropdown (do not create a snapshot unless you made changes you want to retain). We pay ~$1 per hour = $100s per month the database is running, so this is important =)
+
+Alternatively, if you want to do computing that interfaces with the database on the Amazon EC2 (Linux) servers, then you're probably better off restoring an EC2 instance that already has a copy of the respective database pre-loaded into a PostgreSQL server running right on the EC2 server.
+
 
 ## Data "gotchas"
 
