@@ -44,3 +44,25 @@ Recommended test database configuration: `Test PostgreSQL DB Config`.
 If the production RDS instance is not running, you can initialize
 We have a shared RDS instance for querying the EHR database.
 
+
+
+=========================================
+Convenience option: Restore an Amazon EC2 Instance that already has a database locally installed.
+- Look for AMI (Amazon Machine Image) (e.g., medinfo-STRIDE-inpatient-2008-2014-postgresql or medinfo-stride-inpatient-2008-2017-postgresql)
+- Restore the image to a server with the specs (CPU, RAM) that you want.
+- Login to the server as ec2-user as per prior instructions (using public key authentication)
+- `git pull` the CDSS local code directory to make sure up-to-date
+- `sudo service postgresql96 start` to make sure the local PostgreSQL server is running (should be automatically done in .bash_profile starter script)
+- Test with `psql postgres` to see if able to connect to the local database
+- CDSS/LocalEnv.py should already be edited to point to the local database server, so CDSS/medinfo/db/DBUtil.py usage should naturally point there.
+- Try running unit test suite (TestCDSS.py) to verify things working appropriately. If errors with certain dependency libraries/packages missing, then install them via yum (e.g., `sudo yum install XXX`) or pip (e.g., `pip install XXX`).
+- If need to connect to local database as postgres superuser, authentication is by local Unix account. Super user act as postgres to the default database instance.
+`sudo -u postgres psql`
+
+- Syncing database across server (e.g., RDS to EC2 or local to RDS or RDS to local, etc.)
+`pg_dump -h localhost -U localuser dbname | psql -h remotehost -U remoteuser dbname`
+Better to run in background, and "nohup" so you can logout and have it still running. But may be be difficult if need to respond to password prompt. Can export/set an environment variable for the database password `export PGPASSWORD=XXX` to preempt the password prompt, and then add background control options:
+`nohup pg_dump -h localhost -U localuser dbname | psql -h remotehost -U remoteuser dbname &> log.sync.log &`
+For example:
+`nohup pg_dump -h stride-inpatient-2008-2017-forsynctoec2.cwyfvxgvic6c.us-east-1.rds.amazonaws
+.com -U postgres stride_inpatient_2008_2017 | psql stride-inpatient-2008-2017 &> log.sync.log &`
