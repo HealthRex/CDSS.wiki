@@ -2,27 +2,26 @@ Collection of some primer reading and videos to spark some ideas of things to wo
 (Besides of course the group's own publications and videos.)
 
 Videos
-- [Michael Lauer - Transforming Epidemiology and Clinical Trials in an Era of Big Data and Small Budgets]
-(https://lane.stanford.edu/secure/edtech/?v=summer2013auth/video/grmed-08-21-2013-08r.mp4)
-Surprisingly inspirational review of state of medical research and the need for experts trained in data sciences.
+- [Michael Lauer - Transforming Epidemiology and Clinical Trials in an Era of Big Data and Small Budgets](https://lane.stanford.edu/secure/edtech/?v=summer2013auth/video/grmed-08-21-2013-08r.mp4)
+  Surprisingly inspirational review of state of medical research and the need for experts trained in data sciences.
 - [Marc Cullen - RCT's Will Never Provide Enough - In Defense of Observational Evidence](http://med.stanford.edu/irt/edtech/video/re/?v=projects/mgr-public/grmed-10-15-2014-08r.mp4)
-Good review of interplay between value of randomized controlled trials and the relevance of observational studies.
+  Good review of interplay between value of randomized controlled trials and the relevance of observational studies.
 - [Eric Strong - Why Most Published Research is Wrong](https://www.youtube.com/watch?v=OGWniRyuvVA)
-Overview from a practicing clinician and educator's perspective, trying to navigate clinical decisions in the context of confusing and conflicting research.
+  Overview from a practicing clinician and educator's perspective, trying to navigate clinical decisions in the context of confusing and conflicting research.
 
 Reviews
 - [Best Care at Lower Cost - The Path to Continuously Learning Health Care in America](https://www.nap.edu/catalog/13444/best-care-at-lower-cost-the-path-to-continuously-learning)
-In particular, I very much enjoyed Chapter 6 - Generating and Applying Knowledge in Real Time, that motivated much of my early work.
+  In particular, I very much enjoyed Chapter 6 - Generating and Applying Knowledge in Real Time, that motivated much of my early work.
 - [Is There a High Degree of Scientific Certainty in Modern Medicine?](https://www.scientificamerican.com/article/demand-better-health-care-book/)
-Surprised me over the course of medical training how most of what we do in medicine is based on somewhat arbitrary best guesses.
+  Surprised me over the course of medical training how most of what we do in medicine is based on somewhat arbitrary best guesses.
 
 
 Miscellaneous / Books (I have copies of most of these, if you're interested in browsing)
 - [Atul Gawande - The Case of the Red Leg](https://books.google.com/books/about/Complications.html?id=6yLE3tU3Gh8C)
-I don't know if there's a free version available, but this particular chapter is a riveting account of some very messy, high-stakes decisions to be made in medicine, with a cursory overview of decision analysis.
+  I don't know if there's a free version available, but this particular chapter is a riveting account of some very messy, high-stakes decisions to be made in medicine, with a cursory overview of decision analysis.
 - [Vinay Prasad, Adam Cifu - Ending Medical Reversal](https://www.amazon.com/Ending-Medical-Reversal-Improving-Outcomes/dp/1421417723)
-Medical provocateurs writing about clinical evidence and how much of what we do is proven wrong (and yet we can't stop doing it.)
+  Medical provocateurs writing about clinical evidence and how much of what we do is proven wrong (and yet we can't stop doing it.)
 - [Elisabeth Rosenthal - An American Sickness - How Healthcare Became Big Business and How You Can Take It Back](https://www.amazon.com/American-Sickness-Healthcare-Became-Business/dp/1594206759)
-Broad overview of so many financial distortions in the healthcare system. Should make you angry. Hopefully enough to channel that towards contributing to making things better. She also wrote a whole series in the New York Times on "Paying Till it Hurts" with many of the same themes.
+  Broad overview of so many financial distortions in the healthcare system. Should make you angry. Hopefully enough to channel that towards contributing to making things better. She also wrote a whole series in the New York Times on "Paying Till it Hurts" with many of the same themes.
 
 
