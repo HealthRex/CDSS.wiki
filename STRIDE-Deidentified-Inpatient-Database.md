@@ -32,7 +32,7 @@ The `medinfo/dataconversion` package contains several scripts to pre-process the
 
 Generally, you will not need to do this conversion process yourself. It is very time intensive and will cause consistency problems if everyone does it separate. Typically it will be done once by a team member and the results dumped so that others can quickly just restore/copy the results. For those needing to run the conversion directly, follow the [instructions for building these tables locally](https://github.com/HealthRex/CDSS/blob/master/scripts/CDSS/cdss.md).
 
-### Cloud Access
+### AWS (Amazon Web Services) Cloud Access
 For convenience, we will host copies of the database in the cloud using [Amazon Relational Database Service (RDS)](https://aws.amazon.com/rds/) or preloaded into an EC2 (Linux Server) instance.
 
 To access this database:
@@ -45,6 +45,24 @@ To access this database:
 5. After you are done using the RDS instance, return to the RDS instance and select "Terminate" under the "Instance Actions" dropdown (do not create a snapshot unless you made changes you want to retain). We pay ~$1 per hour = $100s per month the database is running, so this is important =)
 
 Alternatively, if you want to do computing that interfaces with the database on the Amazon EC2 (Linux) servers, then you're probably better off restoring an EC2 instance that already has a copy of the respective database pre-loaded into a PostgreSQL server running right on the EC2 server.
+See the starter notes/tutorial: [DevWorkshop - Amazon Web Services](https://github.com/HealthRex/CDSS/blob/master/scripts/DevWorkshop/ReadMe.AWSDevEnvironment.txt)
+
+### Additional Random Tips
+- If need to connect to local EC2 database as postgres superuser, authentication is by local Unix account. 
+Make the super user act as postgres to connect the default database instance: `sudo -u postgres psql`
+
+- Syncing database across server (e.g., RDS to EC2 or local to RDS or RDS to local, etc.)
+
+`pg_dump -h localhost -U localuser dbname | psql -h remotehost -U remoteuser dbname`
+
+Better to run in background, and "nohup" so you can logout and have it still running. But may be difficult if need to respond to password prompt. Can export/set an environment variable for the database password `export PGPASSWORD=XXX` to preempt the password prompt, and then add background control options:
+
+`nohup pg_dump -h localhost -U localuser dbname | psql -h remotehost -U remoteuser dbname &> log.sync.log &`
+
+For example:
+
+`nohup pg_dump -h stride-inpatient-2008-2017-forsynctoec2.cwyfvxgvic6c.us-east-1.rds.amazonaws
+.com -U postgres stride_inpatient_2008_2017 | psql stride-inpatient-2008-2017 &> log.sync.log &`
 
 
 ## Data "gotchas"
