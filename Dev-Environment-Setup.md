@@ -13,6 +13,6 @@ If you want to get a local setup on your laptop, download and install
 - PostgreSQL 9.6
 - Git
 
-See [https://github.com/HealthRex/CDSS/blob/master/setup/setup.sh] for examples on getting additional Python library dependencies installed.
+See (https://github.com/HealthRex/CDSS/blob/master/setup/setup.sh) for examples on getting additional Python library dependencies installed.
 
-See [https://github.com/HealthRex/CDSS/wiki/STRIDE-Deidentified-Inpatient-Database] for notes on the Stanford STRIDE deidentified inpatient database many of us our commonly using, and how to get a local version up.
+See (https://github.com/HealthRex/CDSS/wiki/STRIDE-Deidentified-Inpatient-Database) for notes on the Stanford STRIDE deidentified inpatient database many of us our commonly using, and how to get a local version up.
