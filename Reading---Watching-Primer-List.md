@@ -13,7 +13,7 @@ Videos
 
 Reviews
 - [Best Care at Lower Cost - The Path to Continuously Learning Health Care in America](https://www.nap.edu/catalog/13444/best-care-at-lower-cost-the-path-to-continuously-learning)
-  In particular, I very much enjoyed Chapter 6 - Generating and Applying Knowledge in Real Time, that motivated much of my early work.
+  In particular, I very much enjoyed Chapter 6 - Generating and Applying Knowledge in Real Time, that motivated much of my early work (very helpful for building Intros and Motivation for papers and proposals).
 - [Is There a High Degree of Scientific Certainty in Modern Medicine?](https://www.scientificamerican.com/article/demand-better-health-care-book/)
   Surprised me over the course of medical training how most of what we do in medicine is based on somewhat arbitrary best guesses.
 
@@ -21,6 +21,8 @@ Reviews
 Miscellaneous / Books (I have copies of most of these, if you're interested in browsing)
 - [Atul Gawande - The Case of the Red Leg](https://books.google.com/books/about/Complications.html?id=6yLE3tU3Gh8C)
   I don't know if there's a free version available, but this particular chapter is a riveting account of some very messy, high-stakes decisions to be made in medicine, with a cursory overview of decision analysis.
+- [Atul Gawande - Cowboys and Pit Crews](https://www.newyorker.com/news/news-desk/cowboys-and-pit-crews)
+  Perspective on the escalating complexity of medicine and need for disciplines from engineering and informatics to public health and economics to make modern healthcare work. I often use this material for my paper / proposal Intros.
 - [Vinay Prasad, Adam Cifu - Ending Medical Reversal](https://www.amazon.com/Ending-Medical-Reversal-Improving-Outcomes/dp/1421417723)
   Medical provocateurs writing about clinical evidence and how much of what we do is proven wrong (and yet we can't stop doing it.)
 - [Elisabeth Rosenthal - An American Sickness - How Healthcare Became Big Business and How You Can Take It Back](https://www.amazon.com/American-Sickness-Healthcare-Became-Business/dp/1594206759)
