@@ -8,7 +8,7 @@ As a prerequisite, you'll need proof of (1) recent immunizations and (2) HIPAA t
 * Mumps
 * Rubella
 * Flu
-* Tuberculosis (within the last year)
+* Tuberculosis (screening test within the last year)
 
 2. HIPAA Training: Log into AXESS with your SUNet ID and password. Select the STARS (TRAINING). Use Search Catalog to find the course by name HIPAA/Protecting Patient Privacy or number PRIV-0010.
 
@@ -16,11 +16,11 @@ As a prerequisite, you'll need proof of (1) recent immunizations and (2) HIPAA t
 Once you've completed both, follow the steps below to complete the paperwork and get your badge.
 
 1. Email Privacy Compliance (visitingobserver@stanfordhealthcare.org) and cc jonc101@stanford.edu:
-> I am a research assistant with Dr. Chen (cc'ed) in the Stanford School of Medicine, Department of Primary Care and Population Health. Per the instructions on the [Stanford Health Care volunteering page](https://stanfordhealthcare.org/for-patients-visitors/volunteering.html), I'm requesting permission to shadow Dr. Chen in the hospital. Please let me know what documentation you need from me.
+> I am a research assistant with Dr. Chen (cc'ed) in the Stanford Department of Medicine. Per the instructions on the [Stanford Health Care volunteering page](https://stanfordhealthcare.org/for-patients-visitors/volunteering.html), I'm requesting permission to shadow Dr. Chen in the hospital. Please let me know what documentation you need from me.
 
 2. Privacy Compliance will ask you to return a completed Observer Request Form. Use the following information:
 * Host: Dr. Jonathan Chen, Physician Data Scientist, Hospital Medicine
-* Department Chair: Dr. Neera Ahuja
+* Department Chair/Division Chief: Dr. Neera Ahuja
 * Address: 300 Pasteur Drive, Stanford, CA 94305
 
 4. Once your request has been approved, Privacy Compliance will ask you to turn in 3 more forms: (1) Visiting Observer Attestation, (2) Host Attestation, (3) Medical Clearance Form. 
