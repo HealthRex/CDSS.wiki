@@ -12,6 +12,9 @@ OR
 
 3. Fill out this [Stanford IRT form](https://stanford.service-now.com/it_services?id=sc_cat_item&sys_id=29046c9f4f850300045a4e328110c70d). If that link does not work, you can navigate to it from https://stanford.service-now.com/it_services (Request Something > Computers & Mobile Devices > Computers & Laptops > Order a New SoM Computer).
 
+### Other Purchases
+For other work-related purchases (e.g., extra monitor for desk, office chair, software licenses, etc.), probably easiest to just find the thing you want on the web and email the link to the admin staff (e.g., Balpreet Kaur: bkaur08@stanford.edu) to purchase for you. This way you won't have to incur a credit card charge and be stuck waiting potentially months to get reimbursed. Just CC me on the request so I can confirm the appropriate charge account.
+
 ### Stanford Medicine Box
 For undergraduates or those with previous Stanford University Box accounts, you will need to convert to a Stanford Medicine Box. To do so, opt-in to Stanford Medicine Box via this form here: http://med.stanford.edu/box/opt-in.html
 
