@@ -12,6 +12,10 @@ OR
 
 3. Fill out this [Stanford IRT form](https://stanford.service-now.com/it_services?id=sc_cat_item&sys_id=29046c9f4f850300045a4e328110c70d). If that link does not work, you can navigate to it from https://stanford.service-now.com/it_services (Request Something > Computers & Mobile Devices > Computers & Laptops > Order a New SoM Computer).
 
+OR 
+
+4. Just pick something from a store and have an admin purchase for you. This will likely be much faster than either of the above (though you then have to take care of the initial software, encryption, and network compliance setup that IRT would do).
+
 ### Other Purchases
 For other work-related purchases (e.g., extra monitor for desk, office chair, software licenses, etc.), probably easiest to just find the thing you want on the web and email the link to the admin staff (e.g., Balpreet Kaur: bkaur08@stanford.edu) to purchase for you. This way you won't have to incur a credit card charge and be stuck waiting potentially months to get reimbursed. Just CC me on the request so I can confirm the appropriate charge account.
 
@@ -23,4 +27,4 @@ If you want to attend a conference, the lab will generally cover expenses if you
 If you get a paper accepted at a conference, you're also in a very strong position to find a (student) travel award to cover expenses.
 
 ### Publication Expenses
-If you get a paper accepted for publication with an option for Open Access, generally okay and better for us to just pay for Open Access (increases accessibility and citations).
+If you get a paper accepted for publication with an option for Open Access, generally okay and better for us to just pay for Open Access (increases accessibility and citations) in the vain of open science practices.
