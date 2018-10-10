@@ -1,4 +1,4 @@
-Workflow for LabNormalityPredictionPipeline.py: 
+Workflow for **LabNormalityPredictionPipeline**.py: 
 (1) _build_raw_feature_matrix, 
 (2) _build_processed_feature_matrix, and 
 (3)_train_and_analyze_predictors. 
@@ -15,5 +15,5 @@ Among these, (1) will be mostly affected if we are changing the data source (i.e
 
 (1.3) calls Class FeatureMatrix's _build_matrix (which calls its _factory to gather all TempFile iterators of various features and write into row-by-row, or episode-by-episode).  
 
-Routine change for ComponentNormalityPredictionPipeline.py: 
+Routine change for **ComponentNormalityPredictionPipeline**.py: 
 (1.1.1) To _get_random_patient_list, instead of doing two steps and applying 'RANDOM()' in the SQLQuery, do one query that obtains all relevant patients, compute their mean, and use numpy.random.choice to randomly pick. 
