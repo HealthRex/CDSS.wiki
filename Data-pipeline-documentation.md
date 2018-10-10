@@ -1,4 +1,3 @@
-Workflow for LabNormalityPredictionPipeline.py: __init__, Call SupervisedLearningPipeline's __init__, then _build_raw_feature_matrix, _build_processed_feature_matrix, and  
-_train_and_analyze_predictors.
+Workflow for LabNormalityPredictionPipeline.py: (1) _build_raw_feature_matrix, (2) _build_processed_feature_matrix, and (3)_train_and_analyze_predictors.
 
 For _build_raw_feature_matrix(), it basically calls Class LabNormalityMatrix's __init__ function, which _query_patient_episodes (by randomly querying patients who ordered the panel before, and do a CORE query of basic information of these patients' episodes), _add_features (let _factory to write the following feature into TempFiles: 1.prev panel cnts, 2.summary features of components, 3.other general features in Class FeatureMatrix, including time, demographic, treatment_team, comorbidity, flowsheet, and general lab_components), and calls Class FeatureMatrix's _build_matrix (which calls its _factory to gather all TempFile iterators of various features and write into row-by-row, or episode-by-episode).  
