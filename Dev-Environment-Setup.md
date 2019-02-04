@@ -23,3 +23,7 @@ Basic dev skills recommended
 - Python programming (including object-oriented programming and automated unit testing)
   https://wiki.python.org/moin/BeginnersGuide
 - SQL queries (mostly to pull things out of databases)
+
+Windows dev environment notes
+- Example profile script to setup command-line environment variables for Windows dev environment
+  https://github.com/HealthRex/CDSS/blob/master/setup/windows.profile.bat
