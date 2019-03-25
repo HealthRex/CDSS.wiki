@@ -30,3 +30,9 @@ Miscellaneous / Books (I have copies of most of these, if you're interested in b
 - [Google Crash Course on Framing Machine Learning Problems](https://developers.google.com/machine-learning/problem-framing/)
 - [John Brush - The Science and the Art of Medicine](https://www.amazon.com/Science-Art-Medicine-J-Brush/dp/0990961370)
   Quick simple read on different decision making concepts and evidence based medicine interpretation that doctors should (but often don't) understand.
+
+
+Thoughts on Giving Oral Presentations
+- [Life After Death by PowerPoint](https://www.youtube.com/watch?v=KbSPPFYxx3o) - Fun comedy routine on ridiculous things people do with PowerPoint. Mostly for fun, but you can see a lot of it is real.
+- [How to avoid Death by PowerPoint](https://www.youtube.com/watch?v=Iwpi1Lm6dFo) - More prescriptive review on specific design techniques and guidelines for slide construction.
+- [Magic as Public Speaking](https://youtu.be/M_oszzYm9uQ) - Fun talk by a stage magician as an analogy on how to deliver a public presentation.
