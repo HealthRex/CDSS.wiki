@@ -1,5 +1,5 @@
 
-![](https://github.com/HealthRex/CDSS/blob/master/scripts/LabTestAnalysis/images/sb_pipelin.png)
+![](https://github.com/HealthRex/CDSS/blob/master/scripts/LabTestAnalysis/images/sb_pipeline.png)
 
 ## STRIDE
 Much of our research is based on the Stanford Clinical Data Warehouse (aka STARR, formerly STRIDE).
