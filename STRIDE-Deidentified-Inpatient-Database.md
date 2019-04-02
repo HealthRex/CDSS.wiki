@@ -1,3 +1,5 @@
+![](https://github.com/HealthRex/CDSS/blob/master/scripts/LabTestAnalysis/images/sb_pipeline.png)
+
 ## STRIDE
 Much of our research is based on the Stanford Clinical Data Warehouse (aka STARR, formerly STRIDE).
 Our primary data source within STARR is [Epic "Clarity" database](https://www.med.upenn.edu/dac/epic-clarity-data-warehousing.html), from which STARR has provided us data for all Stanford hospital _inpatients_ from 2008 onward.
