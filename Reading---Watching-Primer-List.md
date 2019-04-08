@@ -10,6 +10,8 @@ Videos
   Overview from a practicing clinician and educator's perspective, trying to navigate clinical decisions in the context of confusing and conflicting research.
 - [Leonard D'AVolio - Big Data and Machine Learning in Healthcare: How, Why, and When](https://www.youtube.com/watch?v=kqdfkkAdwxw)
   Overview of potential applications in healthcare with perspective on policy and economic drivers that will override technology solutions.
+- [PBS - Sick Around America](https://video.wttw.com/video/frontline-sick-around-america/)
+  Older video just before ACA was passed, but paints a compelling (if grim) picture of how nasty the problems in healthcare can be.
 
 Reviews
 - [Best Care at Lower Cost - The Path to Continuously Learning Health Care in America](https://www.nap.edu/catalog/13444/best-care-at-lower-cost-the-path-to-continuously-learning)
