@@ -17,7 +17,7 @@ If you want to get a local setup on your laptop, download and install
 
 See (https://github.com/HealthRex/CDSS/blob/master/setup/setup.sh) for examples on getting additional Python library dependencies installed.
 
-See (https://github.com/HealthRex/CDSS/wiki/STRIDE-Deidentified-Inpatient-Database) for notes on the Stanford STRIDE deidentified inpatient database many of us our commonly using, and how to get a local version up.
+See (https://github.com/HealthRex/CDSS/wiki/STARR-STRIDE-Deidentified-Database) for notes on the Stanford STRIDE deidentified inpatient database many of us our commonly using, and how to get a local version up.
 
 Basic dev skills recommended
 - Unix command-line use (digital notebooks and interactive parsers good for playing around, but eventually you'll need to produce and execute reusable code modules. Respectively, being able to SSH connect and remote control a server).
