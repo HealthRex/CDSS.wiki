@@ -1,11 +1,13 @@
 
 ![](https://github.com/HealthRex/CDSS/blob/master/scripts/LabTestAnalysis/images/sb_pipeline.png)
 
-## STRIDE
+## STRIDE (Inpatient)
 Much of our research is based on the Stanford Clinical Data Warehouse (aka STARR, formerly STRIDE).
 Our primary data source within STARR is [Epic "Clarity" database](https://www.med.upenn.edu/dac/epic-clarity-data-warehousing.html), from which STARR has provided us data for all Stanford hospital _inpatients_ from 2008 onward.
 For more information about the STARR data warehouse, see [this overview](https://med.stanford.edu/researchit/infrastructure/clinical-data-warehouse.html).
 You can look online for a [data dictionary](https://med.stanford.edu/content/dam/sm/researchit/Content/STARR-Data-Dictionary.pdf), though ultimately a lot requires just browsing through the data tables and reconstructing what everything means.
+
+In 2019, we now have access to a version of the database that includes both inpatient and outpatient cases (essentially the "STARR Tahoe Datalake), accessible via a Google BigQuery interface (functionally it looks like querying a SQL database). [Data Dictionary](https://docs.google.com/spreadsheets/d/1nX5hxg4nHEYn6mFH7FbMLTahpe_nAGsrhVjXjMchVQc/edit?usp=sharing)
 
 ## PostgreSQL
 STARR delivers the data to us as compressed `.csv` files.
