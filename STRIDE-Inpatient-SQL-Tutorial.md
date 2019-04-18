@@ -1,7 +1,7 @@
 ## Purpose
 One of the main challenges in working with a clinical database is translating a clinical research question into the structured data query/queries necessary to address it. Doing so requires you to build familiarity with clinical nomenclature, SQL syntax, database schema, data collection limitations, etc.
 
-This tutorial is *not* meant to provide a comprehensive overview of any of those things. Instead, it simply walks through a sequence of increasingly complex questions to demonstrate techniques for figuring out how to answer them.
+This tutorial is *not* meant to provide a comprehensive overview of any of those things. Instead, it simply walks through a sequence of increasingly complex questions to demonstrate techniques for figuring out how to answer them with a deidentified inpatient STRIDE database loaded into a PostgreSQL database server. For a more general SQL tutorial, see: https://www.w3schools.com/sql/default.asp
 
 In particular, this tutorial will focus on the following:
 1. How do I figure out what's even *in* the database?
