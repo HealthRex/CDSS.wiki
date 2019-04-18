@@ -25,7 +25,7 @@ Basic dev skills recommended
 - Python programming (including object-oriented programming and automated unit testing)
   https://wiki.python.org/moin/BeginnersGuide
 - SQL queries (mostly to pull things out of databases)
-  https://www.w3schools.com/sql/sql_quickref.asp
+  https://www.w3schools.com/sql/default.asp
 - The [Computational Social Science Course](https://5harad.com/mse231/) has a nice introductory lab workshop that reviews many basic data manipulation concepts in [R-dplyr, Unix command line, Python streaming](https://drive.google.com/open?id=0B01s8toiGe4NQVgwcFprTlU3UkE)
 
 Windows dev environment notes
