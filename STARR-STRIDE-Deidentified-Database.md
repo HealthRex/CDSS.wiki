@@ -82,7 +82,7 @@ That being said, we still need to do research. Therefore, our approach is simply
 * _Inconsistent proc_id:proc_code mapping_: `stride_order_proc` models all procedures ordered at the hospital. Each unique procedure type is defined by a `proc_id:proc_code` pair. However, this mapping changes in 2014 (e.g. `proc_code` LABA1C maps to `proc_id` 472505 in 2010 and 1036 in 2016). We model these two pairs as a single `clinical_item`.
 
 ## How do I query that?
-For examples of how to answer specific clinical research questions, see [STRIDE SQL Tutorial](https://github.com/HealthRex/CDSS/wiki/STRIDE-SQL-Tutorial).
+For examples of how to answer specific clinical research questions, see [STRIDE SQL Tutorial](https://github.com/HealthRex/CDSS/wiki/STRIDE-Inpatient-SQL-Tutorial) or the [SQL Dev Workshop](https://github.com/HealthRex/CDSS/blob/master/scripts/DevWorkshop/ReadMe.SQLQuery.txt) for directed examples on learning how to query for information out of the database.
 
 
 
