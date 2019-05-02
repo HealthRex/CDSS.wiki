@@ -1,1 +1,1 @@
-(edit)[https://github.com/HealthRex/CDSS/tree/master/scripts/DevWorkshop/GoogleCloudPlatform]
+[edit](https://github.com/HealthRex/CDSS/tree/master/scripts/DevWorkshop/GoogleCloudPlatform)
