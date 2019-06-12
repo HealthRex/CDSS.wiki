@@ -27,6 +27,7 @@ Basic dev skills recommended
 - SQL queries (mostly to pull things out of databases)
   https://www.w3schools.com/sql/default.asp
 - The [Computational Social Science Course](https://5harad.com/mse231/) has a nice introductory lab workshop that reviews many basic data manipulation concepts in [R-dplyr, Unix command line, Python streaming](https://drive.google.com/open?id=0B01s8toiGe4NQVgwcFprTlU3UkE)
+- Review the [DevWorkshop](https://github.com/HealthRex/CDSS/tree/master/scripts/DevWorkshop) code directory for various tutorials on core tools and skills, such as practicing SQL queries, unit testing, PivotTables, and more.
 
 Windows dev environment notes
 - Example profile script to setup command-line environment variables for Windows dev environment
