@@ -14,11 +14,15 @@
   Sharing mechanism for most clinical data files
 
 # Expectations
-- If you don't have or don't know what you are working on, consider this an emergency and ask for immediate advice.
-- If you want course credit, you can signup under BIOMEDIN 299. Simpler to sign up for Credit/No Credit. If you sign up for a letter grade, then we'll need to work out grading criteria (e.g., A if you produce something ready to submit as a (conference) paper).
-- Regular check-in (phone or in person) with Jonathan (generally every 1-2 weeks). Feel free to drop in if door's open as well.
+- If you don't have or don't know what you are supposed to be working on, consider this an emergency and ask for immediate advice.
+- Regular check-in (phone or in person) with Jonathan (generally every 1-2 weeks). Even if my meeting calendar looks full, you can request and I'll make extra time if you need support. This is much better than not asking for help, and then flailing afterwards.
 - Weekly (Monday) updates to Slack on your personal Goals, Accomplishments, Objectives, Issues, and Miscellania
+  - Goals: Months to years. Often helpful to frame these as a paper or conference submission, with a due date to aim for.
+  - Accomplishments: What did you get done in the past week?
+  - Objectives: What do you plan to get done in the next week? Even better to schedule milestones for the next 10 weeks.
+  - Issues: What challenges are you facing that you may want some support for?
 - Regular attendance to group meetings -> Be prepared to present / facilitate ~once per quarter. Usually review what you've been working on and want feedback on, but can also be discussing a technique or paper / conference / topic you think the group will be interested in. Don't just show us something, *teach* us something. Interactive workshop, even better.
+- If you want course credit, you can signup under BIOMEDIN 299. Remind me if you did this at the beginning of the quarter. Simpler to sign up for Credit/No Credit. If you sign up for a letter grade, then we'll need to work out grading criteria (e.g., A if you produce something ready to submit as a (conference) paper).
 
 - Unit testing framework: For any non-trivial code / application development, respective unit tests are expected to validate the function and programming interface for your code. Before doing any initial development or committing new changes to central source control repository, run the full suite of unit tests to verify everything still works as expected and you didn't accidentally break something else.
 
@@ -26,5 +30,5 @@
 Complete the respective Data Usage and Training Agreements as needed first
 https://github.com/HealthRex/CDSS/wiki/Data-usage-training-and-agreements
 
-- Gari Clifford's lab site has a detailed and thoughtful perspective on academic (computational) work. E.g., What to expect for authorship, letters of reference, code sharing, etc. Most of it shouldn't be an issue, yet each point was written because it came up with someone before. http://gdclifford.info/ethics
-- Another nice lab manual. More for a biology lab, so discussion on reagents don't apply, but general principles on roles and expectations are good. https://docs.google.com/document/d/1phmA17c_hkAfLZN1yMXtFlCYlEqXEc8izEQsfoqgdTY/edit?usp=drivesdk 
+- [Gari Clifford's lab site](http://gdclifford.info/ethics) has a detailed and thoughtful perspective on academic (computational) work. E.g., What to expect for authorship, letters of reference, code sharing, etc. Most of it shouldn't be an issue, yet each point was written because it came up with someone before. 
+- [Another nice lab manual](https://docs.google.com/document/d/1phmA17c_hkAfLZN1yMXtFlCYlEqXEc8izEQsfoqgdTY/edit?usp=drivesdk). More for a biology lab, so discussion on reagents don't apply, but general principles on roles and expectations are good.
