@@ -6,7 +6,6 @@
   Get onboard here to facilitate intragroup communication
     - group-meeting: Channel to subscribe to if you will be attending group meetings (time/place/subject announcements)
     - weekly-update: Channel for posting your weekly updates
-    - aws-log: Channel to monitor if you'll be using Amazon Web Services
 - [Group Calendar](https://calendar.google.com/calendar/embed?src=stanford.healthrex%40gmail.com&ctz=America%2FLos_Angeles): 
   Publicly accessible to track group meetings, events, log when you will be out-of-town, etc. stanford.healthrex@gmail.com 
 - LastPass Share
@@ -28,3 +27,4 @@ Complete the respective Data Usage and Training Agreements as needed first
 https://github.com/HealthRex/CDSS/wiki/Data-usage-training-and-agreements
 
 - Gari Clifford's lab site has a detailed and thoughtful perspective on academic (computational) work. E.g., What to expect for authorship, letters of reference, code sharing, etc. Most of it shouldn't be an issue, yet each point was written because it came up with someone before. http://gdclifford.info/ethics
+- Another nice lab manual. More for a biology lab, so discussion on reagents don't apply, but general principles on roles and expectations are good. https://docs.google.com/document/d/1phmA17c_hkAfLZN1yMXtFlCYlEqXEc8izEQsfoqgdTY/edit?usp=drivesdk 
