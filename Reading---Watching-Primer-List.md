@@ -30,6 +30,7 @@ Miscellaneous / Books (I have copies of most of these, if you're interested in b
 - [Elisabeth Rosenthal - An American Sickness - How Healthcare Became Big Business and How You Can Take It Back](https://www.amazon.com/American-Sickness-Healthcare-Became-Business/dp/1594206759)
   Broad overview of so many financial distortions in the healthcare system. Should make you angry. Hopefully enough to channel that towards contributing to making things better. She also wrote a whole series in the New York Times on "Paying Till it Hurts" with many of the same themes.
 - [Google Crash Course on Framing Machine Learning Problems](https://developers.google.com/machine-learning/problem-framing/)
+Not a technical review, but a very nice overview on how to frame problems that are (or are NOT) good to approach with machine learning.
 - [John Brush - The Science and the Art of Medicine](https://www.amazon.com/Science-Art-Medicine-J-Brush/dp/0990961370)
   Quick simple read on different decision making concepts and evidence based medicine interpretation that doctors should (but often don't) understand.
 
