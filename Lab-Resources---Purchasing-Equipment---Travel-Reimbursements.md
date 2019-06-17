@@ -8,6 +8,8 @@ To order a new device:
 2. Just pick something from an (online) store and have admin staff purchase for you. 
 There are internal IRT request methods (linked below), but they have often been a disaster with dropped messages and lack of follow through. The flip side is that you will have to take care of the initial software, encryption, and network compliance setup that IRT could do.
 
+OR 
+
 ?. Fill out request for standard models IRT has in stock?
 https://docs.google.com/a/stanford.edu/forms/d/e/1FAIpQLSfKtrM_ToL1fnzuFg8SWJ5TeuhbgABzVkiarHjaBBnirJlZvA/viewform?c=0&w=1
 
@@ -25,6 +27,16 @@ For undergraduates or those with previous Stanford University Box accounts, you 
 ### Conferences / Travel
 If you want to attend a conference, the lab will generally cover expenses if you get a first author paper or oral presentation accepted at the conference (or have "credit" from a recent first author paper published in a journal).
 If you get a paper accepted at a conference, you're also in a very strong position to find a (student) travel award to cover expenses.
+
+To get reimbursed for travel and conference expenses, do the following:
+
+1) Before your trip/conference, fill out the following form:
+https://web.stanford.edu/group/fms/fingate/docs/certification_student.pdf
+
+2) Keep a receipt of all expenses
+ 
+3) After your trip/conference, email our admin support (see group website) and copy Jonathan with line items and a total expense to be reimbursed.
+
 
 ### Publication Expenses
 If you get a paper accepted for publication with an option for Open Access, generally okay and better for us to just pay for Open Access (increases accessibility and citations) in the vain of open science practices.
