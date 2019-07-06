@@ -1,6 +1,6 @@
 Primary tech stack includes
 - Python 2.7 (scipy, pandas, scikit-learn, matplotlib)
-- PostgreSQL 9.6
+- PostgreSQL 9.6 (getting replaced more with an online Google BigQuery database)
 - R in use more sporadically for certain statistical analyses (e.g., propensity score matching)
 - HTML/JavaScript for web applications
 - Git(Hub) for source control, issue+project tracking, Wiki notes
@@ -26,6 +26,7 @@ Basic dev skills recommended
   https://wiki.python.org/moin/BeginnersGuide
 - SQL queries (mostly to pull things out of databases)
   https://www.w3schools.com/sql/default.asp
+  https://cloud.google.com/bigquery/docs/how-to
 - The [Computational Social Science Course](https://5harad.com/mse231/) has a nice introductory lab workshop that reviews many basic data manipulation concepts in [R-dplyr, Unix command line, Python streaming](https://drive.google.com/open?id=0B01s8toiGe4NQVgwcFprTlU3UkE)
 - Review the [DevWorkshop](https://github.com/HealthRex/CDSS/tree/master/scripts/DevWorkshop) code directory for various tutorials on core tools and skills, such as practicing SQL queries, unit testing, PivotTables, and more.
 
