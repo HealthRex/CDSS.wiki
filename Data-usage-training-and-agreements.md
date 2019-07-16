@@ -1,8 +1,8 @@
 Before accessing or analyzing patient health information, you must complete the following steps.
 1. [Collaborative Institutional Training Initiative (CITI)](https://about.citiprogram.org/en/homepage/) Biomedical Research Training
 2. [Stanford Training and Registration System (STARS)](https://axess.sahr.stanford.edu/group/guest/stars-training) HIPAA Training
-- Alternatively, complete the Population Health Sciences data security training and agreements process below
 3. [Data Privacy Obligations Statement](https://redcap.stanford.edu/plugins/approvals/privacy/index.php?record=248) Link to "Collaborator Attestation"
+4. If you will be access identifiable patient data (e.g., notes or real dates) then you will also need to be added as personnel to an approved [IRB protocol](https://eprotocol.stanford.edu/mydashboard). This can usually be completed within a few days.
 
 ### CITI Biomedical Research Training
 1. Register with your Stanford SUNet ID.
