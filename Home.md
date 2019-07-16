@@ -8,10 +8,10 @@
     - weekly-update: Channel for posting your weekly updates
 - [Group Calendar](https://calendar.google.com/calendar/embed?src=stanford.healthrex%40gmail.com&ctz=America%2FLos_Angeles): 
   Publicly accessible to track group meetings, events, log when you will be out-of-town, etc. stanford.healthrex@gmail.com 
-- LastPass Share
-  Password management tool to, among other things, login to shared Amazon Web Server account
 - Box (Stanford Medicine)
   Sharing mechanism for most clinical data files
+- Google BigQuery
+  Converging here for non-PHI readonly database hosting
 
 # Expectations
 - If you don't have or don't know what you are supposed to be working on, consider this an emergency and ask for immediate advice.
@@ -24,7 +24,7 @@
 - Regular attendance to group meetings -> Be prepared to present / facilitate ~once per quarter. Usually review what you've been working on and want feedback on, but can also be discussing a technique or paper / conference / topic you think the group will be interested in. Don't just show us something, *teach* us something. Interactive workshop, even better.
 - If you want course credit, you can signup under BIOMEDIN 299. Remind me if you did this at the beginning of the quarter. Simpler to sign up for Credit/No Credit. If you sign up for a letter grade, then we'll need to work out grading criteria (e.g., A if you produce something ready to submit as a (conference) paper).
 
-- Unit testing framework: For any non-trivial code / application development, respective unit tests are expected to validate the function and programming interface for your code. Before doing any initial development or committing new changes to central source control repository, run the full suite of unit tests to verify everything still works as expected and you didn't accidentally break something else.
+- Unit testing framework: For any non-trivial code / application development, I expect respective unit tests to validate the function and programming interface for your code. Before doing any initial development or committing new changes to central source control repository, run the full suite of unit tests to verify everything still works as expected and you didn't accidentally break something else.
 
 - Most data files will be shared by Stanford Medicine's Box system that is considered safe for PHI (Protected Health Information). Make sure you do not release this data beyond your own encrypted hardware. If you do not already have access, you may need to "opt-in" [here](http://med.stanford.edu/box/opt-in.html) to access to Stanford Medicine's Box system.
 Complete the respective Data Usage and Training Agreements as needed first
