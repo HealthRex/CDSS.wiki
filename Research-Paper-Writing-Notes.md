@@ -1,3 +1,158 @@
-Draft of notes and tips for writing research papers
+“If it wasn’t published, it didn’t happen.” Advice from my undergrad department chair that I didn’t understand very well at the time. While we should always be doing good work for the sake of doing good work, you get very close to zero credit for anything in the University unless you can communicate it through a peer-reviewed publication. If you complete 80% of a research project, but don’t actually finish and publish it, your CV/resume will look an awful lot like you did not do anything.
 
-https://docs.google.com/document/d/1T0LDTqToyUbbm0zArKy6oD-82Zdg-5VoFQ5UKb5qdrI/edit?usp=sharing
+# Tips and Guides
+Writing scientific papers is a big topic, but you can find good tips such as in the links below. 
+- [Ten simple rules for writing research papers](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003453). PLoS Comput Biol. 2014
+- [Ten simple rules for getting published](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.0010057). PLoS Comput Biol. 2005
+- [Ten simple rules for scientists: Improving your writing productivity](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1006379). PLoS Comput Biol. 2018
+
+Collected below are summary tips that have helped me work through my own writing. See also notes I’ve collected from workshops and mentors on [research grant proposal writing](https://github.com/HealthRex/CDSS/wiki/Research-Grant-Proposal-Writing-Notes). I’ve found that getting better at proposal writing directly corresponds to writing better research paper sections Intro (Significance and Innovation), Objective (Specific Aim), and Methods (Research Strategy) sections.
+
+# Outline a Template
+Like [Test Driven Development](http://agiledata.org/essays/tdd.html), for paper writing.
+Before you start writing down paragraphs, sketch out the basic outline and logical flow of the paper. Finding an existing paper you like to copy their structure, but beware of different formats like Nature/Science that put the Methods section at the end. You should be able to do this at the proposal phase, before any research experiments have even been done. Bonus points if you create placeholder figures/tables that you can fill in with real data once your experiments are completed. This makes it much easier to drive your primary research experiments and development when you have defined fill-in-the-blanks to tackle.
+
+Look for research reporting guidelines that match your study type. Particularly for clinically oriented journals, the checklists may even be required to reassure them you’ve done a valid study if they don’t have the relevant editorial expertise to fully understand it.
+- TRIPOD - Individual prediction models (closest for supervised machine learning)
+- STROBE - Observational research
+- SQUIRE - Quality improvement
+- CONSORT - Clinical trials
+
+
+# Objective/Hypothesis Statement ~ Specific Aim 
+Perhaps the most important sentence in the entire document. As a peer reviewer, I specifically search for this statement and evaluate the paper based on whether it achieved the stated Objective.
+
+End the Introduction with the Objective statement that boil downs WHAT you are doing in this study into one (maybe two) sentences. Don't describe background context, methods, interpretation or potential future directions here. Those other items are material for the Intro (WHY), Methods (HOW), and Discussion. The Objective statement should closely map to a plain Specific Aim statement.
+
+- Aim: **Achievable state** of the world or knowledge.
+- Specific: Defined well enough that an **external** observer can **verify** whether the aim was completed (even if they do not fully understand how).
+
+Ideally phrased in hypothesis answering form, "Determine whether X is better than Y by measurement A." If more open-ended, data-mining, avoid sounding like a fishing expedition: "We will explore XYZ," by framing as: "Determine which of XYZ is best by measurement A."
+
+Hypothesis answering format can be hard with computational work, which is often more about creating a function/capability than answering a question. The research question could be how well that created function works, but beware of how to define your benchmark for success.
+
+High Jump vs. Long Jump: In a high jump, you either jump over the bar or you don’t. Danger. If your method, tool, intervention has to achieve X% performance to be useful, what if your best results are short by a few percent? Is your whole project dead in the water after you spent months on it? In a long jump, just jump as far as you can, and record how far you got. No matter what, you’ll have a number to report and learn from, though you’ll still want some practical benchmark to compare against.
+
+Setting the Bar vs. Raising the Bar: In an established field with a defined competitive landscape (e.g., ImageNet, Kaggle competitions, CASP protein structure prediction, etc.) you are trying to raise the bar by squeezing out a couple percent more accuracy than the state-of-the-art. Danger. This quickly becomes very hard to do with diminishing asymptotic returns. If you miss the top score by a fraction of a percent, you get to be the first loser that no one remembers. You can instead try to _set_ the bar by defining and tackling a new problem. No matter how good or bad your results are, you _are_ the state-of-the-art, because no one else has even tried. Nice, but you’ll instead have to invest effort in your Introduction section to justify why anyone cares about this new problem definition.
+
+Examples: “Our objective is to...”
+- “Show that X is better than Y.” 
+  - Danger. If you set out to “show” something, that means you’ve already decided on the conclusion. Most likely you’re biased in your interpretation (probably because you want your preferred method, tool, or invention to look great).
+  - If you really do know that X is better than Y, then you already know the answer. This is not research, this is a programming exercise. 
+  - If needed, try instead: “Determine how much better X is than Y.”
+  - What if your study ends up showing Y is better than X? Would you still publish this? A good question is important regardless of which way the results emerge.
+
+- “Cure cancer” or “end poverty.”
+  - No, these are not achievable states.
+- “Develop and test an intervention to reduce cancer mortality” or to “increase access to healthcare without increasing costs.”
+  - Okay, these may be possible, but now make it specific…
+
+- “Develop models to predict patient mortality.”
+  - No, this is not specific. How can you (or an external observer) tell if you’ve done a good or bad job of this?
+- “Develop and validate models to predict inpatient mortality for patients with severe sepsis with superior accuracy and lead-time than existing standard-of-care prognosis scores (e.g., APACHE, SAPS).”
+  - Okay, I will be able to tell at the end whether you have successfully completed this objective or not, even though I still may be wondering whether it is worth answering this question → Introduction to motivate WHY this is worth doing.
+
+# Writing vs. Editing
+Make a clear distinction between these two phases. Otherwise you can get stuck in writer’s block while your inner critic stops you from writing anything. I’ve tried writing Intro sections on a blank page, knowing that it must be compelling, and two hours later found that I’d written two sentences. This will not work. Just write down a semi-formed stream of consciousness with everything that might be important to fill out your template outline, knowing that you will come back in the next phase to repeatedly edit it back down into something compelling.
+
+# Writing Order
+Rough order I try to tackle writing a paper:
+- Objective: WHAT is the study going to do?
+- Methods: HOW was the study done? Plain, boring instruction manual with appropriate level of detail for a reviewer to evaluate and possibly reproduce what you did. Minimal to no value judgements or justifications here (that goes in Intro and Discussion).
+- Results: Plain statement of the facts, figures, and findings of your study. Better if in graphical and tabular formats. Minimal to no interpretations here (that goes in Discussion).
+- Introduction: WHY should anyone care about your study question?
+  - I start with the prior sections (Methods and Results) because they are much easier plain reporting of what you did. Introduction is where more rhetorical structure and story-writing helps to motivate your work.
+  - Think Significance (and Innovation) sections of a research proposal. Lead with someone dead or dying within the first two sentences, point to the cause being an unsolved problem in the world, and connect to how your study directly addresses at least part of that problem.
+  - Manipulate your reader’s emotions from being outraged that such a terrible problem remains unsolved in the world, and then bring them to relief and joy that your study is directly addressing the problem.
+- Discussion:
+  - Lead with a summary of the most important findings in the Results followed by your interpretation of the implications of your findings. So you found that X is greater than Y. What does that mean for the world at large?
+  - Limitations: Essential section to illustrate an understanding of how issues could alter your study conclusions. Try to end with an up-spin of how you mitigated those risks with replication, sensitivity analysis, external references, or ongoing work. This is great to proactively intercept reviewer critiques, but don't try to address every possible critique in advance. There are hundreds of limitations and issues with every study, and you could spin your wheels trying to proactively address things that no one cares about. If you’re not sure what issues reviewers will care about, you can just ask them (i.e., submit the paper).
+  - Future Directions? Don’t bother. Nobody cares what you promise you might do in the future. Just report on what you actually did do, and an intelligent reader will decide for themselves if there’s anything worth doing next.
+- Conclusion: 
+  - End with a brief one to two sentence statement that directly answers the Objective statement/question.
+  - Do NOT overreach. Common reason a paper will be killed in peer review is if the conclusions do not entail from the results.
+  - Examples:
+    - “In conclusion, we find that our algorithm can diagnose X with 10% greater accuracy than a panel of human experts.” Fair.
+    - “In conclusion, we find that our algorithm is smarter than humans, and therefore millions of lives can be saved if we replaced humans with our algorithm.” I don’t think so. Save that for the press release hype if you feel like it.
+    - “In conclusion, computers have far more search and memory capacity than humans.” This is probably true, but is not a conclusion from this study’s results. This could go in the Discussion of general implications (preferably backed by citations), but restrict your Conclusion statement to only what directly follows from your own study results.
+- Abstract: Summarize all of the above in few words. I like structured abstracts to make sure you hit the key elements. I expect plain reporting of at least the primary outcome numbers here, and not just a vague conclusion statement.
+- Cover Letter: Journals may require some specific statements here on authorship contributions and conflicts of interest. Further opportunity to hook the editor with a couple paragraphs before they throw away your paper before even getting to external peer review. Reference related papers in the same journal to illustrate how your study makes a directly valuable contribution that advances the discussion already being published in the journal.
+
+# Writing like Coding
+Every section and sentence in a paper should be like lines of code in a computer program. A deliberate logical flow of dependencies from one to another. You cannot just add or remove random lines of code into a program where they don’t make sense, and you can’t put them out-of-order. Try to “execute” every sentence of your paper in your reader’s brain to precisely mind control them towards the specific conclusion you want.
+
+# Editing - Subtractive Design
+Once you’ve got a whole draft down, I enjoy this phase to go back and ruthlessly cut down and rewrite everything. Many specific tips you can pick up such as avoid adverbs (just state the facts), rewrite sentences with 2+ commas, use parallel construction to simplify repetitive phrases, and more from references like Strunk and White’s The Elements of Style for vigorous writing that has no unnecessary words or sentences. A simple unifying heuristic that helps me:
+
+**Rewrite as if you have to pay $1 for every word that ends up in your manuscript.** (Not far from the truth given open access publication fees these days!) This will prompt you to make every important point you need to make, and nothing else, using the fewest words possible. Ruthlessly kill any fluff or tangents, and all that’s left will be highly concentrated with meaning. An odd analogy, but I enjoyed this article about video game design: http://www.sirlin.net/articles/subtractive-design
+
+# Evaluation Goals: Clarity then Validity then Compelling
+When writing and reviewing code, I care less about cool functions or minor tweaks for efficiency while I care most about readability and maintainability. If no one can understand, use, or modify your code, then nothing else is going to matter when your codebase eventually stagnates and dies. By analogy, I evaluate papers and presentations in order by:
+- Clarity: If a reader cannot understand what’s happening, then nothing else is going to matter. They won’t even able to evaluate or comment on the other elements.
+- Validity: Regardless of whether the study results are ground-breaking, are the findings at least “correct” with conclusions that derive from a sound argument based on the data? 
+- Compelling: Double-check that you’ve nailed clarity and validity. If you fail on either of those points, then I can’t give you any credit for potential impact. We already have plenty of blowhards in Silicon Valley pitching grand visions to change the world, but with nothing credible under the hood to back it up. Nobody needs you to become another one. Note that I call it _compelling_ and not _interesting_. When you pitch a research idea and someone says, “that sounds interesting,” consider it a death knell. There are an unlimited number of ideas and questions that are intellectually interesting, but just because “there is little known about X,” it does not make it worthwhile to use the scarce resource of your time to wander around navel-gazing in there. Develop ideas that are intellectually interesting _and_ whose answers will drive a call-to-action to change the way someone lives their life. Clinical journals in particular aspire to publish “practice-changing results.”
+
+
+# Picking a Publication Venue
+## Conference Paper vs. Journal Article
+Strange cultural dynamics between disciplines. Cutting edge computer science work comes out in high-quality, peer-reviewed conference papers, because journal review cycles are too slow to keep up with a fast moving field. In contrast, most biomedical researchers barely understand what a “conference paper” is, thinking you mean a poster or 1-page abstract or something. For better or worse, many medical schools and the NIH will give much less credit for conference papers as compared to journal articles. General approaches I’ve adopted:
+
+If a conference has a poster or abstract submission option, that’s good for an excuse to attend while retaining full control to publish elsewhere.
+
+Otherwise, a reasonable strategy is to submit good papers to interdisciplinary conferences (e.g., AMIA, Pacific Symposium in Biocomputing) to get peer reviewed work down and gain some feedback from the conference, but then still retain the option to follow-up with an enriched journal paper with at least “25%+ more results.” I make that transparent in the cover letter to journals about this and is usually not a problem.
+
+If you already have something very complete and ready for a high impact journal now, I’d recommend just doing that rather than submitting as a conference paper. If instead you’ve got some good, but preliminary work, I’ve found these conferences helpful to get feedback from and still get some credit on your CV for a peer-reviewed, PubMed indexed paper while the expanded version is still developing.
+
+## Targeting a Journal
+The impact of your work matters in terms of how many people you reach and influence. This may be correlated with, but is not the same as, the Impact Factor of the journal you publish in. The real value I find of higher impact journals is that they are essentially an advertising mechanism, given that many people only read higher impact journals as an artificial information filtering mechanism to manage the overload of research publications. Rough strategy I use: Stack rank a list of journals that your paper may credibly fit into and then just start submitting from the top on down the line based on interest (but beware differing format requirements, word count restrictions, etc.). Some have referral networks that automate this, such as JAMA -> JAMA Internal Medicine -> JAMA Network Open. If you have the time, go ahead and aim a little higher than you might think you can hit for the first shot. Sometimes you’ll be surprised. If you’re never getting a rejection, you’re probably playing too safely.
+
+Google Scholar journal ranking lists by category
+https://scholar.google.com/citations?view_op=top_venues&hl=en&vq=med_medgeneral
+
+
+
+
+
+# Drafts in Progress...
+# Nature, Science, Cell or die.
+Okay, but I’ve seen many people die on this road. I also think this is a false dichotomy.
+
+# First, middle, last and “co-first authorships”
+You primarily want first authorships. Your PI primarily wants last authorships. Any other middle authorship is credited substantially less (but also bad if you have zero middle authorships).
+Two papers swap co-first author positions for computational vs. clinical venue???
+
+## Gold open access publishing?
+As long as your study is valid and you pay ~$3,000 open access publishing fee, you should get published, without judgement on the impact or novelty of the study.
+E.g., PLoS ONE, Nature Scientific Reports, Medicine
+
+## Pre-Prints
+[ ] bioRxiv, medRxiv?
+???Mass peer review? Self-plagiarism horror stories?
+???Embargos and editorial preference for breaking news / first look scoop?
+
+
+# Tools
+- Collaborative Editing
+[ ] Google Docs - Overleaf for Latex
+
+- Reference Management
+[ ] PaperPile, Mendeley, Papers, etc.
+
+- Figure / Table Management
+[ ] Many journal submission formats want them as separate files
+[ ] Keep line art (e.g., graphs/charts) in vectorized graphics format (e.g., eps, svg, wmf/emf)
+
+
+## Scientific Writing vs. Perspective/Opinion vs. Speaking/Sales Pitch
+Colloquial phrases you can get away with in speech generally do not belong in scientific writing. 
+Example: “Disease X causes horrendous loss of life with massive impacts on society.” No, just state the facts/numbers and provide references, and let the data speak for themselves. “Disease X causes 10,000 deaths and an estimated $100 billion in healthcare costs per year.[Reference 5,6]”
+
+Scientific writing is not supposed to be creative writing. Don’t come up with new clever ways to describe the same concept over and over again. Decide on key phrases and stick to the same ones to maintain clarity of your message. If you’re writing a perspective or opinion piece, then feel free to open up to a more colorful writing style.
+
+
+## Suggested Reviewers
+This is where meeting people at conferences and poster sessions can be valuable to see who’s interested in your work. Editors will still pick other people anyway, probably based on the papers you cite.
+
+
+## Acknowledgements: Advisors on writing tips and analogies (e.g., Russ Altman’s high jump vs. long jump, setting the bar vs. raising the bar, logical writing like coding, budget for words used)
+
