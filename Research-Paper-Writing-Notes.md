@@ -136,7 +136,7 @@ E.g., PLoS ONE, Nature Scientific Reports, Medicine
 [ ] Google Docs - Overleaf for Latex
 
 - Reference Management
-[ ] PaperPile, Mendeley, Papers, etc.
+[ ] PaperPile, Mendeley, Papers, etc. (http://naepub.com/writing-basics/2016-26-4-4/)
 
 - Figure / Table Management
 [ ] Many journal submission formats want them as separate files
