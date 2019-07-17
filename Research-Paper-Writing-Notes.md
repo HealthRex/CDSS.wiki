@@ -154,5 +154,6 @@ Scientific writing is not supposed to be creative writing. Don’t come up with 
 This is where meeting people at conferences and poster sessions can be valuable to see who’s interested in your work. Editors will still pick other people anyway, probably based on the papers you cite.
 
 
-## Acknowledgements: Advisors on writing tips and analogies (e.g., Russ Altman’s high jump vs. long jump, setting the bar vs. raising the bar, logical writing like coding, budget for words used)
+## Acknowledgements
+Advisors on writing tips and analogies (e.g., Russ Altman’s high jump vs. long jump, setting the bar vs. raising the bar, logical writing like coding, budget for words used)
 
