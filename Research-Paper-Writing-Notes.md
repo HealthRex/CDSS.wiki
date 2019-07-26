@@ -154,6 +154,17 @@ Scientific writing is not supposed to be creative writing. Don’t come up with 
 This is where meeting people at conferences and poster sessions can be valuable to see who’s interested in your work. Editors will still pick other people anyway, probably based on the papers you cite.
 
 
+## Responding to Reviews
+Desk rejection by the Editor. This is worst case, as means you don't even get comments back to help. For high profile journals (e.g., NEJM, JAMA) at least they'll give you this rejection promptly (<1 week), so you don't lose too much time.
+As long as you get some kind of comments from peer reviewers, even a Reject with Review, Russ says can always interpret as a "Major Revisions Necessary" if you're up for redoing a bunch of experiments and analysis to try submitting again vs. moving on to another journal.
+
+## Publication Fees / Open Access
+In general, if we have the budget, better to support Open Science, rapid dissemination, and more citations by paying Open Access publication fees.
+
+## Press Release
+After paper is accepted, consider contacting your School's press department with a copy of the accepted manuscript to tell them how cool the work is, and implications for a lay audience. Give them a handful of bullet points that will grab headlines for the lay press. This is NOT intended for other scientists or clinicians. This description is meant to get news reporters interested.
+Journals usually have an embargo period where you're not supposed to advertise or release study findings until the paper is published. It's okay to contact press department in the meantime. The whole point is so that news and press departments can get a heads up, prep a story, and know not to release the story until the embargo is lifted. Ideally, a news story wants to be timely, so they want to synchronize the story on the exact same day the article is published, which means they need to know about it beforehand.
+
 ## Acknowledgements
 Advisors on writing tips and analogies (e.g., Russ Altman’s high jump vs. long jump, setting the bar vs. raising the bar, logical writing like coding, budget for words used)
 
