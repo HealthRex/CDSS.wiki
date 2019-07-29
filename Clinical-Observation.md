@@ -18,7 +18,7 @@ Once you've completed both, follow the steps below to complete the paperwork and
 1. Email Privacy Compliance (visitingobserver@stanfordhealthcare.org) and cc jonc101@stanford.edu:
 > I am a research assistant with Dr. Chen (cc'ed) in the Stanford Department of Medicine. Per the instructions on the [Stanford Health Care volunteering page](https://stanfordhealthcare.org/for-patients-visitors/volunteering.html), I'm requesting permission to shadow Dr. Chen in the hospital. Please let me know what documentation you need from me.
 
-2. Privacy Compliance will ask you to return a completed Observer Request Form. Use the following information:
+2. Privacy Compliance will ask you to return a completed [Observer Request Form](forms/Visiting Observer Request Form.pdf ). Use the following information:
 * Host: Dr. Jonathan Chen, Physician Data Scientist, Hospital Medicine
 * Department Chair/Division Chief: Dr. Neera Ahuja
 * Address: 300 Pasteur Drive, Stanford, CA 94305
