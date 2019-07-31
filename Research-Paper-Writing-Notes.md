@@ -149,6 +149,11 @@ Example: “Disease X causes horrendous loss of life with massive impacts on soc
 
 Scientific writing is not supposed to be creative writing. Don’t come up with new clever ways to describe the same concept over and over again. Decide on key phrases and stick to the same ones to maintain clarity of your message. If you’re writing a perspective or opinion piece, then feel free to open up to a more colorful writing style.
 
+## Benchmark Descriptions
+- Gold Standard = Best definition / measurement of the "truth." For clinical problems and diagnoses, often no one really knows the truth. In that case, I avoid using "gold standard" and instead just refer to the "reference standard."
+- Standard of care = What people are actually doing in regular clinical practice
+- State of the art = Best available in research. Such as the best accuracy achieved in ImageNet competition.
+I would not consider these interchangeable, as they each apply to a different context.
 
 ## Suggested Reviewers
 This is where meeting people at conferences and poster sessions can be valuable to see who’s interested in your work. Editors will still pick other people anyway, probably based on the papers you cite.
