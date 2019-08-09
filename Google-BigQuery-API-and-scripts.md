@@ -17,3 +17,7 @@ source: https://cloud.google.com/bigquery/docs/authentication/
 To be continued... 
 
 Big Query Python API reference: https://googleapis.github.io/google-cloud-python/latest/index.html
+
+Install Python modules for connection
+
+    pip install --upgrade google-cloud-bigquery
