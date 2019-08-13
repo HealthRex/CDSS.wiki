@@ -166,6 +166,16 @@ As long as you get some kind of comments from peer reviewers, even a Reject with
 ## Publication Fees / Open Access
 In general, if we have the budget, better to support Open Science, rapid dissemination, and more citations by paying Open Access publication fees.
 
+
+## Significant Digits
+Don't over report. Usually no more than two sig digits, almost never more than three.
+Try to avoid reporting small decimals in general, as lay readers have a harder time following. If need, express as "event rate per 1,000 patients" or something.
+
+
+## To the best of our knowledge, this is the first study to...
+I don't like this phrase at all. It's usually fake. Peer reviewer just has to find one counter-example, and you've got egg on your face.
+Just say this study is important because it does X. Unstated, but implied it's something new. If reviewer doesn't know any other counter-examples, then they should go along with you.
+
 ## Press Release
 After paper is accepted, consider contacting your School's press department with a copy of the accepted manuscript to tell them how cool the work is, and implications for a lay audience. Give them a handful of bullet points that will grab headlines for the lay press. This is NOT intended for other scientists or clinicians. This description is meant to get news reporters interested.
 Journals usually have an embargo period where you're not supposed to advertise or release study findings until the paper is published. It's okay to contact press department in the meantime. The whole point is so that news and press departments can get a heads up, prep a story, and know not to release the story until the embargo is lifted. Ideally, a news story wants to be timely, so they want to synchronize the story on the exact same day the article is published, which means they need to know about it beforehand.
