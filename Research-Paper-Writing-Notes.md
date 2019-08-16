@@ -177,9 +177,27 @@ I don't like this phrase at all. It's usually fake. Peer reviewer just has to fi
 Just say this study is important because it does X. Unstated, but implied it's something new. If reviewer doesn't know any other counter-examples, then they should go along with you.
 
 ## Press Release
-After paper is accepted, consider contacting your School's press department with a copy of the accepted manuscript to tell them how cool the work is, and implications for a lay audience. Give them a handful of bullet points that will grab headlines for the lay press. This is NOT intended for other scientists or clinicians. This description is meant to get news reporters interested.
+After paper is accepted, consider contacting your School's press department (https://med.stanford.edu/mednews.html) with a copy of the accepted manuscript to tell them how cool the work is, and implications for a lay audience. Give them a handful of bullet points that will grab headlines for the lay press. This is NOT intended for other scientists or clinicians. This description is meant to get news reporters interested.
 Journals usually have an embargo period where you're not supposed to advertise or release study findings until the paper is published. It's okay to contact press department in the meantime. The whole point is so that news and press departments can get a heads up, prep a story, and know not to release the story until the embargo is lifted. Ideally, a news story wants to be timely, so they want to synchronize the story on the exact same day the article is published, which means they need to know about it beforehand.
 
+Notes from discussion with Stanford OCPA
+School of Medicine press Options:
+- Scope Blog: Designed to be easy for anyone to read (100K unique monthly visitors + Tweet out)
+- Stanford Medicine Magazine (quarterly) (next will focus on value)
+- Inside Stanford Medicine
+- Press Release ~1 week prior to paper coming out.
+  OCPA will pitch to external journalists to write about it based on their own database of contacts.
+
+Usually just pass papers along with pitch notes to OCPA reps, then they'll figure out what to do.
+Looking for stories that "'sister" would respond to. Smart but of general interest.
+Could be hot, timely topic trying to feed news cycle, or expectation defying novel results.
+Deep mechanistic papers or incremental changes on top of things already written about are likely important for science, but less likely going to work for news.
+Can also be past a tipping point. E.g., Had a few hot papers on AI image recognition that got a lot of attention, but many of them now so no one is picking up those stories anymore.
+
+
+
 ## Acknowledgements
-Advisors on writing tips and analogies (e.g., Russ Altman’s high jump vs. long jump, setting the bar vs. raising the bar, logical writing like coding, budget for words used)
+Be sure to acknowledge any funding sources in paper. They specifically look for their grant numbers when compiling reports on measurable outputs. Usually add a disclaimer here as well. For example:
+
+This research was supported in part by the NIH Big Data 2 Knowledge initiative via the National Institute of Environmental Health Sciences under Award Number K01ES026837, the Gordon and Betty Moore Foundation through Grant GBMF8040, and a Stanford Human-Centered Artificial Intelligence Seed Grant. Patient data were extracted and de-identified by Stanford Medicine’s Research IT department as part of the Stanford Medicine Research Data Repository (STARR) project with support from the Stanford Clinical and Translational Science Award (CTSA) to Spectrum (UL1 TR001085), as led by the National Center for Advancing Translational Sciences at the National Institutes of Health. Additional support is from the Stanford NIH/National Center for Research Resources CTSA award number UL1 RR025744. The content is solely the responsibility of the authors and does not necessarily represent the official views of the NIH, VA, or Stanford Healthcare.
 
