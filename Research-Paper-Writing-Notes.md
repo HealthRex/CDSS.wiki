@@ -155,7 +155,11 @@ Scientific writing is not supposed to be creative writing. Don’t come up with 
 - State of the art = Best available in research. Such as the best accuracy achieved in ImageNet competition.
 I would not consider these interchangeable, as they each apply to a different context.
 
-## Suggested Reviewers
+
+
+https://twitter.com/rskudesia/status/1120324415424585728?s=19
+
+# Suggested Reviewers
 This is where meeting people at conferences and poster sessions can be valuable to see who’s interested in your work. Editors will still pick other people anyway, probably based on the papers you cite.
 
 
