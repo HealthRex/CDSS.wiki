@@ -130,6 +130,7 @@ E.g., PLoS ONE, Nature Scientific Reports, Medicine
 ???Mass peer review? Self-plagiarism horror stories?
 ???Embargos and editorial preference for breaking news / first look scoop?
 
+https://twitter.com/alisonkgerber/status/1164402584771338240?s=19
 
 # Tools
 - Collaborative Editing
@@ -153,6 +154,7 @@ Scientific writing is not supposed to be creative writing. Don’t come up with 
 - Gold Standard = Best definition / measurement of the "truth." For clinical problems and diagnoses, often no one really knows the truth. In that case, I avoid using "gold standard" and instead just refer to the "reference standard."
 - Standard of care = What people are actually doing in regular clinical practice
 - State of the art = Best available in research. Such as the best accuracy achieved in ImageNet competition.
+
 I would not consider these interchangeable, as they each apply to a different context.
 
 
