@@ -40,3 +40,14 @@ Thoughts on Giving Oral Presentations
 - [How to avoid Death by PowerPoint](https://www.youtube.com/watch?v=Iwpi1Lm6dFo) - More prescriptive review on specific design techniques and guidelines for slide construction.
 - [Magic as Public Speaking](https://youtu.be/M_oszzYm9uQ) - Fun talk by a stage magician as an analogy on how to deliver a public presentation.
 - [Biomedical Informatics Training Resources](https://med.stanford.edu/bmi/biomedical-informatics-students/presentations.html) - Resources collected by Stanford's Biomedical Informatics Training Program with tips on good presentations
+
+
+General Tips for "Keeping up with the Literature"
+- [Don't Read This Article](https://annals.org/aim/article-abstract/1672921/don-t-read-article). Recognize that it is hopeless, one can never read enough.
+- Be Irv Weissman - "I don't bother keeping up with the literature, because I don't want my mind polluted by other people's bad ideas... If someone else *does* have a good idea, by reading about it, at best I can only be the second person to come up with it."
+- Alerts - Use Google Scholar or similar indexing services to search for keywords or people of interest to you. You can then "subscribe" to those keywords and Google Scholar will email you every week with any new publications that match those keyword searches.
+- Subscriptions - Identify the top journals/venues you're interested (the places you'd want to publish in) and subscribe to have their Table of Contents emailed to you regularly.
+- Citation Manager (e.g., PaperPile, Mendeley, etc.) - If you even look at the abstract of a paper, always add it to your citation manager. Will help you track things down when you want to review them again later.
+- Peer Review - Be willing to peer review at least one paper for every paper you submit. You'll learn more about the publication process, what issues will kill a paper submission, and naturally see what other people in the field are trying to work on.
+- Social Media - Get on Twitter and start following people of interest who post and comment about the kinds of articles you care about. Then read those papers or abstracts to get involved in the discussions.
+- Quantity - If you average one abstract per day and two full length articles per week, you should be in decent shape. This assumes you are getting an in depth understanding of the methods used. If you don't understand the methods or background well, the best learning is when you keep following the reference trail to understand everything.
