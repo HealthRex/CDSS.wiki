@@ -43,8 +43,9 @@ Thoughts on Giving Oral Presentations
 
 
 General Tips for "Keeping up with the Literature"
-- [Don't Read This Article](https://annals.org/aim/article-abstract/1672921/don-t-read-article). Recognize that it is hopeless, one can never read enough.
 - Be Irv Weissman - "I don't bother keeping up with the literature, because I don't want my mind polluted by other people's bad ideas... If someone else *does* have a good idea, by reading about it, at best I can only be the second person to come up with it."
+- If you're not Irv Weissman, recognize that it is hopeless, and that you can never read enough anyway.
+[Don't Read This Article](https://annals.org/aim/article-abstract/1672921/don-t-read-article). 
 - Alerts - Use Google Scholar or similar indexing services to search for keywords or people of interest to you. You can then "subscribe" to those keywords and Google Scholar will email you every week with any new publications that match those keyword searches.
 - Subscriptions - Identify the top journals/venues you're interested (the places you'd want to publish in) and subscribe to have their Table of Contents emailed to you regularly.
 - Citation Manager (e.g., PaperPile, Mendeley, etc.) - If you even look at the abstract of a paper, always add it to your citation manager. Will help you track things down when you want to review them again later.
