@@ -8,7 +8,7 @@ Conferences to Consider Submitting a Paper or Abstract to and their usual dates
 - Stanford Big Data in Precision Health (Internal Abstracts, conference May) 
 
 # AI / Machine Learning
-- NeurIPS Healthcare Workshop?
+- NeurIPS Healthcare Workshop? (Extended) Abstracts due in September
 - Machine Learning in Healthcare?
 
 # General Medical
