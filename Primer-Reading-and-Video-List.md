@@ -1,7 +1,7 @@
 Collection of some primer reading and videos to spark some ideas of things to work on.
 (Besides of course the group's own publications and videos.)
 
-Videos
+## Videos
 - [Michael Lauer - Transforming Epidemiology and Clinical Trials in an Era of Big Data and Small Budgets](https://lane.stanford.edu/secure/edtech/?v=summer2013auth/video/grmed-08-21-2013-08r.mp4)
   Surprisingly inspirational review of state of medical research and the need for experts trained in data sciences.
 - [Marc Cullen - RCT's Will Never Provide Enough - In Defense of Observational Evidence](http://med.stanford.edu/irt/edtech/video/re/?v=projects/mgr-public/grmed-10-15-2014-08r.mp4)
@@ -13,14 +13,15 @@ Videos
 - [PBS - Sick Around America](https://video.wttw.com/video/frontline-sick-around-america/)
   Older video just before ACA was passed, but paints a compelling (if grim) picture of how nasty the problems in healthcare can be.
 
-Reviews
+## Reviews
 - [Best Care at Lower Cost - The Path to Continuously Learning Health Care in America](https://www.nap.edu/catalog/13444/best-care-at-lower-cost-the-path-to-continuously-learning)
   In particular, I very much enjoyed Chapter 6 - Generating and Applying Knowledge in Real Time, that motivated much of my early work (very helpful for building Intros and Motivation for papers and proposals).
 - [Is There a High Degree of Scientific Certainty in Modern Medicine?](https://www.scientificamerican.com/article/demand-better-health-care-book/)
   Surprised me over the course of medical training how most of what we do in medicine is based on somewhat arbitrary best guesses.
 
 
-Miscellaneous / Books (I have copies of most of these, if you're interested in browsing)
+## Miscellaneous / Books
+(I have copies of most of these, if you're interested in browsing)
 - [Atul Gawande - The Case of the Red Leg](https://books.google.com/books/about/Complications.html?id=6yLE3tU3Gh8C)
   I don't know if there's a free version available, but this particular chapter is a riveting account of some very messy, high-stakes decisions to be made in medicine, with a cursory overview of decision analysis.
 - [Atul Gawande - Cowboys and Pit Crews](https://www.newyorker.com/news/news-desk/cowboys-and-pit-crews)
@@ -35,14 +36,14 @@ Not a technical review, but a very nice overview on how to frame problems that a
   Quick simple read on different decision making concepts and evidence based medicine interpretation that doctors should (but often don't) understand.
 
 
-Thoughts on Giving Oral Presentations
+## Thoughts on Giving Oral Presentations
 - [Life After Death by PowerPoint](https://www.youtube.com/watch?v=KbSPPFYxx3o) - Fun comedy routine on ridiculous things people do with PowerPoint. Mostly for fun, but you can see a lot of it is real.
 - [How to avoid Death by PowerPoint](https://www.youtube.com/watch?v=Iwpi1Lm6dFo) - More prescriptive review on specific design techniques and guidelines for slide construction.
 - [Magic as Public Speaking](https://youtu.be/M_oszzYm9uQ) - Fun talk by a stage magician as an analogy on how to deliver a public presentation.
 - [Biomedical Informatics Training Resources](https://med.stanford.edu/bmi/biomedical-informatics-students/presentations.html) - Resources collected by Stanford's Biomedical Informatics Training Program with tips on good presentations
 
 
-General Tips for "Keeping up with the Literature"
+## General Tips for "Keeping up with the Literature"
 - Be Irv Weissman - "I don't bother keeping up with the literature, because I don't want my mind polluted by other people's bad ideas... If someone else *does* have a good idea, by reading about it, at best I can only be the second person to come up with it."
 - If you're not Irv Weissman, recognize that it is hopeless, and that you can never read enough anyway.
 [Don't Read This Article](https://annals.org/aim/article-abstract/1672921/don-t-read-article). 
