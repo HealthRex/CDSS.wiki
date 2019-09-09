@@ -1,6 +1,6 @@
 Notes from various workshops and mentors that have been helping my grant writing.
 
-# Russ Altman's R01 Writing Workshop
+# Russ' R01 Writing Workshop
 
 - R01 - Classic, investigator initiated research (I have an idea, I think you should fund me to do it)
 - U - Cooperative agreement
@@ -65,7 +65,7 @@ Notes from various workshops and mentors that have been helping my grant writing
 		- 1 Overriding hypothesis, more when answering questions about nature.  May not fit well for informatics / engineering, have to force somewhat:
 			- "We can build technology that can solve problem..."
 		- 1 The above combined lead to our Specific Aims to
-			- 1, 2, 3...  Best would be 35 aims.
+			- 1, 2, 3...  Best would be 3-5 aims.
 		- Optional: Payoff summary of where world will be with success of the grant.
 			- Optional because if prior so compelling, should not even really need to summarize
 
@@ -122,102 +122,98 @@ Notes from various workshops and mentors that have been helping my grant writing
 
 # NIH Career Development Award Writing - Mark Roltsch
 
-	- Former NHLBI scientific review office, led 65 review sessions from K to R01 to Clinical Trials to Contract Reviews
-	- Later Program Officer managing 200+ F, K, T grants
-	
-	K Awards - Mostly for post-docs
-	- Institution specific salaries, usually up to $90K/year for up to 5 years.  Requires mentor.  Not renewable.
-	- K01 - Mentored Research Scientist Development
-		- Subset designated only for minorities
-	- K08 - Mentored Clinical Scientist for MDs, usually who want to do benchwork
-	- K23 - Mentored Patient-Oriented usually for MD/PhDs, but must be patient facing.  Patient database doesn't count
-	- K25 - Mentored Quantitative Research for people with quantitative background, want to get new bio applications
-	
-	- K99/R00 - Best mechanism for a post-doc?
-		- 2 years of training then R00 grant to take with you.  Good for marketability.  Usually as soon as get it, start applying for a job, usually move on within 9 months.
-		- Harder, bigger pool of applicants, includes non-citizens
-		- Eligibility: <5 years post-doc (usually after 2 years of post-doc)
-		- Mentor: Yes
-		- Past 4 years of MD or PhD degree, no longer qualify.  But starts counting after residency.
-		- Salary $50K during training then up to $250K per year as R00
-		- Institutional letter needs to show commitment to faculty position for most other mechanisms.  This might be better, because expected to transplant faculty stage?
-	- Determining institute
-		- Look for several options.  See who funds mentor, which missions match well, what institute staff attend same meetings
-	- What does it take to get funded?
-		- Candidate
-		- Idea
-		- Mentor (Top-notch WITH funding and have prior K mentoring experience.  If not, add co-mentors.)
-		- Training Plan
-		- Time (To put together a good grant.  4-6 months just to prepare.  More if need to build prelim data.)
-	- Developing Award
-		- Match idea to right NIH institute
-		- Select right K, study program announcement
-		- Know section requirements
-		- Know the Review Section most of all, even more than the top material
-		- Logical, clear flow.  Make it easy for reviewer to read
-		- Work with mentor, make sure congruence on training plan, etc.
-		- Other reviewers.  Get non-scientists to review and comment if makes sense.
-		- Grants.gov class for form completion processes
-		- Plenty of time for final submission, so no last minute shenanigans.  Lots of dependence on other people.
-			- Plan for completion 1 month early, so time to clean up issues and get feedback
-	- Success Rates (2014):
-		- K01: 34%
-		- K08: 40%
-		- K23: 38%
-		- K99: 22%
-		- Depending on institution, single digit to dozens of applications.  Actually not that many, so success rates not terrible.  Even higher for patient oriented.
-		- Funding score threshold ~20-22.  K's rated by hard point threshold, unlike Rs, Fs picking top % of applicants.
-		- Typically 9 months to find out about funding from application.
-	- NIH Reporter to pull data out
-		- Can do Freedom of Information Act (FOIA) requests for funded grants anyway.  Can withhold some information (Letters of Rec, Salary information)
-			- Takes ~6 weeks to get it
-	- Reading the Program Announcement (PA)
-		- Check to see what institute supports
-		- Check due dates
-		- Check purpose and eligibility
-		- Dollar amount, but relatively fixed/low for K training awards
-		- Commitment: Requires 75% of dedicated time.  Don't lose too much time supporting other people's projects
-		- Materials/Supplies/Consultants, usually $25K but up to $50K per year
-	- Page Limits
-		- 1 - Resubmission Introduction.  After 1st resubmission, would have to apply under new title.  No longer limited to just two applications.
-		- 1 - Specific aims
-		- 12 - Main body
-			- Candidate Background
-			- Career Goals and Objectives
-			- Plan for Career Dev, 
-			- 5-6 - Research Strategy: Significance, Innovation, Approach
-		- 1 - Training in the Responsible Conduct of Research (just pull from someone else, hitting 5 key points)
-		- 6 - Plans and Statements of Mentor + Co-mentors
-			- Will be written by you
-		- 6 - Letters of support form collaborators, contributors, consultants
-		- 1 - Institutional Environment description
-		- 1 - Institutional Commitment to candidate's research career development
-		- 5 - Biosketch (new format)
-			- Probably have to edit mentor's biosketch to tailor contribution sections to match application purpose.  Pull out key mentor publications that area related to application.
-	- More documents
-		- External letters of support, separate from any current mentor
-	- Helpful Hints
-		- Seek active input from mentor and senior investigators
-		- Make friends with Academic Research Office on campus
-		- Get to know Program Officer, network at conferences
-		- Review entire application with mentors and others, catch typos, etc.
-		- Plan ahead, expect 4-6 months
-		- Easy to resubmit a grant (20 hours) (as long as not shredded in review process), hard to build one from scratch.  By 3rd submission, 75% of grants successful.
-	- Common problems
-		- Lack of well though out research or training plains
-		- Weak or absent hypotheses
-		- Poor presentation.  Figures too small.  Writing errors.
-		- Weak institutional support
-		- Weak publication history or inexperienced PI.  
-			- How many publications needed to be competitive?  4-5 usually good.  
-			- 4 in grad school, 4 more in first 2 years of post-doc, should be pretty good.
-			- MD only people might get away with 2 publications in a year or two after medical training
-		- Distant mentor
-		- Scholarship (knowledge of published work)
-		- Unrealistically large amount of work proposed
-		- Uncertainty regarding future career direction
+- Former NHLBI scientific review office, led 65 review sessions from K to R01 to Clinical Trials to Contract Reviews
+- Later Program Officer managing 200+ F, K, T grants
 
+K Awards - Mostly for post-docs
+- Institution specific salaries, usually up to $90K/year for up to 5 years.  Requires mentor.  Not renewable.
+- K01 - Mentored Research Scientist Development
+	- Subset designated only for minorities
+- K08 - Mentored Clinical Scientist for MDs, usually who want to do benchwork
+- K23 - Mentored Patient-Oriented usually for MD/PhDs, but must be patient facing.  Patient database doesn't count
+- K25 - Mentored Quantitative Research for people with quantitative background, want to get new bio applications
 
-
-
+- K99/R00 - Best mechanism for a post-doc?
+	- 2 years of training then R00 grant to take with you.  Good for marketability.  Usually as soon as get it, start applying for a job, usually move on within 9 months.
+	- Harder, bigger pool of applicants, includes non-citizens
+	- Eligibility: <5 years post-doc (usually after 2 years of post-doc)
+	- Mentor: Yes
+	- Past 4 years of MD or PhD degree, no longer qualify.  But starts counting after residency.
+	- Salary $50K during training then up to $250K per year as R00
+	- Institutional letter needs to show commitment to faculty position for most other mechanisms.  This might be better, because expected to transplant faculty stage?
+- Determining institute
+	- Look for several options.  See who funds mentor, which missions match well, what institute staff attend same meetings
+- What does it take to get funded?
+	- Candidate
+	- Idea
+	- Mentor (Top-notch WITH funding and have prior K mentoring experience.  If not, add co-mentors.)
+	- Training Plan
+	- Time (To put together a good grant.  4-6 months just to prepare.  More if need to build prelim data.)
+- Developing Award
+	- Match idea to right NIH institute
+	- Select right K, study program announcement
+	- Know section requirements
+	- Know the Review Section most of all, even more than the top material
+	- Logical, clear flow.  Make it easy for reviewer to read
+	- Work with mentor, make sure congruence on training plan, etc.
+	- Other reviewers.  Get non-scientists to review and comment if makes sense.
+	- Grants.gov class for form completion processes
+	- Plenty of time for final submission, so no last minute shenanigans.  Lots of dependence on other people.
+		- Plan for completion 1 month early, so time to clean up issues and get feedback
+- Success Rates (2014):
+	- K01: 34%
+	- K08: 40%
+	- K23: 38%
+	- K99: 22%
+	- Depending on institution, single digit to dozens of applications.  Actually not that many, so success rates not terrible.  Even higher for patient oriented.
+	- Funding score threshold ~20-22.  K's rated by hard point threshold, unlike Rs, Fs picking top % of applicants.
+	- Typically 9 months to find out about funding from application.
+- NIH Reporter to pull data out
+	- Can do Freedom of Information Act (FOIA) requests for funded grants anyway.  Can withhold some information (Letters of Rec, Salary information)
+		- Takes ~6 weeks to get it
+- Reading the Program Announcement (PA)
+	- Check to see what institute supports
+	- Check due dates
+	- Check purpose and eligibility
+	- Dollar amount, but relatively fixed/low for K training awards
+	- Commitment: Requires 75% of dedicated time.  Don't lose too much time supporting other people's projects
+	- Materials/Supplies/Consultants, usually $25K but up to $50K per year
+- Page Limits
+	- 1 - Resubmission Introduction.  After 1st resubmission, would have to apply under new title.  No longer limited to just two applications.
+	- 1 - Specific aims
+	- 12 - Main body
+		- Candidate Background
+		- Career Goals and Objectives
+		- Plan for Career Dev, 
+		- 5-6 - Research Strategy: Significance, Innovation, Approach
+	- 1 - Training in the Responsible Conduct of Research (just pull from someone else, hitting 5 key points)
+	- 6 - Plans and Statements of Mentor + Co-mentors
+		- Will be written by you
+	- 6 - Letters of support form collaborators, contributors, consultants
+	- 1 - Institutional Environment description
+	- 1 - Institutional Commitment to candidate's research career development
+	- 5 - Biosketch (new format)
+		- Probably have to edit mentor's biosketch to tailor contribution sections to match application purpose.  Pull out key mentor publications that area related to application.
+- More documents
+	- External letters of support, separate from any current mentor
+- Helpful Hints
+	- Seek active input from mentor and senior investigators
+	- Make friends with Academic Research Office on campus
+	- Get to know Program Officer, network at conferences
+	- Review entire application with mentors and others, catch typos, etc.
+	- Plan ahead, expect 4-6 months
+	- Easy to resubmit a grant (20 hours) (as long as not shredded in review process), hard to build one from scratch.  By 3rd submission, 75% of grants successful.
+- Common problems
+	- Lack of well though out research or training plains
+	- Weak or absent hypotheses
+	- Poor presentation.  Figures too small.  Writing errors.
+	- Weak institutional support
+	- Weak publication history or inexperienced PI.  
+		- How many publications needed to be competitive?  4-5 usually good.  
+		- 4 in grad school, 4 more in first 2 years of post-doc, should be pretty good.
+		- MD only people might get away with 2 publications in a year or two after medical training
+	- Distant mentor
+	- Scholarship (knowledge of published work)
+	- Unrealistically large amount of work proposed
+	- Uncertainty regarding future career direction
 
