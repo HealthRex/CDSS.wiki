@@ -130,7 +130,8 @@ E.g., PLoS ONE, Nature Scientific Reports, Medicine
 ???Mass peer review? Self-plagiarism horror stories?
 ???Embargos and editorial preference for breaking news / first look scoop?
 
-https://twitter.com/alisonkgerber/status/1164402584771338240?s=19
+https://twitter.com/alisonkgerber/status/1164402584771338240?s=19  
+https://twitter.com/boehninglab/status/1002974942730866689?s=20  
 
 # Tools
 - Collaborative Editing
@@ -158,7 +159,7 @@ Scientific writing is not supposed to be creative writing. Don’t come up with 
 I would not consider these interchangeable, as they each apply to a different context.
 
 
-
+## Structured Communication Outline Suggestions
 https://twitter.com/rskudesia/status/1120324415424585728?s=19
 
 # Suggested Reviewers
