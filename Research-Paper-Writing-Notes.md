@@ -14,6 +14,7 @@ Before you start writing down paragraphs, sketch out the basic outline and logic
 
 Look for research reporting guidelines that match your study type. Particularly for clinically oriented journals, the checklists may even be required to reassure them you’ve done a valid study if they don’t have the relevant editorial expertise to fully understand it.
 - TRIPOD - Individual prediction models (closest for supervised machine learning)
+- RECORD - Observational research with routinely collected data (closest for EMR based clinical data studies)
 - STROBE - Observational research
 - SQUIRE - Quality improvement
 - CONSORT - Clinical trials
