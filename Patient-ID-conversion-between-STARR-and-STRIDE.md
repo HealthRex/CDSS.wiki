@@ -24,7 +24,7 @@ STARR patient ID looks like this: `JCcdf815` ('JC' + hex(stride_id))
 
     @staticmethod
     def convertPatIdToSTARR(stride_pat_id):
-        return 'JC' + hex(stride_pat_id)[2:]
+        return 'JC' + hex(stride_pat_id)
 
   ### In BigQuery:
 
