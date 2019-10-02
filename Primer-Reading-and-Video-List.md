@@ -32,6 +32,8 @@ Collection of some primer reading and videos to spark some ideas of things to wo
   Broad overview of so many financial distortions in the healthcare system. Should make you angry. Hopefully enough to channel that towards contributing to making things better. She also wrote a whole series in the New York Times on "Paying Till it Hurts" with many of the same themes.
 - [Google Crash Course on Framing Machine Learning Problems](https://developers.google.com/machine-learning/problem-framing/)
 Not a technical review, but a very nice overview on how to frame problems that are (or are NOT) good to approach with machine learning.
+- [Machine Learning and Evidence-Based Medicine](https://annals.org/aim/article-abstract/2680060/machine-learning-evidence-based-medicine)
+Brief perspective comparing and contrasting machine learning approaches vs. evidence-based medicine methodology that is much more firmly established in clinical practice and research.
 - [John Brush - The Science and the Art of Medicine](https://www.amazon.com/Science-Art-Medicine-J-Brush/dp/0990961370)
   Quick simple read on different decision making concepts and evidence based medicine interpretation that doctors should (but often don't) understand.
 
