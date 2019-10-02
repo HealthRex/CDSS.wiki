@@ -21,6 +21,13 @@ Conferences to Consider Submitting a Paper or Abstract to and their usual dates
 - ACM, IEEE, ICHI, SMDM ???
 
 
+## Thoughts on Giving Oral Presentations
+- [Life After Death by PowerPoint](https://www.youtube.com/watch?v=KbSPPFYxx3o) - Fun comedy routine on ridiculous things people do with PowerPoint. Mostly for fun, but you can see a lot of it is real.
+- [How to avoid Death by PowerPoint](https://www.youtube.com/watch?v=Iwpi1Lm6dFo) - More prescriptive review on specific design techniques and guidelines for slide construction.
+- [Magic as Public Speaking](https://youtu.be/M_oszzYm9uQ) - Fun talk by a stage magician as an analogy on how to deliver a public presentation.
+- [Biomedical Informatics Training Resources](https://med.stanford.edu/bmi/biomedical-informatics-students/presentations.html) - Resources collected by Stanford's Biomedical Informatics Training Program with tips on good presentations
+
+
 # Preparing Poster Presentations
 [Scientific Poster Design Issues](https://www.youtube.com/watch?v=1RwJbhkCA58&feature=youtu.be)  
 I don't necessarily like the "solution" offered in the above video, but it does a pretty good job of pointing out the problems in typical poster design.  
