@@ -18,7 +18,12 @@ Collection of some primer reading and videos to spark some ideas of things to wo
   In particular, I very much enjoyed Chapter 6 - Generating and Applying Knowledge in Real Time, that motivated much of my early work (very helpful for building Intros and Motivation for papers and proposals).
 - [Is There a High Degree of Scientific Certainty in Modern Medicine?](https://www.scientificamerican.com/article/demand-better-health-care-book/)
   Surprised me over the course of medical training how most of what we do in medicine is based on somewhat arbitrary best guesses.
+- [Google Crash Course on Framing Machine Learning Problems](https://developers.google.com/machine-learning/problem-framing/)
+Not a technical review, but a very nice overview on how to frame problems that are (or are NOT) good to approach with machine learning.
 
+
+- [Demystifying AI in Healthcare](http://digitalhealthcoalition.org/wp-content/uploads/2017/09/ZWEIG2-AI-in-Healthcare_DHC-Midwest-Summit.pdf)
+Pretty good industry report breaking down some of the terminology and credible application dependencies.
 
 ## Miscellaneous / Books
 (I have copies of most of these, if you're interested in browsing)
@@ -30,19 +35,12 @@ Collection of some primer reading and videos to spark some ideas of things to wo
   Medical provocateurs writing about clinical evidence and how much of what we do is proven wrong (and yet we can't stop doing it.)
 - [Elisabeth Rosenthal - An American Sickness - How Healthcare Became Big Business and How You Can Take It Back](https://www.amazon.com/American-Sickness-Healthcare-Became-Business/dp/1594206759)
   Broad overview of so many financial distortions in the healthcare system. Should make you angry. Hopefully enough to channel that towards contributing to making things better. She also wrote a whole series in the New York Times on "Paying Till it Hurts" with many of the same themes.
-- [Google Crash Course on Framing Machine Learning Problems](https://developers.google.com/machine-learning/problem-framing/)
-Not a technical review, but a very nice overview on how to frame problems that are (or are NOT) good to approach with machine learning.
 - [Machine Learning and Evidence-Based Medicine](https://annals.org/aim/article-abstract/2680060/machine-learning-evidence-based-medicine)
 Brief perspective comparing and contrasting machine learning approaches vs. evidence-based medicine methodology that is much more firmly established in clinical practice and research.
 - [John Brush - The Science and the Art of Medicine](https://www.amazon.com/Science-Art-Medicine-J-Brush/dp/0990961370)
-  Quick simple read on different decision making concepts and evidence based medicine interpretation that doctors should (but often don't) understand.
-
-
-## Thoughts on Giving Oral Presentations
-- [Life After Death by PowerPoint](https://www.youtube.com/watch?v=KbSPPFYxx3o) - Fun comedy routine on ridiculous things people do with PowerPoint. Mostly for fun, but you can see a lot of it is real.
-- [How to avoid Death by PowerPoint](https://www.youtube.com/watch?v=Iwpi1Lm6dFo) - More prescriptive review on specific design techniques and guidelines for slide construction.
-- [Magic as Public Speaking](https://youtu.be/M_oszzYm9uQ) - Fun talk by a stage magician as an analogy on how to deliver a public presentation.
-- [Biomedical Informatics Training Resources](https://med.stanford.edu/bmi/biomedical-informatics-students/presentations.html) - Resources collected by Stanford's Biomedical Informatics Training Program with tips on good presentations
+Simple read on different decision making concepts and evidence based medicine interpretation that doctors should (but often don't) understand.
+- [Before Disrupting Healthcare](https://www.amazon.com/dp/B01EQKILC8/ref=dp-kindle-redirect?_encoding=UTF8&btkr=1)
+Simple read summarizing basic healthcare and information technology terms and trends as a starting point to get familiar with the landscape.
 
 
 ## General Tips for "Keeping up with the Literature"
