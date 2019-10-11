@@ -61,7 +61,7 @@ Notes from various workshops and mentors that have been helping my grant writing
 			- Make sure it's unique, cause idea should be that only you (the writer) can take this opportunity.  Nobody else can do it.
 			- Review
 			- Some reference to prelim work why believable opportunity.  "Preliminary work not required," but really, won't trust your application without some
-		- 1 Statement of your unique compatibilities, again why only you can do this
+		- 1 Statement of your unique capabilities, again why only you can do this
 		- 1 Overriding hypothesis, more when answering questions about nature.  May not fit well for informatics / engineering, have to force somewhat:
 			- "We can build technology that can solve problem..."
 		- 1 The above combined lead to our Specific Aims to
