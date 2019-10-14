@@ -25,6 +25,7 @@ Basic dev skills recommended
 - Python programming (including object-oriented programming and automated unit testing)  
   https://wiki.python.org/moin/BeginnersGuide  
   https://brohrer.github.io/python_resources.html  
+  https://pandas.pydata.org/pandas-docs/stable/getting_started/comparison/comparison_with_r.html
 - SQL queries (mostly to pull things out of databases)  
   https://www.w3schools.com/sql/default.asp  
   https://brohrer.github.io/sql_resources.html  
