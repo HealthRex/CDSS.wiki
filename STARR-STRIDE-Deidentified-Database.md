@@ -9,10 +9,8 @@ You can look online for a [data dictionary](https://med.stanford.edu/content/dam
 
 In 2019, we now have access to a version of the database that includes both inpatient and outpatient cases (essentially the "STARR Tahoe Datalake), accessible via a Google BigQuery interface (functionally it looks like querying a SQL database). [Data Dictionary](https://docs.google.com/spreadsheets/d/1nX5hxg4nHEYn6mFH7FbMLTahpe_nAGsrhVjXjMchVQc/edit?usp=sharing)
 
-## PostgreSQL
-STARR delivers the data to us as compressed `.csv` files.
-We have extracted and loaded the data from these files into a [PostgreSQL](https://www.postgresql.org/about/) database.
-For our purposes, PostgreSQL is mostly identical to MySQL or vanilla SQL.
+## Google BigQuery or PostgreSQL
+STARR delivers the data to us as compressed `.csv` files, which we are starting to load more into a central Google BigQuery database hosting environment vs. previously installing and setting up local PostgreSQL database servers.
 
 If you are not familiar with SQL, please refer to the following resources.
 * **Free online SQL courses:** [Codecademy](https://www.codecademy.com/learn/learn-sql), [Khan Academy](https://www.khanacademy.org/computing/computer-programming/sql), and [w3schools](https://www.w3schools.com/sql/default.asp)
@@ -21,6 +19,8 @@ If you are not familiar with SQL, please refer to the following resources.
 
 ## Accessing the database
 Before attempting to access the database, please ensure you have completed the required [data usage training and agreements](https://github.com/HealthRex/CDSS/wiki/Data-usage-training-and-agreements).
+
+Refer to [Google BigQuery Access Control](https://github.com/HealthRex/CDSS/wiki/Google-BigQuery-Access) for more specific information.
 
 Our database contains two types of tables: 
 1. source (raw) tables directly from STARR
@@ -39,6 +39,7 @@ The `medinfo/dataconversion` package contains several scripts to pre-process the
 Generally, you will not need to do this conversion process yourself. It is very time intensive and will cause consistency problems if everyone does it separate. Typically it will be done once by a team member and the results dumped so that others can quickly just restore/copy the results. For those needing to run the conversion directly, follow the notes in the [database reconstruction directory](https://github.com/HealthRex/CDSS/tree/master/stride).
 
 ### AWS (Amazon Web Services) Cloud Access
+(((Much of the below information is becoming obsolete as of 2019, as we're migrating towards using Google BigQuery as a central database host environment)))
 For convenience, we will host copies of the database in the cloud using [Amazon Relational Database Service (RDS)](https://aws.amazon.com/rds/) or preloaded into an EC2 (Linux Server) instance.
 
 To access this database:
@@ -82,7 +83,7 @@ That being said, we still need to do research. Therefore, our approach is simply
 * _Inconsistent proc_id:proc_code mapping_: `stride_order_proc` models all procedures ordered at the hospital. Each unique procedure type is defined by a `proc_id:proc_code` pair. However, this mapping changes in 2014 (e.g. `proc_code` LABA1C maps to `proc_id` 472505 in 2010 and 1036 in 2016). We model these two pairs as a single `clinical_item`.
 
 ## How do I query that?
-For examples of how to answer specific clinical research questions, see [STRIDE SQL Tutorial](https://github.com/HealthRex/CDSS/wiki/STRIDE-Inpatient-SQL-Tutorial) or the [SQL Dev Workshop](https://github.com/HealthRex/CDSS/blob/master/scripts/DevWorkshop/ReadMe.SQLQuery.txt) for directed examples on learning how to query for information out of the database.
+For examples of how to answer specific clinical research questions, see the [SQL Dev Workshop](https://github.com/HealthRex/CDSS/blob/master/scripts/DevWorkshop/ReadMe.SQLQuery.txt) for directed examples on learning how to query for information out of the database.
 
 
 
