@@ -1,5 +1,24 @@
-# Admin
+## Access Control 
+Multiple tiers of access security
+- Publicly available Google Cloud Platform / BigQuery that anyone can be granted access to
+- Access restricted to those with Stanford.edu account (still not secure enough for PHI / High-Risk data)
+- Access restricted to those connected Stanford VPN with respective access controls
+  (The last is supported by Nero / Stanford Research Computing Center and is deemed acceptable for high-risk = protected health information, whereas the former are not)
 
+### Non-PHI / Non-High Risk Data
+Google Cloud Platform mining-clinical-decisions is a Stanford.edu restricted project for the group
+- Project administrator needs to grant project or BigQuery access to GCP project
+  - https://console.cloud.google.com/iam-admin/iam?authuser=3&project=mining-clinical-decisions
+
+### PHI / High Risk Data
+Google Cloud Platform som-nero-phi-jonc101 is a Stanford Nero-PHI compliant restricted project for the group
+- User needs to download install and run VPN client Full Traffic non-split-tunnel (requires two factor authentication)
+  - https://uit.stanford.edu/service/vpn
+- Project administrator needs to add Stanford user to workgroup for Nero-PHI compliant access
+  - https://workgroup.stanford.edu/main/WGApp
+- Project administrator may need to grant project or BigQuery access to GCP project
+  - https://console.cloud.google.com/iam-admin/iam?authuser=3&som-nero-phi-jonc101
+  
 
 
 # API and Script / Programmatic Access
