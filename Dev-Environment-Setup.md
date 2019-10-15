@@ -1,7 +1,7 @@
 Primary tech stack includes
-- Python 2.7 (scipy, pandas, scikit-learn, matplotlib)
-- PostgreSQL 9.6 (getting replaced more with an online Google BigQuery database)
-- R in use more sporadically for certain statistical analyses (e.g., propensity score matching)
+- Python (scipy, pandas, scikit-learn, matplotlib)
+- R for certain statistical analyses (e.g., propensity score matching)
+- Google BigQuery database (mostly replacing local PostgreSQL 9.6 instances)
 - HTML/JavaScript for web applications
 - Git(Hub) for source control, issue+project tracking, Wiki notes
 
@@ -11,7 +11,7 @@ For regular work, I like having a local copy of databases and code setup to faci
   This is worth going through either way, as it includes general notes on getting a development environment running.
 
 If you want to get a local setup on your laptop, download and install
-- Python 2.7
+- Python 2.7 (but planning migration to Python 3)
 - PostgreSQL 9.6
 - Git
 
@@ -30,6 +30,8 @@ Basic dev skills recommended
   https://www.w3schools.com/sql/default.asp  
   https://brohrer.github.io/sql_resources.html  
   https://cloud.google.com/bigquery/docs/how-to  
+- R tidyverse, dplyr data manipulation, regression / glmnet models
+  https://rstudio.com/wp-content/uploads/2015/02/data-wrangling-cheatsheet.pdf
 - The [Computational Social Science Course](https://5harad.com/mse231/) has a nice introductory lab workshop that reviews many basic data manipulation concepts in [R-dplyr, Unix command line, Python streaming](https://drive.google.com/open?id=0B01s8toiGe4NQVgwcFprTlU3UkE)
 - Review the [DevWorkshop](https://github.com/HealthRex/CDSS/tree/master/scripts/DevWorkshop) code directory for various tutorials on core tools and skills, such as practicing SQL queries, unit testing, PivotTables, and more.
 - Medical Statistics Review  
