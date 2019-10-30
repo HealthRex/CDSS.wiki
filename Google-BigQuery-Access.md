@@ -30,14 +30,14 @@ source: https://cloud.google.com/bigquery/docs/authentication/
 1. In the GCP Console, go to the Create service account key page.
     [GO TO THE CREATE SERVICE ACCOUNT KEY PAGE](https://console.cloud.google.com/apis/credentials/serviceaccountkey)
 2. From the Service account list, select New service account.
-3. In the Service account name field, enter a name.
-4. From the Role list, select Project > Owner.
+3. In the Service account name field, enter a name (e.g., jonc101api).
+4. From the Role list, select permissions needed (e.g., BigQuery > Viewer).
     Note: The Role field authorizes your service account to access resources. You can view and change this field later by using the GCP Console. If you are developing a production app, specify more granular permissions than Project > Owner. For more information, see granting roles to service accounts.
-5. Click Create. A JSON file that contains your key downloads to your computer.
+5. Click Create. A JSON file that contains your key downloads to your computer. Don't lose this file!
 
-### 2. Set the environment variable.
-* **Mac/Linux:** export GOOGLE_APPLICATION_CREDENTIALS="[PATH]"
-* **Windows(cmd):** set GOOGLE_APPLICATION_CREDENTIALS=[PATH]
+### 2. Set an environment variable so your code knows where to find this key file.
+* **Mac/Linux:** export GOOGLE_APPLICATION_CREDENTIALS="[PathToKeyFile]"
+* **Windows(cmd):** set GOOGLE_APPLICATION_CREDENTIALS=[PathToKeyFile]
 
 To be continued... 
 
