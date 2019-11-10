@@ -28,16 +28,20 @@ source: https://cloud.google.com/bigquery/docs/authentication/
 
 Google Cloud SDK (requires Python)
 https://cloud.google.com/sdk/install
-- Install then run "gcloud init"
+- Install then run 
+
+    gcloud init
 
 Need to create authentication key JSON file
-- gcloud auth application-default login
-  Should require a web login, then creates local JSON file that can use to simulate login via stanford.edu account to a specific project. (The key appears tied to one user login and one GCP project.)
+
+    gcloud auth application-default login
+
+Should require a web login, then creates local JSON file that can use to simulate login via stanford.edu account to a specific project. (The key appears tied to one user login and one GCP project.)
 
 ### 2. Set an environment variable so your code knows where to find this key file.
 * **Mac/Linux:** export GOOGLE_APPLICATION_CREDENTIALS="[PathToKeyFile]"
 * **Windows(cmd):** set GOOGLE_APPLICATION_CREDENTIALS=[PathToKeyFile]
-
+(Or Python scripts in medinfo code tree will likely import LocalEnv.py that can set it)
 
 Big Query Python API reference: https://googleapis.github.io/google-cloud-python/latest/index.html
 
