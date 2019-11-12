@@ -1,3 +1,7 @@
+## DevWorkshop
+See workshop tutorial notes for guidance
+https://github.com/HealthRex/CDSS/blob/master/scripts/DevWorkshop/ReadMe.GoogleCloud-BigQuery-VPC.txt
+
 ## Access Control 
 Multiple tiers of access security
 - Publicly available Google Cloud Platform / BigQuery that anyone can be granted access to
@@ -48,3 +52,4 @@ Big Query Python API reference: https://googleapis.github.io/google-cloud-python
 Install Python modules for connection
 
     pip install --upgrade google-cloud-bigquery
+
