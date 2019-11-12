@@ -1,6 +1,6 @@
 ## DevWorkshop
 See workshop tutorial notes for guidance
-https://github.com/HealthRex/CDSS/blob/master/scripts/DevWorkshop/ReadMe.GoogleCloud-BigQuery-VPC.txt
+- https://github.com/HealthRex/CDSS/blob/master/scripts/DevWorkshop/ReadMe.GoogleCloud-BigQuery-VPC.txt
 
 ## Access Control 
 Multiple tiers of access security
@@ -20,10 +20,7 @@ Google Cloud Platform som-nero-phi-jonc101 is a Stanford Nero-PHI compliant rest
   - https://uit.stanford.edu/service/vpn
 - Project administrator needs to add Stanford user to workgroup for Nero-PHI compliant access
   - https://workgroup.stanford.edu/main/WGApp
-- Project administrator may need to grant project or BigQuery access to GCP project
-  - https://console.cloud.google.com/iam-admin/iam?authuser=3&som-nero-phi-jonc101
-  
-
+  - If extra privileges still needed, will need to contact SRCC sys admins to grant.
 
 # API and Script / Programmatic Access
 
