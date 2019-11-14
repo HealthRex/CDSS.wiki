@@ -121,6 +121,7 @@ Okay, but I’ve seen many people die on this road. I also think this is a false
 # First, middle, last and “co-first authorships”
 You primarily want first authorships. Your PI primarily wants last authorships. Any other middle authorship is credited substantially less (but also bad if you have zero middle authorships).
 Two papers swap co-first author positions for computational vs. clinical venue???
+"Co-first authorship" helps some, but I think this is largely fake. At the end of the day, the article is going to be referenced and indexed in PubMed as "Chen et al."
 
 ## Gold open access publishing?
 As long as your study is valid and you pay ~$3,000 open access publishing fee, you should get published, without judgement on the impact or novelty of the study. Usually a last resort, but a backup option if there's no one left to drive the effort for a major overhaul of the project/paper and we just need to get the work already done out the door.
@@ -130,6 +131,7 @@ E.g., PLoS ONE, Nature Scientific Reports, Medicine
 [ ] bioRxiv, medRxiv?
 ???Mass peer review? Self-plagiarism horror stories?
 ???Embargos and editorial preference for breaking news / first look scoop?
+Make sure eventual journal/conference you're targeting understands and accepts pre-prints. If so, then okay idea to get online and timestamp your ideas.
 
 https://twitter.com/alisonkgerber/status/1164402584771338240?s=19  
 https://twitter.com/boehninglab/status/1002974942730866689?s=20  
@@ -168,8 +170,21 @@ This is where meeting people at conferences and poster sessions can be valuable 
 
 
 ## Responding to Reviews
-Desk rejection by the Editor. This is worst case, as means you don't even get comments back to help. For high profile journals (e.g., NEJM, JAMA) at least they'll give you this rejection promptly (<1 week), so you don't lose too much time.
-As long as you get some kind of comments from peer reviewers, even a Reject with Review, Russ says can always interpret as a "Major Revisions Necessary" if you're up for redoing a bunch of experiments and analysis to try submitting again vs. moving on to another journal.
+- http://matt.might.net/articles/peer-review-rebuttals/
+
+- Desk rejection by the Editor. This is worst case, as means you don't even get comments back to help. For high profile journals (e.g., NEJM, JAMA) at least they'll give you this rejection promptly (<1 week), so you don't lose too much time.
+- As long as you get some kind of comments from peer reviewers, even a Reject with Review, Russ says can always interpret as a "Major Revisions Necessary" if you're up for redoing a bunch of experiments and analysis to try submitting again vs. moving on to another journal.
+- When revising your manuscript, keep in "Track Changes" / "Comment" mode as some journals want both the final clean version and the track changes version.
+- Prepare a separate document that is the response to reviewers.
+- Through highlighting or blockquotes, alternate between each individual point raised in the review, and your response to how you address it in the revision.
+- Profusely thank the reviewer for each major point raised (I probably do so excessively), helping you identify areas for clarification and improvement in the manuscript quality for the community.
+- Even if you disagree with a point they make, social psychology technique: Lead with agreeing with them. "We thank the reviewer for highlighting this point, and agree on the importance of this aspect of a complex issue. To better clarify, we have revised the manuscript..."
+- Almost anything that you write in these responses should yield at least a one line edit in the manuscript. If you don't make a respective change in the manuscript, then you're just "arguing" with the reviewer in the response. Reference the respective section of the manuscript you revised. 
+- Different styles, but I prefer not to copy the entire contents of the edited section, as it violates principle of "Do Not Repeat Yourself" that can get you into problems with version consistency if you keep editing the manuscript. Likewise if the same response applies to multiple comments, instead of copy-paste, I just "refer to response to Reviewer #1 on the same issue."
+- Even though you're answering the reviewer critiques, note that it technically remains the (Associate) Editor's decision what do with your manuscript. They just use the reviewers for advice. Means you don't necessarily have to agree with every reviewer suggestion, and even if you answer all of their suggestions, you still may be rejected.
+
+
+
 
 ## Publication Fees / Open Access
 In general, if we have the budget, better to support Open Science, rapid dissemination, and more citations by paying Open Access publication fees.
