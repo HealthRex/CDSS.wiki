@@ -11,7 +11,7 @@
 - Box (Stanford Medicine)
   Sharing mechanism for most clinical data files
 - Google BigQuery
-  Converging here for non-PHI readonly database hosting
+  Converging here for database hosting
 
 # Expectations
 - If you don't have or don't know what you are supposed to be working on, consider this an emergency and ask for immediate advice.
