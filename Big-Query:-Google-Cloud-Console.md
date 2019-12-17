@@ -1,1 +1,0 @@
-[GitHub Repo Link to current resources: TO DO consolidate wiki page](https://github.com/HealthRex/CDSS/tree/master/scripts/DevWorkshop/GoogleCloudPlatform)
