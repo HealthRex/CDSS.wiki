@@ -19,7 +19,7 @@ OR
 
 
 ### Other Purchases
-For other work-related purchases (e.g., extra monitor for desk, office chair, software licenses, etc.), probably easiest to just find the thing you want on the web and email the link to the admin staff to purchase for you. This way you won't have to incur a credit card charge and be stuck waiting potentially months to get reimbursed. Just CC me on the request so I can confirm the appropriate charge account.
+For other work-related purchases (e.g., extra monitor for desk, office chair, software licenses, etc.), probably easiest to just find the thing you want on the web and email the link to the admin staff to purchase for you. This way you won't have to incur a credit card charge and be stuck waiting potentially months to get reimbursed. Just CC me on the request so I can confirm the appropriate charge account, and make sure the items are delivered to the office (not home) to make it clear they are business (not personal) expenses.
 
 ### Stanford Medicine Box
 For undergraduates or those with previous Stanford University Box accounts, you will need to convert to a Stanford Medicine Box. To do so, opt-in to Stanford Medicine Box via this form here: http://med.stanford.edu/box/opt-in.html
