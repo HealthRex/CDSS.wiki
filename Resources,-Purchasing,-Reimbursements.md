@@ -40,3 +40,7 @@ https://web.stanford.edu/group/fms/fingate/docs/certification_student.pdf
 
 ### Publication Expenses
 If you get a paper accepted for publication with an option for Open Access, generally okay and better for us to just pay for Open Access (increases accessibility and citations) in the vain of open science practices.
+
+### Time vs. Money
+Particularly for clinical fellows, beware that your time is now much more valuable than money. Don't grind away on admin tasks that can be delegated. Feel free to buy software, tools, etc. if they make your work more effective and efficient. Rough rule-of-thumb: if we can pay $100 to get back an hour of your time to do more work that only you can do, it's worth it. Try working through this online survey to assess what your time is worth. Grad students, maybe don't do this, as it will be too depressing. I still value your time though!
+http://programs.clearerthinking.org/what_is_your_time_really_worth_to_you.html
