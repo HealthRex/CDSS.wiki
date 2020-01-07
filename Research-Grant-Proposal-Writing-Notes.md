@@ -118,7 +118,23 @@ Notes from various workshops and mentors that have been helping my grant writing
 5. I will apply the secret sauce to the problem and I will measure its effectiveness.
 6. My work will eliminate the crisis.
 
-
+## General Outline
+1. Significance  
+    What is the critical knowledge gap or clinical problem that needs to addressed? What potential patient safety issues exist as a result of this being left unsolved?
+2. Background  
+    What’s already known and already been done in this area, that leaves an unsatisfactory result?
+3. Innovation / Opportunity  
+    What’s the new idea, approach, method, etc. that makes it possible to address the gap now? Preliminary data?
+4. Objective / Central Hypothesis / Problem  
+    What’s the overall purpose or central hypothesis / idea for this proposal to achieve or answer?
+5. Specific Aims  
+    Verifiable, achievable goals towards overall objective
+6. Expected Outcomes  
+    How will the state of the world be different after the aims are completed? How will this directly resolve the overall objective?
+7. Research / Development Plan / Approach  
+    If you got the money tomorrow, how would you plan to complete each specific aim?
+What potential problems can you anticipate, and what is your backup plan?
+8. Budget Justification  
 
 # NIH Career Development Award Writing - Mark Roltsch
 
