@@ -217,6 +217,31 @@ Could be hot, timely topic trying to feed news cycle, or expectation defying nov
 Deep mechanistic papers or incremental changes on top of things already written about are likely important for science, but less likely going to work for news.
 Can also be past a tipping point. E.g., Had a few hot papers on AI image recognition that got a lot of attention, but many of them now so no one is picking up those stories anymore.
 
+### Example Message sent to a Press Office / Reporter
+
+	We have a paper just accepted to JAMA Network Open that could be of broad interest.
+	(Attached, but still going through copyedit phase with journal. Public release date pending.)
+	 
+	Basic idea: We use Machine Learning algorithms on Electronic Medical Record data to predict the results of hospital diagnostic tests BEFORE the tests are even ordered.
+	The point: There’s little reason to expose patients to harm or waste scarce healthcare resources checking tests when the results are highly predictable (unlikely to give new information).
+	Headline: Machine learning creates opportunity to systematically identify low-value medical testing
+	 
+	Narrative outline: 
+	-	Healthcare reform debates are a political dogfight over containing out of control healthcare costs.
+	-	Especially frustrating that up to 1/3 of the $3 trillion we spend on healthcare is estimated to be waste
+	-	We focus on the most common medical procedure, laboratory testing, with estimates that up to ½ of hospital lab tests are medically unnecessary
+	-	Our study identifies clearly wasteful activity, such as repetitive orders for Hemoglobin A1c (diabetes test), even when it’s impossible for the value to change that quickly
+	-	We generalize this idea using machine learning algorithms to identify hundreds of thousands of lab tests in the hospital that are likely wasteful when their results could be predicted in advance.
+	 
+	Keywords this will hit:
+	-	Healthcare costs
+	-	Choosing Wisely
+	-	Diagnostic Excellence
+	-	Machine Learning / Artificial Intelligence / Big Data
+	-	Multi-Institution Collaboration (we worked with UCSF and U Michigan on this one)
+	 
+	This could be a nice follow-up to an article in the Washington Post:
+	https://www.washingtonpost.com/news/posteverything/wp/2018/10/05/feature/doctors-are-surprisingly-bad-at-reading-lab-results-its-putting-us-all-at-risk/?utm_term=.1511624cddeb
 
 
 ## Acknowledgements
