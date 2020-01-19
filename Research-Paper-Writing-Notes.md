@@ -10,7 +10,7 @@ Collected below are summary tips that have helped me work through my own writing
 
 # Outline a Template
 Like [Test Driven Development](http://agiledata.org/essays/tdd.html), but for paper writing.
-Before you start writing down paragraphs, sketch out the basic outline and logical flow of the paper. Finding an existing paper you like to copy their structure, but beware of different formats like Nature/Science that put the Methods section at the end. You should be able to do this at the proposal phase, before any research experiments have even been done. Bonus points if you create placeholder figures/tables that you can fill in with real data once your experiments are completed. This makes it much easier to drive your primary research experiments and development when you have defined fill-in-the-blanks to tackle.
+Before you start writing down paragraphs, sketch out the basic outline and logical flow of the paper. You can find an existing paper you like and then copy their structure, but beware of different formats like Nature/Science that put the Methods section at the end. You should be able to do this at the proposal phase, before any research experiments have even been done. Bonus points if you create placeholder figures/tables that you can fill in with real data once your experiments are completed. This makes it much easier to drive your primary research experiments and development when you have defined fill-in-the-blanks to tackle.
 
 Look for research reporting guidelines that match your study type. Particularly for clinically oriented journals, the checklists may even be required to reassure them you’ve done a valid study if they don’t have the relevant editorial expertise to fully understand it.
 - TRIPOD - Individual prediction models (closest for supervised machine learning)
@@ -68,7 +68,7 @@ Rough order I try to tackle writing a paper:
 - Discussion:
   - Lead with a summary of the most important findings in the Results followed by your interpretation of the _implications_ of your findings. So you found that X is greater than Y. What does that _mean_ for the world at large?
   - Limitations: Essential section to illustrate an understanding of how issues could alter your study conclusions. Try to end with an up-spin of how you mitigated those risks with replication, sensitivity analysis, external references, or ongoing work. This is great to proactively intercept reviewer critiques, but don't try to address every possible critique in advance. There are hundreds of limitations and issues with every study, and you could spin your wheels trying to proactively address things that no one cares about. If you’re not sure what issues reviewers will care about, you can just ask them (i.e., submit the paper).
-  - Future Directions? Don’t bother. Nobody cares what you promise you _might_ do in the future. Just report on what you actually did do, and an intelligent reader will decide for themselves if there’s anything worth doing next.
+  - Future Directions? Don’t bother. Nobody cares what you promise you _might_ do in the future, unless it helps them understand the point of your current work. Just report on what you actually did do, and an intelligent reader will decide for themselves if there’s anything worth doing next.
 - Conclusion: 
   - End with a brief one to two sentence statement that _directly answers_ the Objective statement/question.
   - Do NOT overreach. Common reason to kill a paper in peer review is if the conclusions do not entail from the results.
@@ -77,13 +77,48 @@ Rough order I try to tackle writing a paper:
     - “In conclusion, we find that our algorithm is smarter than humans, and therefore millions of lives can be saved if we replaced humans with our algorithm.” I don’t think so. Save that for the press release hype if you feel like it.
     - “In conclusion, computers have far more search and memory capacity than humans.” This is probably true, but is not a conclusion from _this_ study’s results. This could go in the Discussion of general implications (preferably backed by citations), but restrict your Conclusion statement to only what directly follows from your own study results.
 - Abstract: Summarize all of the above in few words. I like structured abstracts to make sure you hit the key elements. I expect plain reporting of at least the primary outcome numbers here, and not just a vague conclusion statement.
-- Cover Letter: Journals may require some specific statements here on authorship contributions and conflicts of interest. Further opportunity to hook the editor with a couple paragraphs, otherwise the worst outcome is they throw away your paper before you even get a chance to receive external peer review feedback. Reference related papers in the same journal to illustrate how your study makes a directly valuable contribution that advances the discussion already being published in the journal.
+- Cover Letter: Journals may require some specific statements here on authorship contributions and conflicts of interest. Further opportunity to hook the editor with a couple paragraphs, otherwise the worst outcome is they throw away your paper before you even get a chance to receive external peer review feedback. Reference related papers in the same journal to illustrate how your study makes a directly valuable contribution that advances the discussion already being published in the journal. Example:
+
+```
+	Dear Editors: 
+	Please find attached our research manuscript submitted for publication in the 
+	International Journal of Medical Informatics, entitled 
+	“Decaying Relevance of Clinical Data Towards Future Decisions in Data-Driven Inpatient Clinical Order Sets.” 
+
+	The era of electronic health records enables the rapid development of clinical prediction rules and 
+	risk models for clinical decision support. Our study illustrates a novel potential application of a 
+	clinical order recommender system (analogous to Netflix or Amazon’s product recommenders). 
+	More importantly, we now reveal how clinical prediction models systematically overestimate 
+	their utility towards future medical practices, with a “half-life” of clinical data relevance 
+	as brief as four months. The important theme for the medical informatics community is that results 
+	from predictive models built on large clinical datasets (like electronic health records) may be fleeting. 
+	Systems require frequent (automated) updating to reflect current practice and our dynamic understanding 
+	of the relationship with improved outcomes. 
+
+	This manuscript builds on preliminary work that was well received at the 
+	Pacific Symposium of Biocomputing 2016 (particularly the first example result table), 
+	but constitutes a substantial expansion with evaluation of the relationship between 
+	months of historical training data and future prediction accuracy, as well as a numerical solution 
+	to the problem with a decaying weighting scheme. A copy of the previous conference proceedings 
+	are attached for full disclosure.
+
+	We suggest the following peer reviewers based on the relevant expertise and familiarity with research 
+	based on attendance at the conference session where preliminary results were reviewed.
+	- XXX (xxx@xxx.edu)
+	- XXX (xxx@xxx.edu)
+
+	For potential conflict of interest, we request to exclude the following individuals as possible reviewers:
+	- XXX
+	- XXX
+
+	[Corresponding Author Contact Info]
+```
 
 # Writing like Coding
 Every section and sentence in a paper should be like lines of code in a computer program. A deliberate logical flow of dependencies from one to another. You cannot just add or remove random lines of code into a program where they don’t make sense, nor can you include them out-of-order. Try to “execute” every sentence of the paper in your reader’s brain to precisely mind control them towards the specific conclusion you want.
 
 # Editing - Subtractive Design
-Once you’ve got a whole draft down, go back and ruthlessly cut down and rewrite everything. Many specific tips you can pick up such as avoid adverbs (just state the facts), rewrite sentences with 2+ commas, use parallel construction to simplify repetitive phrases, and more from references like Strunk and White’s The Elements of Style for vigorous writing that has no unnecessary words or sentences. A simple unifying heuristic that helps me:
+Once you’ve got a whole draft down, go back and ruthlessly cut down and rewrite everything. Many specific tips you can pick up such as avoid adverbs (just state the facts), rewrite sentences with 2+ commas, use parallel construction to simplify repetitive phrases, and more from references like [Strunk and White’s The Elements of Style](http://www.jlakes.org/ch/web/The-elements-of-style.pdf) for vigorous writing that has no unnecessary words or sentences. A simple unifying heuristic that helps me:
 
 **Rewrite as if you have to pay $1 for every word that ends up in your manuscript.** (Not far from the truth given open access publication fees these days!) This will prompt you to make every important point you need to make, and nothing else, using the fewest words possible. Ruthlessly kill any fluff or tangents, and all that’s left will be highly concentrated with meaning. An odd analogy, but I enjoyed this article about video game design: http://www.sirlin.net/articles/subtractive-design
 
@@ -119,34 +154,45 @@ https://scholar.google.com/citations?view_op=top_venues&hl=en&vq=med_medgeneral
 Okay, but I’ve seen many people die on this road. I also think this is a false dichotomy.
 
 # First, middle, last and “co-first authorships”
-You primarily want first authorships. Your PI primarily wants last authorships. Any other middle authorship is credited substantially less (but also bad if you have zero middle authorships).
-Two papers swap co-first author positions for computational vs. clinical venue???
-"Co-first authorship" helps some, but I think this is largely fake. At the end of the day, the article is going to be referenced and indexed in PubMed as "Chen et al."
+You primarily want first authorships. Your PI primarily wants last authorships. Any other middle authorship is credited substantially less (but also bad if you have zero middle authorships, because it makes you look like a jerk who doesn't work well with others).
+
+"Co-first authorship" can help in some cases, but I think this is largely fake. At the end of the day, the article is going to be referenced and indexed in PubMed as "Chen et al." With enough material, maybe you can produce two papers where the two co-first authors swap positions for a computational vs. clinical venue, but no guarantees.
+
+Either way, just make sure these choices and expectations are clear early on to minimize drama and disputes at the last minute. If I know I will be a middle author at the outset, I don't mind as long as I know, because then I will respectively throttle the amount of effort and attention I can credibly contribute to the project.
+
+Completely made-up publication distribution that should work reasonably well:
+- 50%+ primary research articles (first or last author)
+- 25% middle author articles
+- <25% perspective, reviews, editorials, etc.
 
 ## Gold open access publishing?
 As long as your study is valid and you pay ~$3,000 open access publishing fee, you should get published, without judgement on the impact or novelty of the study. Usually a last resort, but a backup option if there's no one left to drive the effort for a major overhaul of the project/paper and we just need to get the work already done out the door.
 E.g., PLoS ONE, Nature Scientific Reports, Medicine
 
-## Pre-Prints
-[ ] bioRxiv, medRxiv?
-???Mass peer review? Self-plagiarism horror stories?
-???Embargos and editorial preference for breaking news / first look scoop?
-Make sure eventual journal/conference you're targeting understands and accepts pre-prints. If so, then okay idea to get online and timestamp your ideas.
-
+## Pre-Prints (https://www.biorxiv.org/, https://www.medrxiv.org/)
+Overall I see this as the inevitable natural progression of open science in the internet age, with the rapid dissemination of information and potential for mass crowdsourced peer review. As of 2019 however, not everyone is on board yet: 
 https://twitter.com/alisonkgerber/status/1164402584771338240?s=19  
-https://twitter.com/boehninglab/status/1002974942730866689?s=20  
+https://twitter.com/boehninglab/status/1002974942730866689?s=20 
+
+Flashy journals like to impose publication embargos and paywalls so that they can get the scoop on the first look for breaking news research. Just make sure the eventual journal/conference you're targeting understands and accepts pre-prints. If so, then I'm okay idea to get your material online and timestamp your ideas.
+
+Computational fields are way ahead of the curve here in adopting pre-prints as first publication forum, whereas (bio)medicine and healthcare publications are lagging. In 2019 it remains newsworthy that a major medical journal will even consider it acceptable to post pre-prints before consideration for peer-reviewed publication.
+https://twitter.com/IAmSamFin/status/1176835504739880962?s=20
 
 # Tools
 - Collaborative Editing
-[ ] Google Docs - Overleaf for Latex
+  [ ] Google Docs - Overleaf for Latex
+  I've pretty much dropped Microsoft Word at this point because the collaborative editing and commenting features of Google Docs makes it so much easier to work with teams (even though it makes it harder to manage figures and line art).
 
 - Reference Management
-[ ] PaperPile, Mendeley, Papers, etc. (http://naepub.com/writing-basics/2016-26-4-4/)
+  [ ] PaperPile, Mendeley, Papers, etc. (http://naepub.com/writing-basics/2016-26-4-4/)
+  Setup an account with one of these ASAP. Don't ever waste your time trying to manually construct a bibliography.
+  Whenever you read even the abstract of an article, just add it to your database. Very often I've otherwise been caught wanting to reference some number of finding I remember reading about a few months ago, but I just can't remember what the article name was.
 
 - Figure / Table Management
-[ ] Many journal submission formats want them as separate files
-[ ] Keep line art (e.g., graphs/charts) in vectorized graphics format (e.g., eps, svg, wmf/emf)
-
+  [ ] Many journal submission formats want them as separate files
+  [ ] Keep line art (e.g., graphs/charts) in vectorized graphics format (e.g., eps, svg, wmf/emf). 
+      This keeps them looking clean when printing out or zooming in.
 
 ## Scientific Writing vs. Perspective/Opinion vs. Speaking/Sales Pitch
 Colloquial phrases you can get away with in speech generally do not belong in scientific writing. 
@@ -192,6 +238,7 @@ In general, if we have the budget, better to support Open Science, rapid dissemi
 
 ## Significant Digits
 Don't over report. Usually no more than two sig digits, almost never more than three.
+"The area under receiver operating characteristic achieved was 0.7443 compared to the baseline of 0.6375." Ugh, that's just distracting, just say 0.74 vs. 0.64.
 Try to avoid reporting small decimals in general, as lay readers have a harder time following. If need, express as "event rate per 1,000 patients" or something.
 
 
@@ -252,5 +299,5 @@ This research was supported in part by the NIH Big Data 2 Knowledge initiative v
 # (Financial) Conflict of Interest Statements
 Jonathan H. Chen 
 - Co-founder of Reaction Explorer LLC that develops and licenses organic chemistry education software.
-- Paid consulting or speaker fees from National Institute of Drug Abuse Clinical Trials Network, Tuolc Inc., Genentech Inc.
+- Paid consulting or speaker fees from National Institute of Drug Abuse Clinical Trials Network, Tuolc Inc., Roche Inc.
 
