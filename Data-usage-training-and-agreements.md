@@ -12,7 +12,8 @@ Before accessing or analyzing patient health information, you must complete the 
 2. Email a link to the Completion Certificate to jonc101@stanford.edu (subject: Biomedical Responsible Conduct of Research Certificate).
 
 ### STARS HIPAA Training
-1. Complete the self-paced course on HIPAA/Protecting Patient Privacy."
+1. Complete the self-paced course on HIPAA/Protecting Patient Privacy.
+2. Email a copy of your completion certificate to jonc101@stanford.edu
 
 ### Health Data Protection / Hard Drive Encryption
 - Any computers you use to work on health data must be encrypted. This is usually a transparent option that is easy to turn on in the background and is generally a good idea anyway in case your computer gets lost or stolen.
