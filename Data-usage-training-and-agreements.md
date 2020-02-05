@@ -21,3 +21,22 @@ https://med.stanford.edu/datasecurity/amie/
 - I'd recommend working on a (laptop) computer with at least 16gb RAM and 512gb hard drive. I can help you get this if you do not already have it.
 
 
+***
+
+Notes to Admin on how to Respond to someone trying above for access
+
+Then one someone wants to access our databases, 
+1. I’ll forward to you to direct them to the above link to complete the training and attestations
+2. They send us copies of their CITI and HIPAA training certificates which we save in the OneDrive folder I just shared with you. 
+3. If they’re accessing protected health information (not just deidentified data), then they also need to be added to IRB personnel list. You’ve been set as admin contact on IRB-47618. 
+https://eprotocol.stanford.edu/mydashboard
+    * There will need to “Start Modification,”
+    * State change is just “Personnel update / addition” with no change in risk or conflicts
+    * lookup and add the person under Personnel Info
+    * Set their “CITI training completed” to Yes
+    * Click / Confirm the Obligations statement
+    * Submit the revised Protocol for review
+4. For access to our non-PHI (deidentified) data resources, you’ll need to use this management interface to grant people BigQuery Data Viewer and Job User roles
+https://console.cloud.google.com/iam-admin/iam?authuser=1&folder=&organizationId=&project=mining-clinical-decisions
+5. For access to our PHI (potentially identified) patient data, you’ll need to add them as bq-users via this workgroup interface
+https://workgroup.stanford.edu/main/WGApp
