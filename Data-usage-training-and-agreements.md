@@ -27,7 +27,7 @@ Notes to Admin on how to Respond to someone trying above for access
 
 Then one someone wants to access our databases, 
 1. I’ll forward to you to direct them to the above link to complete the training and attestations
-2. They send us copies of their CITI and HIPAA training certificates which we save in the OneDrive folder I just shared with you. 
+2. They send us copies of their CITI and HIPAA training certificates which we save in a shared GoogleDrive folder. 
 3. If they’re accessing protected health information (not just deidentified data), then they also need to be added to IRB personnel list. You’ve been set as admin contact on IRB-47618. 
 https://eprotocol.stanford.edu/mydashboard
     * There will need to “Start Modification,”
