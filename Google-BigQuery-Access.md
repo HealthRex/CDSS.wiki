@@ -2,6 +2,9 @@
 See workshop tutorial notes for guidance
 - https://github.com/HealthRex/CDSS/blob/master/scripts/DevWorkshop/ReadMe.GoogleCloud-BigQuery-VPC.txt
 
+Another workshop tutorial on practicing clinical data SQL queries 
+- https://github.com/HealthRex/CDSS/blob/master/scripts/DevWorkshop/ReadMe.SQLQuery.txt
+
 ## Access Control 
 Multiple tiers of access security
 - Publicly available Google Cloud Platform / BigQuery that anyone can be granted access to
