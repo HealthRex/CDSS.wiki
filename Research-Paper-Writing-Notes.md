@@ -59,7 +59,7 @@ Make a clear distinction between these two phases. Otherwise you can get stuck i
 # Writing Order
 Rough order I try to tackle writing a paper:
 - Objective: WHAT is the study going to do?
-- Methods: HOW was the study done? Plain, boring instruction manual with appropriate level of detail for a reviewer to evaluate and possibly reproduce what you did. Minimal to no value judgements or justifications here (that goes in Intro and Discussion).
+- Methods: HOW was the study done? Plain, boring instruction manual with appropriate level of detail for a reviewer to evaluate and possibly reproduce what you did. Better yet, think of it as an instruction manual written to your future self when you have to go back and redo experiments/revisions several months later. Minimal to no value judgements or justifications here (that goes in Intro and Discussion).
 - Results: Plain statement of the facts, figures, and findings of your study. Better if in graphical and tabular formats. Minimal to no interpretations here (that goes in Discussion).
 - Introduction: WHY should anyone care about your study question?
   - I start with the prior sections (Methods and Results) because they are much easier plain reporting of what you did. Introduction is where more rhetorical structure and story-writing helps to motivate your work.
@@ -160,6 +160,9 @@ You primarily want first authorships. Your PI primarily wants last authorships. 
 
 Either way, just make sure these choices and expectations are clear early on to minimize drama and disputes at the last minute. If I know I will be a middle author at the outset, I don't mind as long as I know, because then I will respectively throttle the amount of effort and attention I can credibly contribute to the project.
 
+Guidance on who/what qualifies for authorship:
+http://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html
+
 Completely made-up publication distribution that should work reasonably well:
 - 50%+ primary research articles (first or last author)
 - 25% middle author articles
@@ -174,7 +177,7 @@ Overall I see this as the inevitable natural progression of open science in the 
 https://twitter.com/alisonkgerber/status/1164402584771338240?s=19  
 https://twitter.com/boehninglab/status/1002974942730866689?s=20 
 
-Flashy journals like to impose publication embargos and paywalls so that they can get the scoop on the first look for breaking news research. Just make sure the eventual journal/conference you're targeting understands and accepts pre-prints. If so, then I'm okay idea to get your material online and timestamp your ideas.
+Flashy journals like to impose publication embargos and paywalls so that they can get the scoop on the first look for breaking news research. Just make sure the eventual journal/conference you're targeting understands and accepts pre-prints. If so, then okay to get your material online and timestamp your ideas.
 
 Computational fields are way ahead of the curve here in adopting pre-prints as first publication forum, whereas (bio)medicine and healthcare publications are lagging. In 2019 it remains newsworthy that a major medical journal will even consider it acceptable to post pre-prints before consideration for peer-reviewed publication.
 https://twitter.com/IAmSamFin/status/1176835504739880962?s=20
@@ -229,6 +232,13 @@ This is where meeting people at conferences and poster sessions can be valuable 
 - Different styles, but I prefer not to copy the entire contents of the edited section, as it violates principle of "Do Not Repeat Yourself" that can get you into problems with version consistency if you keep editing the manuscript. Likewise if the same response applies to multiple comments, instead of copy-paste, I just "refer to response to Reviewer #1 on the same issue."
 - Even though you're answering the reviewer critiques, note that it technically remains the (Associate) Editor's decision what do with your manuscript. They just use the reviewers for advice. Means you don't necessarily have to agree with every reviewer suggestion, and even if you answer all of their suggestions, you still may be rejected.
 
+
+Examples:
+- Responses to medical informatics paper addressing potential redundancy with conference paper and clinical relevance
+https://drive.google.com/file/d/0B01s8toiGe4NTE1fcmllOUd2TDA/view?usp=sharing
+
+- Responses to clinical research paper that had a hard time understanding informatics applications and contributions.
+https://drive.google.com/file/d/1ivCDAIRuRU5uy0bbAJDPecMqK7Yt02ja/view?usp=sharing
 
 
 
