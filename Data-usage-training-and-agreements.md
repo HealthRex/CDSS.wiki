@@ -2,7 +2,7 @@ Before accessing or analyzing patient health information, you must complete the 
 1. [Collaborative Institutional Training Initiative (CITI)](https://about.citiprogram.org/en/homepage/) Biomedical Research Training
 2. [Stanford Training and Registration System (STARS)](https://axess.sahr.stanford.edu/group/guest/stars-training) HIPAA Training
 3. [Data Privacy Obligations Statement](https://redcap.stanford.edu/plugins/approvals/privacy/index.php?record=248) Link to "Collaborator Attestation"
-4. If you will be access identifiable patient data (e.g., notes or real dates) then you will need to complete another [Data Privacy Attestation for PHI](https://redcap.stanford.edu/plugins/approvals/privacy/index.php?irb=47618&version=196298) and have the PI add you as personnel to an approved [IRB protocol](https://eprotocol.stanford.edu/mydashboard). This can usually be completed within a few days.
+4. [Data Privacy Attestation for PHI](https://redcap.stanford.edu/plugins/approvals/privacy/index.php?irb=47618&version=196298) IF you will need access to STARR-OMOP database or identifiable patient data (e.g., notes or real dates), then you will need to complete this additional attestation and have the PI add you as personnel to an approved [IRB protocol](https://eprotocol.stanford.edu/mydashboard). This can usually be completed within a few days.
 
 
 ### CITI Biomedical Research Training
