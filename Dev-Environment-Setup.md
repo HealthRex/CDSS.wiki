@@ -27,8 +27,8 @@ Basic dev skills recommended
   https://brohrer.github.io/python_resources.html  
   https://pandas.pydata.org/pandas-docs/stable/getting_started/comparison/comparison_with_r.html
 - SQL queries (mostly to pull things out of databases)  
-  https://technically.dev/posts/sql-for-the-rest-of-us.html
   https://www.w3schools.com/sql/default.asp  
+  https://technically.dev/posts/sql-for-the-rest-of-us.html
   https://brohrer.github.io/sql_resources.html  
   https://cloud.google.com/bigquery/docs/how-to  
 - R tidyverse, dplyr data manipulation, regression / glmnet models  
