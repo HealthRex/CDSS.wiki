@@ -27,10 +27,11 @@ Basic dev skills recommended
   https://brohrer.github.io/python_resources.html  
   https://pandas.pydata.org/pandas-docs/stable/getting_started/comparison/comparison_with_r.html
 - SQL queries (mostly to pull things out of databases)  
+  https://technically.dev/posts/sql-for-the-rest-of-us.html
   https://www.w3schools.com/sql/default.asp  
   https://brohrer.github.io/sql_resources.html  
   https://cloud.google.com/bigquery/docs/how-to  
-- R tidyverse, dplyr data manipulation, regression / glmnet models
+- R tidyverse, dplyr data manipulation, regression / glmnet models  
   https://rstudio.com/wp-content/uploads/2015/02/data-wrangling-cheatsheet.pdf
 - The [Computational Social Science Course](https://5harad.com/mse231/) has a nice introductory lab workshop that reviews many basic data manipulation concepts in [R-dplyr, Unix command line, Python streaming](https://drive.google.com/open?id=0B01s8toiGe4NQVgwcFprTlU3UkE)
 - Review the [DevWorkshop](https://github.com/HealthRex/CDSS/tree/master/scripts/DevWorkshop) code directory for various tutorials on core tools and skills, such as practicing SQL queries, unit testing, PivotTables, and more.
