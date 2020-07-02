@@ -28,9 +28,9 @@ For undergraduates or those with previous Stanford University Box accounts, you 
 If you want to attend a conference, the lab will generally cover expenses if you get a first author paper or oral presentation accepted at the conference (or have "credit" from a recent first author paper published in a journal).
 If you get a paper accepted at a conference, you're also in a very strong position to find a (student) travel award to cover expenses.
 
-To get reimbursed for travel and conference expenses, do the following:
+Stanford policy is that any travel expenses (airfare, hotel) have to be booked through internal systems (you're not supposed to just book a hotel online yourself).
 
-1) Before your trip/conference, fill out the following form:
+1) Before your trip/conference, have our admin support book the travel for you and potentially fill out the following form:
 https://web.stanford.edu/group/fms/fingate/docs/certification_student.pdf
 
 2) Keep a receipt of all expenses
