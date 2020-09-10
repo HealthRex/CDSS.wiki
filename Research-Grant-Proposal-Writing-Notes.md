@@ -1,5 +1,7 @@
 Notes from various workshops and mentors that have been helping my grant writing.
 
+https://www.hhmi.org/science-education/programs/making-right-moves
+
 # Russ' R01 Writing Workshop
 
 - R01 - Classic, investigator initiated research (I have an idea, I think you should fund me to do it)
