@@ -1,11 +1,13 @@
 Before accessing or analyzing patient health information, you must complete the following steps.
 1. [Collaborative Institutional Training Initiative (CITI)](https://about.citiprogram.org/en/homepage/) Biomedical Research Training
 2. [Stanford Training and Registration System (STARS)](https://axess.sahr.stanford.edu/group/guest/stars-training) HIPAA Training
-3. [Data Privacy Obligations Statement](https://redcap.stanford.edu/plugins/approvals/privacy/index.php?record=248) Link to "Collaborator Attestation"
-4. [Data Privacy Attestation for PHI](https://redcap.stanford.edu/plugins/approvals/privacy/index.php?irb=47618&version=196298) If you will need access to identifiable patient data (e.g., notes, real dates, access logs), then you will need to complete this additional attestation and have the PI add you as personnel to an approved [IRB protocol](https://eprotocol.stanford.edu/mydashboard). This can usually be completed within a few days.
-5. [Data Privacy Attestation for STARR-OMOP](https://redcap.stanford.edu/plugins/approvals/privacy/?record=2192&version=0
-) If you want access to the STARR-OMOP deidentified database that's more regularly updated by Research IT in the OMOP common data model, including clinical note keyword extractions.
-
+3. [Data Privacy Obligations Statement](https://redcap.stanford.edu/plugins/approvals/privacy/index.php?record=248) Link to "Collaborator Attestation." 
+The above should be enough to work with deidentified data in our mining-clinical-decisions Google Cloud Platform proejct. If you will need access to identifiable patient data (e.g., notes, real dates, access logs, STARR-OMOP), then you will need to complete additional steps below:
+4. [IRB protocol](https://eprotocol.stanford.edu/mydashboard). Have the PI or admin add you as personnel to an approved IRB, which can usually be completed within a few business days.
+5. [Data Privacy Attestation for PHI](https://redcap.stanford.edu/plugins/approvals/privacy/index.php?irb=47618&version=196298). The above should be sufficient to access our PHI-safe som-nero-phi-jonc101 Google Cloud Platform project, with respective PHI versions of Stanford clinical data. If you still need additional specialized access, then complete the steps below:
+6. [STARR-OMOP](https://med.stanford.edu/starr-omop.html) Email Priya Desai <prd@stanford.edu> if you also need access to the STARR-OMOP version of the Stanford clinical databases. Same data, but standardized into the OMOP common data model and other elements like keywords extracted from clinical notes. 
+7. [Data Privacy Attestation for STARR-OMOP](https://redcap.stanford.edu/plugins/approvals/privacy/?record=2192&version=0) (The link seems to point to the wrong project when you try to sign the attestation though.) 
+8. [Nero PHI-Safe Compute Environment](http://med.stanford.edu/nero.html) If you need access to the Nero PHI-safe compute server infrastructure (e.g., to access the Population Health Sciences databases), email Stanford Research Computing Center <srcc-support@stanford.edu> and CC the PI for confirmation.
 
 ### CITI Biomedical Research Training
 1. Register with your Stanford SUNet ID.
