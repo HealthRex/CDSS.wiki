@@ -12,11 +12,11 @@ The above should be enough to work with deidentified data in our mining-clinical
 ### CITI Biomedical Research Training
 1. Register with your Stanford SUNet ID.
 1. Complete the course on "Biomedical Responsible Conduct of Research."
-2. Email a link to the Completion Certificate to jonc101@stanford.edu (subject: Biomedical Responsible Conduct of Research Certificate).
+2. Email a link to the Completion Certificate to jonc101@stanford.edu or admin (subject: Biomedical Responsible Conduct of Research Certificate).
 
 ### STARS HIPAA Training
 1. Complete the self-paced course on HIPAA/Protecting Patient Privacy.
-2. Email a copy of your completion certificate to jonc101@stanford.edu
+2. Email a copy of your completion certificate to jonc101@stanford.edu or admin
 
 ### Health Data Protection / Hard Drive Encryption
 - Any computers you use to work on health data must be encrypted. This is usually a transparent option that is easy to turn on in the background and is generally a good idea anyway in case your computer gets lost or stolen.
