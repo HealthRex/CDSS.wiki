@@ -122,12 +122,12 @@ Once you’ve got a whole draft down, go back and ruthlessly cut down and rewrit
 
 **Rewrite as if you have to pay $1 for every word that ends up in your manuscript.** (Not far from the truth given open access publication fees these days!) This will prompt you to make every important point you need to make, and nothing else, using the fewest words possible. Ruthlessly kill any fluff or tangents, and all that’s left will be highly concentrated with meaning. An odd analogy, but I enjoyed this article about video game design: http://www.sirlin.net/articles/subtractive-design
 
-# Evaluation Goals: Clarity then Validity then Compelling
+# Evaluation Goals: Clear then Correct then Compelling
+A nice video with general tips of emphasis for reviewing research papers (https://www.acpjournals.org/journal/aim/reviewers). 
 When writing and reviewing code, I care less about cool functions or minor tweaks for efficiency while I care most about readability and maintainability. If no one can understand, use, or modify your code, then nothing else is going to matter when your codebase eventually stagnates and dies. By analogy, I evaluate papers and presentations in order by:
-1. Clarity: If a reader cannot understand what’s happening, then nothing else is going to matter. They won’t even be able to evaluate or comment on the other elements.
-2. Validity: Regardless of whether or not it is important, is the paper at least “correct?” Do the conclusions derive from a sound argument based on the data and directly answer the objective statement? 
-3. Compelling: Double-check that you’ve nailed clarity and validity. If you fail on either of those points, then I can’t give you any credit for potential impact. We already have plenty of blowhards in Silicon Valley pitching grand visions to change the world, but with nothing credible under the hood to back it up. Nobody needs you to become another one. Note that I call it _compelling_ and not _interesting_. When you pitch a research idea and someone says, “that sounds interesting,” consider it a death knell. There are an unlimited number of ideas and questions that are intellectually interesting, but just because “there is little known about X,” it does not make it worthwhile to use the scarce resource of your time to wander around navel-gazing in there. Develop ideas that are intellectually interesting _and_ whose answers will drive a call-to-action to change the way someone lives their life. Clinical journals in particular aspire to publish “practice-changing results.”
-
+1. Clear: If a reader cannot understand what’s happening, then nothing else is going to matter. They won’t even be able to evaluate or comment on the other elements.
+2. Correct: Regardless of whether or not it is important, is the paper at least valid? Do the conclusions derive from a sound argument based on the data and directly answer the objective statement? 
+3. Compelling: Double-check that you’ve nailed clarity and correctness. If you fail on either of those points, then I can’t give you any credit for potential impact. We already have plenty of blowhards in Silicon Valley pitching grand visions to change the world, but with nothing credible under the hood to back it up. Nobody needs you to become another one. Note that I call it _compelling_ and not _interesting_. When you pitch a research idea and someone says, “that sounds interesting,” consider it a death knell. There are an unlimited number of ideas and questions that are intellectually interesting, but just because “there is little known about X,” it does not make it worthwhile to use the scarce resource of your time to wander around navel-gazing in there. Develop ideas that are intellectually interesting _and_ whose answers will drive a call-to-action to change the way someone lives their life. Clinical journals in particular aspire to publish “practice-changing results.”
 
 # Picking a Publication Venue
 ## Conference Paper vs. Journal Article
@@ -169,7 +169,7 @@ Completely made-up publication distribution that should work reasonably well:
 - <25% perspective, reviews, editorials, etc.
 
 ## Gold open access publishing?
-As long as your study is valid and you pay ~$3,000 open access publishing fee, you should get published, without judgement on the impact or novelty of the study. Usually a last resort, but a backup option if there's no one left to drive the effort for a major overhaul of the project/paper and we just need to get the work already done out the door.
+As long as your study is valid and you pay $3,000+ open access publishing fee, you should get published, without judgement on the impact or novelty of the study. In my evaluation notes above, I interpret this to mean that the paper must have Clarity and Validity, even if it's not Compelling. Usually a last resort, but a backup option if there's no one left to drive the effort for a major overhaul of the project/paper and we just need to get the work already done out the door.
 E.g., PLoS ONE, Nature Scientific Reports, Medicine
 
 ## Pre-Prints (https://www.biorxiv.org/, https://www.medrxiv.org/)
