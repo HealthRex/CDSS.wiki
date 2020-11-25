@@ -307,7 +307,8 @@ Be sure to acknowledge any funding sources in paper. They specifically look for 
 This research was supported in part by 
 - NIH/National Library of Medicine via Award R56LM013365 
 - Gordon and Betty Moore Foundation through Grant GBMF8040 
-- National Science Foundation #1914373
+- National Science Foundation SPO181514
+- Google, Inc SPO13604
 - Stanford Clinical Excellence Research Center (CERC)
 - Stanford Department of Pathology
 
