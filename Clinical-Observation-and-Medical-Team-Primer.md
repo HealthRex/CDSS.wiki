@@ -54,12 +54,13 @@ Expectations
 - Round at 9am on weekends, 10am on weekdays just after Morning Report
 - Discuss existing patients briefly within first half hour (sick or time-sensitive decisions, just updates and problem list/plans).
 See new patients together and present right in front of them. See old patients together only when helpful.
-Let nursing station know when seeing patients.
+Let nursing station know when seeing patients or text message them plan after.
 If seeing one intern's patient, okay for other intern to break off for orders, consults, etc.
 - Relevant (not comprehensive) Presentations
 (New: HPI = "The Story" -> A&P, Old: Events + Active Problem List)
 - Able to and expected to call and update senior/attending regularly (You're not "bothering" anyone. It's literally what we're paid for. Don't be trapped with sole liability)
-- Dispo Checklist: Reason for admit, chief complaint, goals, meds/needs, transport, follow-up
+- Dispo Checklist: Reason for hospitalization, chief complaint, family on-board, meds/needs, transport, follow-up
+  (Chief complaint: Beware that this is not always the same as the former, but if you ignore it, you're likely to see a bounceback)
 - Discharge setup day before: Work hard on NON call days. Day of discharge should be one button click.
 - Responsible for patient even after leaves (means you can let them go sooner)
 - Primary goal should be excellent patient care, but we should also be having fun.
@@ -74,7 +75,7 @@ Clinical work is physically tiring and can be emotionally stressful, but we shou
 - White Coat Supplies: Consent Forms (Procedure+Blood Transfusion), Sterile Gloves, Gauze, ABG Kit, Body Marker
 
 Resident
-- Overnight Admits / Pre-Screen - Use to rebalance team
+- Overnight Admits / Pre-Screen - Use to rebalance team (add or copy-paste in a Summary Line immediately, so that Rounding Reports will have a summary)
 - Only block if patient safety issue where cannot provide (surgical) service. If able to manage patient, don't worry too much, can always discharge or transfer patient later if need.
 - If (surgical) service trying to transfer to you, redirect to Chiefs/Med Consult
 - Integrate interns into admit triage / patient evaluation
@@ -98,7 +99,7 @@ Admission
 - H&P with COW at bedside. Soc Hx: Who do they live with, how did they get here, how are they getting back?
 - PT/OT for everyone by default, as often directs discharge
 Discharge Planning
-- Prep DC Orders day prior to DC
+- Enter DC Orders day prior to DC (makes it easier to confirm meds and other needs available)
 - Call outpatient pharmacy to verify prescriptions and cost (or use discharge pharmacist)
 Post-Discharge
 - DC Summary on day of discharge (if busy admit day, maybe defer one day, but no more)
@@ -108,7 +109,9 @@ Post-Discharge
 Notes on Notes
 - Keep automatic SummaryLine updated everyday 4-5 lines (background/ID, presenting picture, core assessment/diagnosis, core plan for treatment/dispo), then use to auto-fill your sign-outs, notes, etc.
 - Assessment & Plan: Don't need to copy-paste everything, every day. It's already stored in the prior medical record note. Strip down to just the active issues and questions of the day.
+  (For many chronic issues, you could just say, continuing home meds XXX)
 - Don't repeat yourself
+  (For example, don't write med doses unless there's a particular adjustment or point you're making. Med orders already have this info.)
 - Sign out is just for critical context and active events/issues that night team needs for quick context in the event of an emergency overnight call.
 Night team basically only cares about keeping the patient alive until the morning. If they need more detail, they will go to the medical record.
 - Don't copy X-ray, CT reports into notes. If want to, instead write a one liner summary of key findings.
