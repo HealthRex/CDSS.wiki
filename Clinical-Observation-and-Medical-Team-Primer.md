@@ -84,6 +84,7 @@ Resident
 - When called for (ED) admits, run to eval patient immediately, not the computer
 When being paged/called, is always just a call for help. Admit is one solution, but callers happy as long as you're there to help resolve their problem one way or another
 - For borderline cases, I'm a fan of "observation" admits. Keeps everybody happy. Mostly just buys time to ensure no surprises with patient. If no surprises by the morning, makes for a quick discharge (means you're less likely to accumulate multiple complex, chronic cases).
+- Day shift admissions, let me know if you want to see or discuss on same day. Otherwise good for resident autonomy to take first pass at plan. I'll be watching their charts in evening either way.
 
 Med Students
 - See evaluation forms. End section has a good battery of "bonus items" to highlight student engagement.
