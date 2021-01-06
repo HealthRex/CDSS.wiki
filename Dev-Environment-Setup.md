@@ -11,8 +11,7 @@ For regular work, I like having a local copy of databases and code setup to faci
   This is worth going through either way, as it includes general notes on getting a development environment running.
 
 If you want to get a local setup on your laptop, download and install
-- Python 2.7 (but planning migration to Python 3)
-- PostgreSQL 9.6
+- Python 3.6+
 - Git
 
 See (https://github.com/HealthRex/CDSS/blob/master/setup/setup.sh) for examples on getting additional Python library dependencies installed.
