@@ -19,17 +19,21 @@ See (https://github.com/HealthRex/CDSS/blob/master/setup/setup.sh) for examples 
 See (https://github.com/HealthRex/CDSS/wiki/STARR-STRIDE-Deidentified-Database) for notes on the Stanford STRIDE deidentified inpatient database many of us our commonly using, and how to get a local version up.
 
 Basic dev skills recommended
-- Unix command-line use (digital notebooks and interactive parsers good for playing around, but eventually you'll need to produce and execute reusable code modules. Respectively, being able to SSH connect and remote control a server).
-  https://practicalunix.org/
-- Python programming (including object-oriented programming and automated unit testing)  
-  https://wiki.python.org/moin/BeginnersGuide  
-  https://brohrer.github.io/python_resources.html  
-  https://pandas.pydata.org/pandas-docs/stable/getting_started/comparison/comparison_with_r.html
 - SQL queries (mostly to pull things out of databases)  
   https://www.w3schools.com/sql/default.asp  
   https://technically.dev/posts/sql-for-the-rest-of-us.html
   https://brohrer.github.io/sql_resources.html  
   https://cloud.google.com/bigquery/docs/how-to  
+- Unix command-line use (digital notebooks and interactive parsers good for playing around, but eventually you'll need to produce and execute reusable code modules. Respectively, being able to SSH connect and remote control a server).
+  https://practicalunix.org/
+- Git or other Version Control system
+  Standard software engineering practice. Commit and Push any code changes to repository by end of any day code is edited. Don't wait for a server meltdown, hard drive failure, or stolen laptop to learn this lesson the hard way.
+  Git has more complex (branching and pull request) functionality than is necessary in most cases.
+  At the least, learn how to git clone, add, commit, push, pull and merge conflicts with other users.
+- Python programming (including object-oriented programming and automated unit testing)  
+  https://wiki.python.org/moin/BeginnersGuide  
+  https://brohrer.github.io/python_resources.html  
+  https://pandas.pydata.org/pandas-docs/stable/getting_started/comparison/comparison_with_r.html
 - R tidyverse, dplyr data manipulation, regression / glmnet models  
   https://rstudio.com/wp-content/uploads/2015/02/data-wrangling-cheatsheet.pdf
 - The [Computational Social Science Course](https://5harad.com/mse231/) has a nice introductory lab workshop that reviews many basic data manipulation concepts in [R-dplyr, Unix command line, Python streaming](https://drive.google.com/open?id=0B01s8toiGe4NQVgwcFprTlU3UkE)
