@@ -321,3 +321,9 @@ Jonathan H. Chen
 - Co-founder of Reaction Explorer LLC that develops and licenses organic chemistry education software.
 - Paid consulting or speaker fees from National Institute of Drug Abuse Clinical Trials Network, Tuolc Inc., Roche Inc., and Younker Hyde MacFarlane PLLC.
 
+# Preparing IRB protocols
+
+We have a general IRB protocol for data-mining medical records if people need access to potentially identifiable data.
+
+If there is a need more for specific projects or interactions, such as user surveys, testing, clinical research deployments, etc., then individuals will need to draft their own IRB proposals on the planned work. See an example of IRB Protocol for data mining [here](https://drive.google.com/file/d/1GAE-xnMDVrW3GLhDZiElvR7I15PQ44Yg/view?usp=sharing) and for user-testing [here](https://drive.google.com/file/d/1k2mQ0TWSwviUp40fUXKVqYhQ8We1U13m/view?usp=sharing).
+
