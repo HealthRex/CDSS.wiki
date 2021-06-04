@@ -51,7 +51,7 @@ Division managers can help request access for research staff.
 
 Expectations
 - I will review H&Ps and Progress Notes before rounds, text resident ~8am if helps early plans
-- Round at 9am on weekends, 10am on weekdays just after Morning Report
+- Round at 9am on weekends, weekdays just after Morning Report
 - Discuss existing patients briefly within first half hour (sick or time-sensitive decisions, just updates and problem list/plans).
 See new patients together and present right in front of them. See old patients together only when helpful.
 Let nursing station know when seeing patients or text message them plan after.
