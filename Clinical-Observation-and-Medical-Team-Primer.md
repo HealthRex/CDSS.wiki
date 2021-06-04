@@ -51,14 +51,14 @@ Division managers can help request access for research staff.
 
 Expectations
 - I will review H&Ps and Progress Notes before rounds, text resident ~8am if helps early plans
-- Round at 9am on weekends, weekdays just after Morning Report
+- Round at 9am on weekends, just after Morning Report on weekdays
 - Discuss existing patients briefly within first half hour (sick or time-sensitive decisions, just updates and problem list/plans).
-See new patients together and present right in front of them. See old patients together only when helpful.
+See new patients together and present right in front of them. See old patients together when helpful.
 Let nursing station know when seeing patients or text message them plan after.
 If seeing one intern's patient, okay for other intern to break off for orders, consults, etc.
 - Relevant (not comprehensive) Presentations
 (New: HPI = "The Story" -> A&P, Old: Events + Active Problem List)
-- Able to and expected to call and update senior/attending regularly (You're not "bothering" anyone. It's literally what we're paid for. Don't be trapped with sole liability)
+- Able to and expected to call and update senior/attending regularly (You're not "bothering" anyone. It's literally what we're paid for. Don't let other people throw you under the bus, trapped with sole liability)
 - Dispo Checklist: Reason for hospitalization, chief complaint, family on-board, meds/needs, transport, follow-up
   (Chief complaint: Beware that this is not always the same as the former, but if you ignore it, you're likely to see a bounceback)
 - Discharge setup day before: Work hard on NON call days. Day of discharge should be one button click.
