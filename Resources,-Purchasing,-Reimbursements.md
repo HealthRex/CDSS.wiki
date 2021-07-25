@@ -1,7 +1,7 @@
 ### Laptop
-In order to work with patient data, you'll need a Stanford-encrypted device with the following specs:
-* 12GB+ RAM
-* 256GB+ SSD (Recommend 512GB or larger)
+You'll need a Stanford-encrypted device to work with patient data. Minimum spec recs (2021):
+* 16GB RAM
+* 512GB+ SSD
 
 To order a new device:
 1. Get authorization from Dr. Chen.
@@ -43,4 +43,6 @@ If you get a paper accepted for publication with an option for Open Access, gene
 
 ### Time vs. Money
 Particularly for clinical fellows, beware that your time is now much more valuable than money. Don't grind away on admin tasks that can be delegated. Feel free to buy software, tools, etc. if they make your work more effective and efficient. Rough rule-of-thumb: if we can pay $100 to get back an hour of your time to do more work that only you can do, it's worth it. Try working through this online survey to assess what your time is worth. Grad students, maybe don't do this, as it will be too depressing. I still value your time though!
+
 http://programs.clearerthinking.org/what_is_your_time_really_worth_to_you.html
+https://twitter.com/RohunJauhar/status/1362398165383585799
