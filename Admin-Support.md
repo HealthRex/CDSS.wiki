@@ -20,6 +20,7 @@ Similarly, update the calendar with an entry for the nights of hotel stays with 
 **# Calendar**
 
 1. There are multiple calendars that you will need shared access to so you can manage the schedule without conflicts. 
+
 *Google (jonc101@gmail.com) - Main personal calendar I use to track what I’m doing. 
 https://calendar.google.com/calendar?cid=am9uYzEwMUBnbWFpbC5jb20
 
