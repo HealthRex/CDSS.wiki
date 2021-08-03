@@ -1,4 +1,4 @@
-**# Travel**
+# **# Travel**
 1. Always use known traveler # when booking airfare.
 2. Preferred airport is SJC.
 3. Preferred airline for long flights Delta (be sure to use rewards number when booking), prefer window seats (don't get the super-cheap tickets where seat selection is not allowed).
@@ -17,7 +17,7 @@ After booking travel, please update the (Google) calendar with entries for each 
 Similarly, update the calendar with an entry for the nights of hotel stays with the hotel info, address, phone number.
 
 
-**# Calendar**
+# **# Calendar**
 
 1. There are multiple calendars that you will need shared access to so you can manage the schedule without conflicts. 
 
