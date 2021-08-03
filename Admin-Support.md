@@ -32,4 +32,16 @@ https://calendar.google.com/calendar?cid=am9uYzEwMUBnbWFpbC5jb20
 
 3. You can use times marked “Work Time” for meetings if necessary, but do not schedule meetings for outside of weekdays 9:30am-5:00pm.
 
+# Shared Files
+Shared files can be accessed at: https://drive.google.com/drive/folders/0B01s8toiGe4Na1ZGRGdjMjhOUFk?usp=sharing
+
+# New Lab Memebers/Lab Memeber Management
+All new Lab Members will need to be given access to the following platforms:
+* https://healthrex.slack.com (add as members using stanford.edu emails, outside emails, and "guest" memberships can cause login issues)
+* https://github.com/HealthRex (ask for their username, if they do not have one they need to create an account first)
+* Healthrex calendar
+
+# CV Updates
+In the shared folder is a shared CV document (use the annotated version on Google Docs so everyone is updating the same document).
+When a request is sent to "update", add the supplied information to the correct section, keeping the same formatting as earlier entries. There are other CV versions in the file that may need to be updated and shared based on specific requests. 
 
