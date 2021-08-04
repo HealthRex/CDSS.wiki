@@ -68,8 +68,12 @@ You’ve been set as admin-contact on IRB-47618. https://eprotocol.stanford.edu/
 
 There will need to “Start Modification,”
 State change is just “Personnel update / addition” with no change in risk or conflicts
+
 lookup and add the person under Personnel Info
+
 Set their “CITI training completed” to Yes
+
 Click / Confirm the Obligations statement
+
 Submit the revised Protocol for review
 
