@@ -45,3 +45,31 @@ All new Lab Members will need to be given access to the following platforms:
 In the shared folder is a shared CV document (use the annotated version on Google Docs so everyone is updating the same document).
 When a request is sent to "update", add the supplied information to the correct section, keeping the same formatting as earlier entries. There are other CV versions in the file that may need to be updated and shared based on specific requests. 
 
+# Website Updates
+Login via bluehost.com (site name: healthrexlab.com)
+
+Most of the areas to be updated are Tablepress so you simply add a new row with the most recent information.
+
+The FAQ section can be edited in the "Responsive Accordion."
+
+Always check for comments and move them to spam anytime you log in, the filter does not work 100%. 
+
+# IRB Admin/Approval
+
+Direct new applicants to https://github.com/HealthRex/CDSS/wiki/Data-usage-training-and-agreements to complete steps 1-8 as applicable.
+
+Once applicants forward their completed certificates, create them a new file under Collaborators/Hires in the shared Admin Files on google drive and make sure they have signed the appropriate DPA. 
+
+For access to our non-PHI (deidentified) data resources, you’ll need to use this management interface to grant people BigQuery Data Viewer and Job User roles https://console.cloud.google.com/iam-admin/iam?authuser=1&folder=&organizationId=&project=mining-clinical-decisions
+
+For access to our PHI (potentially identified) patient data, you’ll need to add them as bq-users via this workgroup interface https://workgroup.stanford.edu/main/WGApp **BEFORE** you add them to this list they also need to be added to the IRB personnel list. 
+
+You’ve been set as admin-contact on IRB-47618. https://eprotocol.stanford.edu/mydashboard
+
+There will need to “Start Modification,”
+State change is just “Personnel update / addition” with no change in risk or conflicts
+lookup and add the person under Personnel Info
+Set their “CITI training completed” to Yes
+Click / Confirm the Obligations statement
+Submit the revised Protocol for review
+
