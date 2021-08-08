@@ -19,3 +19,8 @@ https://www.ramseysolutions.com/dave-ramsey-7-baby-steps
 
 
 
+A broader FAQ intended for physicians, but largely applicable to any who will end up with a high income job after training. 
+
+https://www.whitecoatinvestor.com/faq-frequently-asked-questions/
+
+
