@@ -87,4 +87,4 @@ Most of these will have a website that you can visit with guidelines and things 
 
 # Bios and Photos
 
-The information for these requests can be found on the Healthrex website under the "Learn More About Dr. Chen" section. You may need to customize a but based on the individual requests. 
+The information for these requests can be found on the Healthrex website under the "Learn More About Dr. Chen" section. You may need to customize a bit based on the individual requests. 
