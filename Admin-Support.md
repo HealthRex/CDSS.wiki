@@ -67,7 +67,7 @@ For access to our PHI (potentially identified) patient data, you’ll need to ad
 You’ve been set as admin-contact on IRB-47618. https://eprotocol.stanford.edu/mydashboard
 
 There will need to “Start Modification,”
-State change is just “Personnel update / addition” with no change in risk or conflicts
+State change is just “Personnel update/addition” with no change in risk or conflicts
 
 lookup and add the person under Personnel Info
 
@@ -77,3 +77,14 @@ Click / Confirm the Obligations statement
 
 Submit the revised Protocol for review
 
+# Letters of Recommendation
+
+Review past letters to see if there is one you can update to fit the situation.
+
+All letters should contain these parts: Introduction (Who you are recommending, for what, and the basic reason you recommend them), Who the writer is and how they know the recommended, Statement about recommended's work/professional background, Statement about how projects/accomplishments set them apart/meet the criteria for what they are being recommended for, Conclusion restating the opening paragraph. 
+
+Most of these will have a website that you can visit with guidelines and things that need to be included in the letters. 
+
+# Bios and Photos
+
+The information for these requests can be found on the Healthrex website under the "Learn More About Dr. Chen" section. You may need to customize a but based on the individual requests. 
