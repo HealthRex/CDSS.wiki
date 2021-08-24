@@ -1,4 +1,4 @@
-“If it wasn’t published, it didn’t happen.” Advice from my undergrad department chair that I didn’t understand very well at the time. While we should always be doing good work for the sake of doing good work, you get very close to zero credit for anything in the University unless you can communicate it through a peer-reviewed publication. If you complete 80% of a research project, but don’t actually finish and publish it, your CV/resume will look an awful lot like you did not do anything.
+“If it wasn’t published, it didn’t happen.” Advice from my undergrad department chair that I didn’t understand very well at the time. While we should always be doing good work for the sake of doing good work, you get very close to zero credit for anything in the University unless you can communicate it through a peer-reviewed publication. If you complete 80% of a research project, but don’t actually finish and publish it, your CV/resume will look an awful lot like you did nothing.
 
 # Tips and Guides
 Writing scientific papers is a big topic, but you can find good tips such as in the links below. 
@@ -309,6 +309,7 @@ This research was supported in part by
 - Gordon and Betty Moore Foundation through Grant GBMF8040 
 - National Science Foundation SPO181514
 - Google, Inc SPO13604
+- Stanford Aging and Ethnogeriatrics (SAGE) Research Center 
 - Stanford Clinical Excellence Research Center (CERC)
 - Stanford Department of Pathology
 
