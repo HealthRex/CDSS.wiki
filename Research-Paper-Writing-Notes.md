@@ -309,7 +309,7 @@ This research was supported in part by
 - Gordon and Betty Moore Foundation through Grant GBMF8040 
 - National Science Foundation SPO181514
 - Google, Inc SPO13604
-- Stanford Aging and Ethnogeriatrics (SAGE) Research Center 
+- Stanford Aging and Ethnogeriatrics (SAGE) Research Center under NIH/NIA grant P30AG059307. The SAGE Center is part of the Resource Centers for Minority Aging Research (RCMAR) Program led by the National Institute on Aging (NIA) at the National Institutes of Health (NIH).
 - Stanford Clinical Excellence Research Center (CERC)
 - Stanford Department of Pathology
 
