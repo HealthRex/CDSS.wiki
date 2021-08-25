@@ -311,7 +311,7 @@ This research was supported in part by
 - Google, Inc SPO13604
 - Stanford Aging and Ethnogeriatrics (SAGE) Research Center under NIH/NIA grant P30AG059307. The SAGE Center is part of the Resource Centers for Minority Aging Research (RCMAR) Program led by the National Institute on Aging (NIA) at the National Institutes of Health (NIH).
 - Stanford Clinical Excellence Research Center (CERC)
-- Stanford Department of Pathology
+- Stanford Departments of Medicine and Pathology
 
 This research used data or services provided by STARR, STAnford medicine Research data Repository,” a clinical data warehouse containing live Epic data from Stanford Health Care (SHC), the University Healthcare Alliance (UHA) and Packard Children’s Health Alliance (PCHA) clinics and other auxiliary data from Hospital applications such as radiology PACS. The STARR platform is developed and operated by Stanford Medicine Research IT team and is made possible by Stanford School of Medicine Research Office. 
 
