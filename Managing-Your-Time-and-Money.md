@@ -11,9 +11,10 @@ https://youtu.be/eUCuH0sb-pc
 
 
 ### Personal Finance Primers
-As you start making money in or out of training, some basic steps to figure what to do with a higher income than you were used to add a trainee. 
+As you start making money in or out of training, some basic steps to figure what to do with a higher income than you were used to as a trainee. 
 
 https://www.moneyguy.com/wp-content/uploads/2020/09/FOO-deliverable-4.pdf
+https://www.reddit.com/r/MiddleClassFinance/comments/e54otb/financial_goals_the_financial_order_of_operations/
 
 https://www.ramseysolutions.com/dave-ramsey-7-baby-steps
 
