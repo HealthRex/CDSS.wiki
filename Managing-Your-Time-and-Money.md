@@ -1,9 +1,9 @@
 ### Personal Finance Primer / Building Net Worth and Cash Flow
-At all stages of life, reasonable heuristic is to not incur anymore new debt and commit 20-25% of your income towards building your net worth. 
+At all stages of life before retirement, reasonable heuristic is to not incur anymore new debt and commit at least 20-25% of your income towards building your net worth. 
 
 Home mortgage, business and education loans are reasonable exceptions for incurring debt, but credit cards and car loans are not. 
 
-Building your net worth can mean paying down debt, saving cash, or investing. If you're not sure which one to do next, these frameworks offer reasonable  guidance.
+Building your net worth can mean paying down debt, saving cash, or investing. If you're not sure which one to do next, these frameworks offer some simple and reasonable guidance.
 
 https://www.moneyguy.com/wp-content/uploads/2020/09/FOO-deliverable-4.pdf
 
@@ -24,7 +24,7 @@ Covers a good range of other questions such as...
 
 
 
-The above is all pretty simple and mundane, but follow through and it is entirely likely you will be a millionaire by your 40s.
+The above is all pretty simple and mundane, and completely NOT a get-rich-quick or Silicon Valley approach to get millions of dollars from venture capitalists to build a business and cash out after a billion dollar valuation. Nonetheless, this is a perfectly effective approach that is entirely likely to result in you becoming a millionaire in your 40s.
 
 
 
