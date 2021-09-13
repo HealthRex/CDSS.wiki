@@ -41,3 +41,5 @@ https://twitter.com/RohunJauhar/status/1362398165383585799
 https://youtu.be/eUCuH0sb-pc
 
 
+
+FYI: All of the above should be considered for educational entertainment purposes. I am not a financial advisor, so always make decisions for your own individual situation.
