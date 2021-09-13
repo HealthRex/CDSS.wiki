@@ -5,7 +5,7 @@ Home mortgage, business and education loans are reasonable exceptions for incurr
 
 Building your net worth can mean paying down debt, saving cash, or investing. If you're not sure which one to do next, these frameworks offer some simple and reasonable guidance.
 
-https://www.ramseysolutions.com/dave-ramsey-7-baby-steps (More conservative than necessary, but simple, and it will work.)
+https://www.ramseysolutions.com/dave-ramsey-7-baby-steps (Perhaps more conservative than necessary, but simple, and it will work.)
 
 https://www.moneyguy.com/wp-content/uploads/2020/09/FOO-deliverable-4.pdf (Better balance and nuance between financial goals)
 
