@@ -1,5 +1,9 @@
 ### Personal Finance Primer / Building Net Worth and Cash Flow
-At all stages of life before retirement, reasonable heuristic is to not incur anymore new debt (home mortgage, education and business loans may be reasonable exceptions, but credit cards and car loans are not), and commit 20-25% of your income towards building your net worth. That could be paying down debt, saving cash, or investing. If you're not sure which one to do next, these frameworks offer reasonable guidance.
+At all stages of life, reasonable heuristic is to not incur anymore new debt and commit 20-25% of your income towards building your net worth. 
+
+Home mortgage, business and education loans are reasonable exceptions for incurring debt, but credit cards and car loans are not. 
+
+Building your net worth can mean paying down debt, saving cash, or investing. If you're not sure which one to do next, these frameworks offer reasonable  guidance.
 
 https://www.moneyguy.com/wp-content/uploads/2020/09/FOO-deliverable-4.pdf
 
