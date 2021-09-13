@@ -1,5 +1,5 @@
-### Personal Finance Primers
-At all stages of life before retirement, reasonable heuristic is to not incur anymore new debt (home mortgage and education loans are reasonable exceptions, but credit cards and car loans are no good), and commit 20-25% of your income towards building your net worth. That could be paying down debt, saving cash, or investing. If you're not sure which one to do next, these frameworks offer reasonable guidance.
+### Personal Finance Primer / Building Net Worth and Cash Flow
+At all stages of life before retirement, reasonable heuristic is to not incur anymore new debt (home mortgage, education and business loans may be reasonable exceptions, but credit cards and car loans are not), and commit 20-25% of your income towards building your net worth. That could be paying down debt, saving cash, or investing. If you're not sure which one to do next, these frameworks offer reasonable guidance.
 
 https://www.moneyguy.com/wp-content/uploads/2020/09/FOO-deliverable-4.pdf
 
@@ -7,7 +7,7 @@ https://www.reddit.com/r/MiddleClassFinance/comments/e54otb/financial_goals_the_
 
 https://www.ramseysolutions.com/dave-ramsey-7-baby-steps
 
-
+### Broader FAQ
 
 A broader FAQ intended for physicians, but applicable to any who will end up with a high income job after years of training. 
 https://www.whitecoatinvestor.com/faq-frequently-asked-questions/
@@ -16,7 +16,7 @@ Covers a good range of other questions such as...
 - Should you buy disability insurance? Probably, since most of you reading this will have most of your wealth coming from your future income potential. How would you care for yourself if you suddenly became disabled in a terrible car accident?
 - Should you buy (term) life insurance? Once you have someone whose life depends on your income (i.e., children).
   - While you're at it, setup a Living Trust and Will, which avoids a lot of red-tape to take care of your heirs/successors when you die. Otherwise it leaves awkward questions like who do you want to take care of your child (and how) if you suddenly die in a car accident?
-- What should I invest in? If you have no idea as a trainee, at least just max out your Roth IRA every year and buy a low expense ratio total stock market index fund (e.g., Vanguard's VTSAX or VTI) and forget about it. You can revisit and get fancier once you're out of training and earning more income to think about, but getting fancier is not even likelier to yield a better result.
+- What should I invest in? If you have no idea as a trainee, at least just max out your Roth IRA every year and buy a low expense ratio total stock market index fund (e.g., Vanguard's VTSAX or VTI) and forget about it. You can revisit and get fancier once you're out of training and earning more income to think about, but getting fancier is actually LESS likely to yield a better result.
 
 
 
