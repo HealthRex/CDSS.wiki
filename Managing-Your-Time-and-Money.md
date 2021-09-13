@@ -11,9 +11,10 @@ https://youtu.be/eUCuH0sb-pc
 
 
 ### Personal Finance Primers
-As you start making money in or out of training, some basic steps to figure what to do with a higher income than you were used to as a trainee. 
+At all stages of life, reasonable heuristic is to not incur anymore new debt (home mortgage and education loans are reasonable exceptions, but credit cards and car loans are no good), and commit 20-25% of your income towards building your net worth. That could be paying down debt, saving cash, or investing. If you're not sure which one to do next, these frameworks offer good guidance.
 
 https://www.moneyguy.com/wp-content/uploads/2020/09/FOO-deliverable-4.pdf
+
 https://www.reddit.com/r/MiddleClassFinance/comments/e54otb/financial_goals_the_financial_order_of_operations/
 
 https://www.ramseysolutions.com/dave-ramsey-7-baby-steps
