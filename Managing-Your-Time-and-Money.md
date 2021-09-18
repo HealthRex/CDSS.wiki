@@ -1,7 +1,7 @@
 ### Personal Finance Primer / Building Net Worth and Cash Flow
-Most people live paycheck to paycheck and just try to cover their monthly payments (cash flow). This is important to know where your money is going, but also track your net worth every year. Many of you are likely broke, with a negative net worth with more (student loan) debt than assets. Compounding interest means time matters a lot to crawl out of high interest debt and instead start investing surplus so your money starts working for you, instead of against your, even while you sleep. 
+Most people live paycheck to paycheck and just try to cover their monthly payments (cash flow). This is important to know where your money is going, but also track your net worth every year. Many of you are likely broke, with a negative net worth with more (student loan) debt than assets. Compounding interest means time matters a lot to crawl out of high interest debt and instead start investing surplus so your money starts working for you, instead of against you, while you sleep. 
 
-At all stages of life before retirement, reasonable heuristic is to not incur anymore new debt and commit at least 20-25% of your income towards building your net worth. 
+At all stages of life before retirement, reasonable heuristic is to not incur anymore new debt and commit 20-25%+ of your income towards building your net worth. 
 
 Home mortgage, business and education loans are reasonable exceptions for incurring debt, but credit cards and car loans are not. 
 
