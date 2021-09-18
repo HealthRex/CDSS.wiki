@@ -18,10 +18,14 @@ A broader FAQ intended for physicians, but applicable to any who will end up wit
 https://www.whitecoatinvestor.com/faq-frequently-asked-questions/
 
 Covers a good range of other questions such as...
-- Should you buy disability insurance? Probably, since most of you reading this will have most of your wealth coming from your future income potential. How would you care for yourself if you suddenly became disabled in a terrible car accident?
-- Should you buy (term) life insurance? Once you have someone whose life depends on your income (i.e., children).
+- Should you buy disability insurance? 
+  - Probably, since most of you reading this will have most of your wealth coming from your future income potential. How would you care for yourself if you suddenly became disabled in a terrible car accident?
+- Should you buy (term) life insurance? 
+  - Yes, once you have someone whose life depends on your income (i.e., children).
   - While you're at it, setup a Living Trust and Will, which avoids a lot of red-tape to take care of your heirs/successors when you die. Otherwise it leaves awkward questions like who do you want to take care of your child (and how) if you suddenly die in a car accident?
-- What should I invest in? If you have no idea as a trainee, at least just max out your Roth IRA every year and buy a low expense ratio total stock market index fund (e.g., Vanguard's VTSAX or VTI) and forget about it. You can revisit and get fancier once you're out of training and earning more income to think about, but getting fancier is actually LESS likely to yield a better result.
+  - Note that your employer provided insurance doesn't really count. It likely covers way too little, and you'll lose it if you ever leave your job, which is exactly what is likely to happen if you get sick.
+- What should I invest in? 
+  - If you have no idea as a trainee, at least just max out your Roth IRA every year and buy a low expense ratio total stock market index fund (e.g., Vanguard's VTSAX or VTI) and forget about it. You can revisit and get fancier once you're out of training and earning more income to think about, but getting fancier is actually LESS likely to yield a better result.
 
 
 
