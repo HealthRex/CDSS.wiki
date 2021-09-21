@@ -32,7 +32,7 @@ Covers a good range of other questions such as...
 
 
 
-The above is all pretty simple and mundane, and completely NOT a get-rich-quick or Silicon Valley approach to get millions of dollars from venture capitalists to build a business and cash out after a billion dollar valuation. Nonetheless, this is a perfectly effective approach that is entirely likely to result in you becoming a millionaire by your 40s or 50s.
+The above is all pretty simple and mundane, and completely NOT a get-rich-quick or Silicon Valley approach to get millions of dollars from venture capitalists to build a business and cash out after a billion dollar valuation. Nonetheless, this is a perfectly effective approach that is entirely likely to result in you becoming a millionaire by your 40s.
 
 
 
