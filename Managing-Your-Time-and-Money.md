@@ -1,17 +1,22 @@
 ### Personal Finance Primer / Building Net Worth and Cash Flow
 Most people live paycheck-to-paycheck, just trying to cover their monthly payments (cash flow). This is important to know where your money is going, but you also need to track your *net worth* every year. Many of you are likely broke, with a negative net worth having more (student loan) debt than assets. Compounding interest means time has an exponential impact. The sooner you can claw out of high interest debt and instead start investing, money starts working for you, instead of against you, even while you sleep. 
 
+- The Money Guy's quick checklist guide can orient you to key concepts (e.g., net worth, cash flow, emergency fund, debt management, automated savings, estate planning, insurance, retirement accounts, etc.)
+https://www.moneyguy.com/wp-content/uploads/2019/12/2019_12_09_financial_plan_ebook.pdf
+
 At all stages of life before retirement, a reasonable heuristic is to not incur anymore new debt and commit 20-25%+ of your gross income towards building your net worth. 
 
 Home mortgage, business and education loans can be reasonable exceptions for incurring debt, but credit cards and car loans are NOT.
 
 Building your net worth can mean paying down debt, saving cash, or investing. If you're not sure which one to do next, these frameworks offer some simple and reasonable guidance.
 
-https://www.ramseysolutions.com/dave-ramsey-7-baby-steps (More conservative than necessary, but simple, and it will work)
+- Dave Ramsey's Baby Steps - More conservative than necessary, but simple, and it will work
+https://www.ramseysolutions.com/dave-ramsey-7-baby-steps
 
-https://www.moneyguy.com/wp-content/uploads/2020/09/FOO-deliverable-4.pdf (Better balance between multiple financial goals)
+- The Money Guy's Financial Order of Operations - Better balance between multiple financial priorities
+https://www.moneyguy.com/wp-content/uploads/2020/09/FOO-deliverable-4.pdf 
+https://www.reddit.com/r/MiddleClassFinance/comments/e54otb/financial_goals_the_financial_order_of_operations/ 
 
-https://www.reddit.com/r/MiddleClassFinance/comments/e54otb/financial_goals_the_financial_order_of_operations/ (Additional articulation of the Financial Order of Operations)
 
 
 ### Broader FAQ
@@ -25,7 +30,7 @@ Covers a good range of other questions such as...
   - Rule of thumb: Buying insurance is a money losing proposition (it has to be for insurance companies to stay in business), so DON'T buy extended warranties on computers and appliances that are replaceable. Instead, buy insurance when the potential cost of loss could be catastrophic and bankrupt you (e.g., fire, health, liability insurance).
 - Should you buy (term) life insurance? 
   - Yes, once you have someone whose life depends on your income (i.e., children).
-  - While you're at it, setup a Living Trust and Will, which avoids a lot of red-tape to take care of your heirs/successors when you die. Otherwise it leaves awkward questions like who do you want to take care of your child (and how) if you were to suddenly die in global pandemic?
+  - While you're at it, setup a Living Trust and Will, which avoids a lot of red-tape to take care of your heirs/successors when you die. Otherwise it leaves awkward questions like who do you want to take care of your child (and how) if you were to unexpectedly die in a global pandemic?
   - Note that your employer provided insurance does NOT really count. It likely covers way too little, and you'll lose it if you ever leave your job, which is exactly what would happen if you got sick.
 - What should I invest in? 
   - If you have no idea as a trainee, at least just max out your Roth IRA every year and buy a low expense ratio total stock market index fund (e.g., Vanguard's VTSAX or VTI) and forget about it. You can revisit and get fancier once you're out of training and earning more income to think about, but getting fancier is actually LESS likely to yield a better result.
