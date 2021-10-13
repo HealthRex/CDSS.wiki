@@ -22,11 +22,19 @@ Conferences to Consider Submitting a Paper or Abstract to and their usual dates
 
 
 ## Thoughts on Giving Oral Presentations
+Content must be the core value of what you say, but the delivery and presentation often has the majority effect on people's perceptions. YOU are the presentation, not your slides -> Don't turn back to audience. Don't read slides. Try to get away from podium and walk around to talk "to" individual audience members.
+Avoid using oral presentations to transmit information / data / descriptions (e.g., lengthy description of methods or dense results tables, unless the novel method is itself the result). Use papers/writing for those details. Oral communication should be at the level of core ideas and storytelling. Just be able to answer the details if someone asks about them.
+
 - [Life After Death by PowerPoint](https://www.youtube.com/watch?v=KbSPPFYxx3o) - Fun comedy routine on ridiculous things people do with PowerPoint. Mostly for fun, but you can see a lot of it is real.
 - [How to avoid Death by PowerPoint](https://www.youtube.com/watch?v=Iwpi1Lm6dFo) - More prescriptive review on specific design techniques and guidelines for slide construction.
-- [Magic as Public Speaking](https://youtu.be/M_oszzYm9uQ) - Fun talk by a stage magician as an analogy on how to deliver a public presentation.
+- [Magic as Public Speaking](https://youtu.be/M_oszzYm9uQ) - One of the best talks I've ever watched. Stage magician as an analogy on how to deliver a public presentation.
+- [How to sound smart in your TEDx Talk](https://youtu.be/8S0FDjFBj8o) - This one is more snarky, but eerie how on point it can be.
 - [Biomedical Informatics Training Resources](https://med.stanford.edu/bmi/biomedical-informatics-students/presentations.html) - Resources collected by Stanford's Biomedical Informatics Training Program with tips on good presentations
 
+More general tips
+- Arresting Opening: Immediately start with a compelling story or motivation. NOT with reading your name, affiliation, and title. Imagine watching a blockbuster movie. It doesn't start with a long scroll of the credits. It starts with an action scene to get you excited and engaged. Once you have them hooked, you can then breathe for agenda, structure, etc.
+- Asked a question you don't know the answer to? It's okay to say to "I don't know," but even better if to redirect towards something you do know or something you can hypothesize. Try something like, That's a great question and suggestion. We have gotten to that part yet, but here's how I imagine tackling it... I'm not sure, that's somewhat of an open research question, but it does relate to XXX which makes me think of YYY... (politician's technique: 30 seconds later, people won't even remember what the question was. They'll just think that you said a bunch of stuff that sounded smart).
+- Never ask: "Did I answer your question?" Only two possible results. One is you did answer the question, so it's just wasting air time. Second is you still didn't answer their question, so you trapped in an even more awkward spot. As the speaker, you should dominate the space and just break eye contact with the person and move on to the next.
 
 # Preparing Poster Presentations
 [Scientific Poster Design Issues](https://www.youtube.com/watch?v=1RwJbhkCA58&feature=youtu.be)  
