@@ -56,6 +56,9 @@ Particularly for clinical fellows, beware that your time is now much more valuab
 
   https://youtu.be/eUCuH0sb-pc
 
+  After training, I started getting requests to do medico-legal consulting. When I was asked for my fee schedule in 2021, I reviewed some norms through online surveys and came up with this:
+
+  https://1drv.ms/w/s!AgJh-EcnBfWwg7IYnv3js6JwomSKcQ?e=z4MLFf
 
 
 FYI: All of the above should be considered for educational entertainment purposes. I am not a financial advisor, so always make decisions for your own individual situation.
