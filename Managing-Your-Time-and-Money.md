@@ -17,6 +17,8 @@ https://www.ramseysolutions.com/dave-ramsey-7-baby-steps
 https://www.moneyguy.com/wp-content/uploads/2020/09/FOO-deliverable-4.pdf 
 https://www.reddit.com/r/MiddleClassFinance/comments/e54otb/financial_goals_the_financial_order_of_operations/ 
 
+- White Coat Investor's Order of Investment Account Funding - Only covers investing and debt (not important things like a liquid savings account to self-insure against setbacks), but offers more specific heuristics on high vs. low interest rates
+https://www.whitecoatinvestor.com/hrf_faq/what-order-should-i-fund-my-accounts-in/
 
 
 ### Broader FAQ
