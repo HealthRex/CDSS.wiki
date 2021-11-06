@@ -7,6 +7,7 @@ https://www.moneyguy.com/wp-content/uploads/2019/12/2019_12_09_financial_plan_eb
 At all stages of life before retirement, a reasonable heuristic is to not incur anymore new debt and commit 20-25%+ of your gross income towards building your net worth. 
 
 Home mortgage, business and education loans can be reasonable exceptions for incurring debt, but credit cards and car loans are NOT.
+https://www.whitecoatinvestor.com/how-to-think-about-debt/
 
 Building your net worth can mean paying down debt, saving cash, or investing. If you're not sure which one to do next, these frameworks offer some simple and reasonable guidance.
 
