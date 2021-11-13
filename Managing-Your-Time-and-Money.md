@@ -1,5 +1,8 @@
-### Personal Finance Primer / Building Net Worth and Cash Flow
-Most people live paycheck-to-paycheck, just trying to cover their monthly payments (cash flow). This is important to know where your money is going, but you also need to track your *net worth* every year. Many of you are likely broke, with a negative net worth having more (student loan) debt than assets. Compounding interest means time has an exponential impact. The sooner you can claw out of high interest debt and instead start investing, money starts working for you, instead of against you, even while you sleep. 
+## Personal Finance Primer 
+### Building Net Worth and Cash Flow (Real Life Report Card)
+Most people live paycheck-to-paycheck, just trying to cover their monthly payments (cash flow). This is important to know where your money is going, but you also need to track your *net worth* every year. Though many of us like getting straight A's and padding our CV/Resume, banks won't care when you're applying for a mortgage/loan. They'll want to see the above as your "real life report card."
+
+Many of you are likely broke, with a negative net worth having more (student loan) debt than assets. Compounding interest means time has an exponential impact. The sooner you can claw out of high interest debt and instead start investing, money starts working for you, instead of against you, even while you sleep. 
 
 - The Money Guy's quick checklist guide can orient you to key concepts (e.g., net worth, cash flow, emergency fund, debt management, automated savings, estate planning, insurance, retirement accounts, etc.)
 https://www.moneyguy.com/wp-content/uploads/2019/12/2019_12_09_financial_plan_ebook.pdf
