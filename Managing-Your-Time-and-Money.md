@@ -33,13 +33,13 @@ https://www.whitecoatinvestor.com/faq-frequently-asked-questions/
 Covers a good range of other questions such as...
 - Should you buy disability insurance? 
   - Probably once you have an income, since most of you reading this will have most of your wealth coming from your future income. How would you care for yourself if you suddenly became disabled in a terrible car accident?
-  - Rule of thumb: Buying insurance is a money losing proposition (it has to be for insurance companies to stay in business), so DON'T buy extended warranties on computers and appliances that are replaceable. Instead, buy insurance when the potential cost of loss could be catastrophic and bankrupt you (e.g., fire, health, liability insurance).
+  - Rule of thumb: Buying insurance is a money losing proposition (it has to be for insurance companies to stay in business), so DON'T buy extended warranties on computers and appliances that are replaceable. Instead, buy insurance when the potential cost of loss could be catastrophic and bankrupt you (e.g., health and liability insurance).
 - Should you buy (term) life insurance? 
   - Yes, once you have someone whose life depends on your income (i.e., children).
   - While you're at it, setup a Living Trust and Will, which avoids a lot of red-tape to take care of your heirs/successors when you die. Otherwise it leaves awkward questions like who do you want to take care of your child (and how) if you were to unexpectedly die in a global pandemic?
   - Note that your employer provided insurance does NOT really count. It likely covers way too little, and you'll lose it if you ever leave your job, which is exactly what would happen if you got sick.
 - What should I invest in? 
-  - If you have no idea as a trainee, at least just max out your Roth IRA every year and buy a low expense ratio total stock market index fund (e.g., Vanguard's VTSAX or VTI) and forget about it. You can revisit and get fancier once you're out of training and earning more income to think about, but getting fancier is actually LESS likely to yield a better result.
+  - If you have no idea as a trainee, at least just max out your Roth IRA every year and buy a low expense ratio total stock market index fund (e.g., Vanguard's VTSAX or VTI) or target date retirement fund and forget about it. You can revisit and get fancier once you're out of training and earning more income to think about, but getting fancier is actually LESS likely to yield a better result.
     https://youtu.be/mW0HdLFXhRQ
 
 
