@@ -1,6 +1,6 @@
 ## Personal Finance Primer 
 ### Building Net Worth and Cash Flow (Real Life Report Card)
-Most people live paycheck-to-paycheck, just trying to cover their monthly payments (cash flow). This is important to know where your money is going, but you also need to track your *net worth* every year. Though many of us like getting straight A's and padding our CV/Resume, banks won't care when you're applying for a mortgage/loan. They'll want to see the above as your "real life report card."
+Most people live paycheck-to-paycheck, just trying to cover their monthly payments (cash flow). This is important to know where your money is going, but you also need to track your *net worth* every year. Though many of us like getting straight A's and padding our CV/Resume, banks won't care when you're applying for a mortgage/loan. They'll want to see your "real life report card" (e.g., debt-to-income ratio, credit score, net worth balance sheet).
 
 Many of you are likely broke, with a negative net worth having more (student loan) debt than assets. Compounding interest means time has an exponential impact. The sooner you can claw out of high interest debt and instead start investing, money starts working for you, instead of against you, even while you sleep. 
 
@@ -36,14 +36,14 @@ Covers a good range of other questions such as...
   - Rule of thumb: Buying insurance is a money losing proposition (it has to be for insurance companies to stay in business), so DON'T buy extended warranties on computers and appliances that are replaceable. Instead, buy insurance when the potential cost of loss could be catastrophic and bankrupt you (e.g., health and liability insurance).
 - Should you buy (term) life insurance? 
   - Yes, once you have someone whose life depends on your income (i.e., children).
-  - While you're at it, setup a Living Trust and Will, which avoids a lot of red-tape to take care of your heirs/successors when you die. Otherwise it leaves awkward questions like who do you want to take care of your child (and how) if you were to unexpectedly die in a global pandemic?
+  - While you're at it, setup a Living Trust and Will, which avoids a lot of red-tape to take care of your heirs/successors if you were to unexpectedly die in a global pandemic?
   - Note that your employer provided insurance does NOT really count. It likely covers way too little, and you'll lose it if you ever leave your job, which is exactly what would happen if you got sick.
 - What should I invest in? 
   - If you have no idea as a trainee, at least just max out your Roth IRA every year and buy a low expense ratio total stock market index fund (e.g., Vanguard's VTSAX or VTI) or target date retirement fund and forget about it. You can revisit and get fancier once you're out of training and earning more income to think about, but getting fancier is actually LESS likely to yield a better result.
     https://youtu.be/mW0HdLFXhRQ
 
 
-The above is all pretty simple and mundane, and completely NOT a get-rich-quick or Silicon Valley approach to get millions of dollars from venture capitalists to build a business and cash out after a billion dollar valuation. Having an entrepreneurial spirit to translate your research discoveries into practical businesses can be a great outlet. Nonetheless, the simple approach above is perfectly effective and entirely likely to result in you becoming a millionaire by your 40s.
+The above is all pretty simple and mundane, and completely NOT a get-rich-quick or Silicon Valley approach to get millions of dollars from venture capitalists to build a business and cash out after a billion dollar valuation. Having an entrepreneurial spirit to translate your research discoveries into practical businesses can be a great high variance outlet. Nonetheless, the simple approach above is perfectly effective and entirely likely to result in you becoming a millionaire by your 40s.
 
 
 
@@ -66,3 +66,40 @@ Particularly for clinical fellows, beware that your time is now much more valuab
 
 
 FYI: All of the above should be considered for educational entertainment purposes. I am not a financial advisor, so always make decisions for your own individual situation.
+
+
+
+# Resources and Reimbursement
+
+### Laptop
+You'll need a Stanford-encrypted device to work with patient data. Minimum spec recs (2021):
+* 16GB RAM
+* 512GB+ SSD
+
+To order a new device:
+1. Get authorization from Dr. Chen.
+2. Just pick something from an (online) store and have admin staff purchase for you. 
+There are internal IRT request methods (linked below), but they have often been a disaster with dropped messages and lack of follow through. The flip side is that you will have to take care of the initial software, encryption, and network compliance setup that IRT could do.
+
+### Other Purchases
+For other work-related purchases (e.g., extra monitor for desk, office chair, software licenses, etc.), probably easiest to just find the thing you want on the web and email the link to the admin staff to purchase for you. This way you won't have to incur a credit card charge and be stuck waiting potentially months to get reimbursed. Just CC me on the request so I can confirm the appropriate charge account, and make sure the items are delivered to the office (not home) to make it clear they are business (not personal) expenses.
+
+### Stanford Medicine Box
+For undergraduates or those with previous Stanford University Box accounts, you will need to convert to a Stanford Medicine Box. To do so, opt-in to Stanford Medicine Box via this form here: http://med.stanford.edu/box/opt-in.html
+
+### Conferences / Travel
+If you want to attend a conference, the lab will generally cover expenses if you get a first author paper or oral presentation accepted at the conference (or have "credit" from a recent first author paper published in a journal).
+If you get a paper accepted at a conference, you're also in a very strong position to find a (student) travel award to cover expenses.
+
+Stanford policy is that any travel expenses (airfare, hotel) have to be booked through internal systems (you're not supposed to just book a hotel online yourself).
+
+1) Before your trip/conference, have our admin support book the travel for you and potentially fill out the following form:
+https://web.stanford.edu/group/fms/fingate/docs/certification_student.pdf
+
+2) Keep a receipt of all expenses
+ 
+3) After your trip/conference, email our admin support (see group website) and copy Jonathan with line items and a total expense to be reimbursed.
+
+
+### Publication Expenses
+If you get a paper accepted for publication with an option for Open Access, generally okay and better for us to just pay for Open Access (increases accessibility and citations) in the vain of open science practices.
