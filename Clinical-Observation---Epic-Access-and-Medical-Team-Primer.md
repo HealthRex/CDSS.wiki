@@ -64,7 +64,7 @@ Division managers can help request access for research staff.
 
 
 
-## Primer Notes and Expectations for Medical Teams
+# Primer Notes and Expectations for Medical Teams
 
 Expectations
 - I will review H&Ps and Progress Notes before rounds, text resident ~8am if helps early plans
