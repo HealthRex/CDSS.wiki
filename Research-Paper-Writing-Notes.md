@@ -306,9 +306,7 @@ Be sure to acknowledge any funding sources in paper. They specifically look for 
 
 This research was supported in part by 
 - NIH/National Library of Medicine via Award R56LM013365 
-- Gordon and Betty Moore Foundation through Grant GBMF8040 
-- National Science Foundation SPO181514
-- Google, Inc SPO13604
+- Stanford Artificial Intelligence in Medicine and Imaging - Human-Centered Artificial Intelligence (AIMI-HAI) Partnership Grant
 - Stanford Aging and Ethnogeriatrics (SAGE) Research Center under NIH/NIA grant P30AG059307. The SAGE Center is part of the Resource Centers for Minority Aging Research (RCMAR) Program led by the National Institute on Aging (NIA) at the National Institutes of Health (NIH).
 - Stanford Clinical Excellence Research Center (CERC)
 - Stanford Departments of Medicine and Pathology
@@ -320,7 +318,7 @@ The content is solely the responsibility of the authors and does not necessarily
 # (Financial) Conflict of Interest Statements
 Jonathan H. Chen 
 - Co-founder of Reaction Explorer LLC that develops and licenses organic chemistry education software.
-- Paid consulting or speaker fees from National Institute of Drug Abuse Clinical Trials Network, Tuolc Inc., Roche Inc., and Younker Hyde MacFarlane PLLC.
+- Paid consulting or speaker fees from Sutton Pierce and Younker Hyde MacFarlane PLLC.
 
 # Preparing IRB protocols
 
