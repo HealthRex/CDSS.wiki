@@ -75,7 +75,7 @@ Let nursing station know when seeing patients or text message them plan after.
 If seeing one intern's patient, okay for other intern to break off for orders, consults, etc.
 - Relevant (not comprehensive) Presentations
 (New: HPI = "The Story" -> A&P, Old: Events + Active Problem List)
-- Able to and expected to call and update senior/attending regularly (You're not "bothering" anyone. It's literally what we're paid for. Don't let other people throw you under the bus, trapped with sole liability)
+- Able to and expected to call and update senior/attending regularly (You're not "bothering" anyone. It's literally what we're paid for. Don't let other people throw you under the bus, trapped with sole liability, because they will)
 - Dispo Checklist: Reason for hospitalization, chief complaint, family on-board, meds/needs, transport, follow-up
   (Chief complaint: Beware that this is not always the same as the former, but if you ignore it, you're likely to see a bounceback)
 - Discharge setup day before: Work hard on NON call days. Day of discharge should be one button click.
@@ -119,6 +119,7 @@ Admission
 Discharge Planning
 - Enter DC Orders day prior to DC (makes it easier to confirm meds and other needs available)
 - Call outpatient pharmacy to verify prescriptions and cost (or use discharge pharmacist)
+- FYI message to any consults (including outpatient physician if they directed for admission) before discharge to close loop on any additional recommendations.
 Post-Discharge
 - DC Summary on day of discharge (if busy admit day, maybe defer one day, but no more)
 - Consider calling high risk patients few days after discharge
@@ -146,10 +147,10 @@ Truisms
 
 More Resources
 Assorted tips and topic summaries from prior resident survival guides and notes on the MedWiki site:
-medwiki.stanford.edu/display/medepic
-medwiki.stanford.edu/display/dx
-My Epic SmartPhrases (JONCxxx) provide quick A&P Templates for common medical issues
-web.stanford.edu/~jonc101/tools/medTemplates.htm
+- medwiki.stanford.edu/display/medepic
+- medwiki.stanford.edu/display/dx
+- My Epic SmartPhrases (JONCxxx) provide quick A&P Templates for common medical issues
+- web.stanford.edu/~jonc101/tools/medTemplates.htm
 
 
 
