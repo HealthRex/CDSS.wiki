@@ -7,9 +7,9 @@ Many of you are likely broke, with a negative net worth having more (student loa
 - The Money Guy's quick checklist guide can orient you to key concepts (e.g., net worth, cash flow, emergency fund, debt management, automated savings, estate planning, insurance, retirement accounts, etc.)
 https://www.moneyguy.com/wp-content/uploads/2019/12/2019_12_09_financial_plan_ebook.pdf
 
-At all stages of life before retirement, a reasonable heuristic is to not incur anymore new debt and commit 20-25%+ of your gross income towards building your net worth. 
+To achieve financial independence / retire, you need your passive investment income/growth to cover your expenses. A reasonable heuristic to achieve this in ~25 years is to not incur anymore new debt and commit 20-25%+ of your gross income towards building your net worth. 
 
-Home mortgage, business and education loans can be reasonable exceptions for incurring debt, but credit cards and car loans are NOT.
+Home mortgage, business, and education loans can be reasonable exceptions for incurring debt, but credit cards and car loans are NOT.
 https://www.whitecoatinvestor.com/how-to-think-about-debt/
 
 Building your net worth can mean paying down debt, saving cash, or investing. If you're not sure which one to do next, these frameworks offer some simple and reasonable guidance.
@@ -43,7 +43,7 @@ Covers a good range of other questions such as...
     https://youtu.be/mW0HdLFXhRQ
 
 
-The above is all pretty simple and mundane, and completely NOT a get-rich-quick or Silicon Valley approach to get millions of dollars from venture capitalists to build a business and cash out after a billion dollar valuation. Having an entrepreneurial spirit to translate your research discoveries into practical businesses can be a great high variance outlet. Nonetheless, the simple approach above is perfectly effective and entirely likely to result in you becoming a millionaire by your 40s.
+The above is all pretty simple and mundane, and completely NOT a get-rich-quick, Silicon Valley approach to land millions of dollars from venture capitalists to build a business and cash out after a billion dollar valuation. Having an entrepreneurial spirit to translate your research discoveries into practical businesses can be a great high variance outlet. Nonetheless, the simple (but not necessarily _easy_) approach above is perfectly effective and entirely likely to result in you becoming a millionaire by your 40s.
 
 
 
