@@ -2,14 +2,14 @@
 ### Building Net Worth and Cash Flow (Real Life Report Card)
 Most people live paycheck-to-paycheck, just trying to cover their monthly payments (cash flow). This is important to know where your money is going, but you also need to track your *net worth* every year. Though many of us like getting straight A's and padding our CV/Resume, banks won't care when you're applying for a mortgage/loan. They'll want to see your "real life report card" (e.g., debt-to-income ratio, credit score, net worth balance sheet).
 
-Many of you are likely broke, with a negative net worth having more (student loan) debt than assets. Compounding interest means time has an exponential impact. The sooner you can claw out of high interest debt and instead start investing, money starts working for you, instead of against you, even while you sleep. 
+Many of you are likely broke, with a negative net worth having more (student loan) debt than assets. This makes you poorer than a broke homeless person living under a bridge. Compounding interest means time has an _exponential_ impact. The sooner you can claw out of high interest debt and instead start investing, money starts working for you  instead of against you, even while you sleep. 
 
 - The Money Guy's quick checklist guide can orient you to key concepts (e.g., net worth, cash flow, emergency fund, debt management, automated savings, estate planning, insurance, retirement accounts, etc.)
 https://www.moneyguy.com/wp-content/uploads/2019/12/2019_12_09_financial_plan_ebook.pdf
 
-To achieve financial independence / retire, you need your passive investment income/growth to cover your expenses. A reasonable heuristic to achieve this in ~25 years is to not incur anymore new debt and commit 20-25%+ of your gross income towards building your net worth. 
+To achieve financial independence / retire, you need your passive investment income/growth to cover your expenses. A common heuristic is that you can safely withdraw ~4% of your retirement/investment savings per year. To achieve this in ~25 years, do not incur anymore debt and commit 20-25% of your gross income towards building your net worth. 
 
-Home mortgage, business, and education loans can be reasonable exceptions for incurring debt, but credit cards and car loans are NOT.
+Home mortgage, business, and education loans can be reasonable exceptions for incurring debt towards something that produces more value over time, while credit cards and car loans are NOT.
 https://www.whitecoatinvestor.com/how-to-think-about-debt/
 
 Building your net worth can mean paying down debt, saving cash, or investing. If you're not sure which one to do next, these frameworks offer some simple and reasonable guidance.
