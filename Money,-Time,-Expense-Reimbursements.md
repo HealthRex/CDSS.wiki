@@ -26,7 +26,6 @@ https://www.whitecoatinvestor.com/hrf_faq/what-order-should-i-fund-my-accounts-i
 
 
 ### Broader FAQ
-
 A broader FAQ intended for physicians, but applicable to any who will end up with a high income job after years of training. 
 https://www.whitecoatinvestor.com/faq-frequently-asked-questions/
 
@@ -45,6 +44,9 @@ Covers a good range of other questions such as...
 
 The above is all pretty simple and mundane, and completely NOT a get-rich-quick, Silicon Valley approach to land millions of dollars from venture capitalists to build a business and cash out after a billion dollar valuation. Having an entrepreneurial spirit to translate your research discoveries into practical businesses can be a great high variance outlet. Nonetheless, the simple (but not necessarily _easy_) approach above is perfectly effective and entirely likely to result in you becoming a millionaire by your 40s.
 
+- "If You Can, How Millennials Can Get Rich Slowly" by William Bernstein.
+Succinct essay summarizing many key principles.
+https://www.etf.com/docs/IfYouCan.pdf
 
 
 ### Time vs. Money
