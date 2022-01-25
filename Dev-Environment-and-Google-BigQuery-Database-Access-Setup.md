@@ -5,19 +5,6 @@ Primary tech stack includes
 - HTML/JavaScript for web applications
 - Git(Hub) for source control, issue+project tracking, Wiki notes
 
-For regular work, I like having a local copy of databases and code setup to facilitate mobile development and collaboration. Some of this is becoming out of date however, as we're migrating from (local) PostgreSQL database copies to a hosted Google BigQuery database service. If you just want to get a quick start on a Linux server running with much of the infrastructure setup, walkthrough this workshop/tutorial:
-- [DevWorkshop Notes](https://github.com/HealthRex/CDSS/blob/master/scripts/DevWorkshop/ReadMe.AWSDevEnvironment.txt) 
-  Step-by-step instructions for getting an Amazon Web Services compute and database instance off the ground.
-  This is worth going through either way, as it includes general notes on getting a development environment running.
-
-If you want to get a local setup on your laptop, download and install
-- Python 3.6+
-- Git
-
-See (https://github.com/HealthRex/CDSS/blob/master/setup/setup.sh) for examples on getting additional Python library dependencies installed.
-
-See (https://github.com/HealthRex/CDSS/wiki/STARR-STRIDE-Deidentified-Database) for notes on the Stanford STRIDE deidentified inpatient database many of us our commonly using, and how to get a local version up.
-
 Basic dev skills recommended
 - SQL queries (mostly to pull things out of databases)  
   https://www.w3schools.com/sql/default.asp  
