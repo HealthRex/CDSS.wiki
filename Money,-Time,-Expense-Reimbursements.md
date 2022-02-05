@@ -1,7 +1,8 @@
 ## Personal Finance Primer 
-- Common Financial Mistakes in the Second Job you didn't realize you had
+- Common Financial Mistakes in the Second Job you didn't realize you had?
 - How much does that fancy car or vacation or other luxury item _really_ cost you?
 - Can borrowing to invest make you more money? What if you lose some?
+- How will you react when your home and investments lose half of their value? (e.g., 2008-2009 financial crash)
 - How much total compensation are you getting from a job vs. your salary? How much do you take home vs. goes to taxes?
 - Roth IRA vs. 401k vs. regular (taxable) investment accounts?
 
