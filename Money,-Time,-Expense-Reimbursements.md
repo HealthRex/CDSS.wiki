@@ -1,10 +1,16 @@
 ## Personal Finance Primer 
+- Common Financial Mistakes in the Second Job you didn't realize you had
+- How much does that fancy car or vacation or other luxury item _really_ cost you?
+- Can borrowing to invest make you more money? What if you lose some?
+- How much total compensation are you getting from a job vs. your salary? How much do you take home vs. goes to taxes?
+- Roth IRA vs. 401k vs. regular (taxable) investment accounts?
+
 [Workshop Presentation](https://docs.google.com/presentation/d/18g44VrZGMEU_wolN-0gkMktfMxtF2GF4/edit?usp=sharing&ouid=101546187336675740087&rtpof=true&sd=true)
 
 ### Building Net Worth and Cash Flow (Real Life Report Card)
 Most people live paycheck-to-paycheck, just trying to cover their monthly payments (cash flow). This is important to know where your money is going, but you also need to track your *net worth* every year. Though many of us like getting straight A's and padding our CV/Resume, banks won't care when you're applying for a mortgage/loan. They'll want to see your "real life report card" (e.g., debt-to-income ratio, credit score, net worth balance sheet).
 
-Many of you are likely broke, with a negative net worth having more (student loan) debt than assets. This makes you poorer than a broke homeless person living under a bridge. Compounding interest means time has an _exponential_ impact. The sooner you can claw out of high interest debt and instead start investing, money starts working for you  instead of against you, even while you sleep. 
+Many of you are likely broke, with a negative net worth having more (student loan) debt than assets. This makes you poorer than a penniless homeless person living under a bridge. Compounding interest means time has an _exponential_ impact. The sooner you can claw out of high interest debt and instead start investing, money starts working for you  instead of against you, even while you sleep. 
 
 - The Money Guy's quick checklist guide can orient you to key concepts (e.g., net worth, cash flow, emergency fund, debt management, automated savings, estate planning, insurance, retirement accounts, etc.)
 https://www.moneyguy.com/wp-content/uploads/2019/12/2019_12_09_financial_plan_ebook.pdf
