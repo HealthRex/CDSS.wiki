@@ -1,7 +1,8 @@
 ## Personal Finance Primer 
 - Common Financial Mistakes in the Second Job you didn't realize you had?
 - How much does that fancy car or other luxury item _really_ cost you?
-- Pay down debt or invest?
+- Start saving at 25 vs. saving MORE at 35?
+- Pay down debt or invest? Or both?
 - How will you react when your home and investments lose a third of their value? (e.g., 2008-2009 financial crash)
 - How much total compensation are you getting from a job vs. your salary? How much do you take home vs. goes to taxes?
 - Roth IRA vs. 401k vs. regular (taxable) investment accounts?
@@ -21,7 +22,7 @@ To achieve financial independence / retire, you need your passive investment inc
 Home mortgage, business, and education loans can be reasonable exceptions for incurring debt towards something that produces more value over time, while credit cards and car loans are NOT.
 https://www.whitecoatinvestor.com/how-to-think-about-debt/
 
-Building your net worth can mean paying down debt, saving cash, or investing. If you're not sure which one to do next, these frameworks offer some simple and reasonable guidance.
+Building your net worth can mean paying down debt, saving cash, or investing. If you're not sure which one to do next, these frameworks offer some simple and reasonable guidance. Though ultimately it's the _total amount_ of margin that you put towards any of these steps that matters more. 
 
 - Dave Ramsey's Baby Steps - More conservative than necessary, but simple, and it will work
 https://www.ramseysolutions.com/dave-ramsey-7-baby-steps
