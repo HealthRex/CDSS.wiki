@@ -31,11 +31,11 @@ https://www.ramseysolutions.com/dave-ramsey-7-baby-steps
 https://www.moneyguy.com/wp-content/uploads/2020/09/FOO-deliverable-4.pdf 
 https://www.reddit.com/r/MiddleClassFinance/comments/e54otb/financial_goals_the_financial_order_of_operations/ 
 
-- Bogleheads Wiki
-Cuban this and a good basis for a range of topics. 
+- Bogleheads Wiki 
+Covers this and a good basis for a range of topics. 
 https://www.bogleheads.org/wiki/Prioritizing_investments
 
-- Reddit Personal Finance Guide and Flowchart
+- Reddit Personal Finance Guide and Flowchart 
 Denser guide covers more scenarios and decision points. 
 https://www.reddit.com/r/personalfinance/wiki/commontopics/
 
