@@ -25,7 +25,7 @@ Conferences to Consider Submitting a Paper or Abstract to and their usual dates
 Content must be the core value of what you say, but the delivery and presentation often has the majority effect on people's perceptions. YOU are the presentation, not your slides -> Don't turn back to audience. Don't read slides. Try to get away from podium and walk around to talk "to" individual audience members.
 Avoid using oral presentations to transmit information / data / descriptions (e.g., lengthy description of methods or dense results tables, unless the novel method is itself the result). Use papers/writing for those details. Oral communication should be at the level of core ideas and storytelling. Just be able to answer the details if someone asks about them.
 
-- [Life After Death by PowerPoint](https://www.youtube.com/watch?v=KbSPPFYxx3o) - Fun comedy routine on ridiculous things people do with PowerPoint. Mostly for fun, but you can see a lot of it is real.
+- [Life After Death by PowerPoint](https://www.youtube.com/watch?v=MjcO2ExtHso) - Fun comedy routine on ridiculous things people do with PowerPoint. Mostly for fun, but you can see a lot of it is real.
 - [How to avoid Death by PowerPoint](https://www.youtube.com/watch?v=Iwpi1Lm6dFo) - More prescriptive review on specific design techniques and guidelines for slide construction.
 - [Magic as Public Speaking](https://youtu.be/M_oszzYm9uQ) - One of the best talks I've ever watched. Stage magician as an analogy on how to deliver a public presentation.
 - [How to sound smart in your TEDx Talk](https://youtu.be/8S0FDjFBj8o) - This one is more snarky, but eerie how on point it can be.
