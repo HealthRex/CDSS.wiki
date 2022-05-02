@@ -1,28 +1,5 @@
-Conferences to Consider Submitting a Paper or Abstract to and their usual dates
-
-# Medical / Clinical Informatics
-- AMIA Annual Symposium (Papers due March, conference November)
-- AMIA Informatics Summits (Papers due August, conference March)
-- AMIA Clinical Informatics (Papers due November, conference May)
-- Pacific Symposium Biocomputing (Papers due August, conference January)
-- Stanford Big Data in Precision Health (Internal Abstracts, conference May) 
-
-# AI / Machine Learning
-- NeurIPS Healthcare Workshop? (Extended) Abstracts due in September
-- Machine Learning in Healthcare?
-
-# General Medical
-- ACP National Meeting (Abstracts due November, conference April)
-  Scientific Session Submissions due May, *two* years in advance!?
-- SGIM National Meeting (Abstracts due January, conference May)
-
-# Others
-- Epic XGM or UGM???
-- ACM, IEEE, ICHI, SMDM ???
-
-
 ## Thoughts on Giving Oral Presentations
-Content must be the core value of what you say, but the delivery and presentation often has the majority effect on people's perceptions. YOU are the presentation, not your slides -> Don't turn back to audience. Don't read slides. Try to get away from podium and walk around to talk "to" individual audience members.
+Content must be the core value of what you say, but the delivery and presentation often has the majority effect on people's perceptions. YOU are the presentation, not your slides -> Don't turn back to audience. Don't read slides. Try to get away from podium and walk around to talk *with* audience members.
 Avoid using oral presentations to transmit information / data / descriptions (e.g., lengthy description of methods or dense results tables, unless the novel method is itself the result). Use papers/writing for those details. Oral communication should be at the level of core ideas and storytelling. Just be able to answer the details if someone asks about them.
 
 - [Life After Death by PowerPoint](https://www.youtube.com/watch?v=MjcO2ExtHso) - Fun comedy routine on ridiculous things people do with PowerPoint. Mostly for fun, but you can see a lot of it is real.
@@ -46,3 +23,28 @@ Less is more. A poster isn't meant to stand alone (don't expect anyone to read i
 
 [Example Poster](https://drive.google.com/file/d/0B01s8toiGe4NME5RV1Bna2wtVUU/view?usp=sharing)
 That I won a couple student research presentation awards with. Included in the Notes of the Poster is the "script" I used when presenting within 2-3 minutes. Note in particular how sparse the text is and that the emphasis is just on a couple figures I point to briefly in my presentation.
+
+
+
+
+# Conferences to Consider Submitting a Paper or Abstract to and their usual dates
+
+## Medical / Clinical Informatics
+- AMIA Annual Symposium (Papers due March, conference November)
+- AMIA Informatics Summits (Papers due August, conference March)
+- AMIA Clinical Informatics (Papers due November, conference May)
+- Pacific Symposium Biocomputing (Papers due August, conference January)
+- Stanford Big Data in Precision Health (Internal Abstracts, conference May) 
+
+## AI / Machine Learning
+- NeurIPS Healthcare Workshop? (Extended) Abstracts due in September
+- Machine Learning in Healthcare?
+
+## General Medical
+- ACP National Meeting (Abstracts due November, conference April)
+  Scientific Session Submissions due May, *two* years in advance!?
+- SGIM National Meeting (Abstracts due January, conference May)
+
+## Others
+- Epic XGM or UGM???
+- ACM, IEEE, ICHI, SMDM ???
