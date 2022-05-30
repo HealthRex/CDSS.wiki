@@ -89,7 +89,7 @@ Clinical work is physically tiring and can be emotionally stressful, but we shou
 - Templates / Order Sets (See My SmartPhrases and other people with good templates to copy. E.g., I have several for common medical admission diagnoses)
 - Overnight Order History (Helpful way to confirm if anything happened to your patient overnight)
 - Admit Days: Sign-out ready by 6:50pm. Pagers transferred by 7pm. No interruptions, just wrap up H&Ps
-- White Coat Supplies: Consent Forms (Procedure+Blood Transfusion), Sterile Gloves, Gauze, ABG Kit, Body Marker
+- White Coat Supplies: Consent Forms (Procedure+Blood Transfusion), Sterile Gloves, Gauze, Lube, Lidocaine, ABG Kit, Body Marker
 
 Resident
 - Overnight Admits / Pre-Screen - Use to rebalance team (add or copy-paste in a Summary Line immediately, so that Rounding Reports will have a summary)
@@ -135,7 +135,7 @@ Notes on Notes
 Night team basically only cares about keeping the patient alive until the morning. If they need more detail, they will go to the medical record.
 - Don't copy X-ray, CT reports into notes. If want to, instead write a one liner summary of key findings.
 Exception: DC summary if going to non-Stanford docs, since they can't access our radiology reports
-- Prep a SmartPhrase for a "normal" physical exam that you can easily drop in based on descriptions that are usually true (so rarely have to edit).
+- Prep a SmartPhrase for a "normal" physical exam, review of systems, and discharge instructing that you can easily drop in based on descriptions that are usually true (so rarely have to edit).
 - Documentation Clarifications: Just copy and paste one line to an addendum. Don't have to explain more.
 
 Truisms
