@@ -3,7 +3,7 @@
 - How much does that fancy car or other luxury item _really_ cost you?
 - Start saving at 25 vs. saving MORE at 35?
 - Pay down debt or invest? Or both?
-- How will you react when your home and investments lose a third of their value? (e.g., 2008-2009 financial crash)
+- How will you react when your home and investments lose half of their value? (e.g., 2008-2009 financial crash)
 - How much total compensation are you getting from a job vs. your salary? How much do you take home vs. goes to taxes?
 - Roth IRA vs. 401k vs. regular (taxable) investment accounts?
 
