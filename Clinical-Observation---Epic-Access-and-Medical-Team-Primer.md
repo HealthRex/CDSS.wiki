@@ -71,7 +71,7 @@ Expectations
 - Round at 9am on weekends, just after Morning Report on weekdays
 - Discuss existing patients briefly within first half hour (sick or time-sensitive decisions, just updates and problem list/plans).
 See new patients together and present right in front of them. See old patients together when helpful.
-Let nursing station know when seeing patients or text message them plan after.
+Let nursing station know when seeing patients or text message them plan after. Otherwise I'll start the group text with bedside nurse to FYI rounding and one liner summary of plan for the day.
 If seeing one intern's patient, okay for other intern to break off for orders, consults, etc.
 - Relevant (not comprehensive) Presentations
 (New: HPI = "The Story" -> A&P, Old: Events + Active Problem List)
