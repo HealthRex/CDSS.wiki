@@ -76,7 +76,7 @@ Particularly for clinical fellows, beware that your time is now much more valuab
 
   https://youtu.be/eUCuH0sb-pc
 
-  After training, I started getting requests to do medico-legal consulting. When I was asked for my fee schedule in 2021, I reviewed some norms through online surveys and came up with this:
+  After training, I started getting requests to do medico-legal consulting. When I was asked for my fee schedule in 2021, I reviewed some norms through online surveys and came up with the below. Does it seem kind of crazy? That's kind of the idea. If I'm going to be doing extra work, it needs to be more than worth my time. I'm busy enough as it is.
 
   https://1drv.ms/w/s!AgJh-EcnBfWwg7IYnv3js6JwomSKcQ?e=z4MLFf
 
