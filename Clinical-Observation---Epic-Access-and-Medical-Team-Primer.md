@@ -116,10 +116,13 @@ Admission
 - Med Rec at bedside with COW
 - H&P with COW at bedside. Soc Hx: Who do they live with, how did they get here, how are they getting back?
 - PT/OT for everyone by default, as often directs discharge
+- When they ask for attending name, I'm "Jonathan Chen" and for unclear reasons, I'm listed under Pediatrics.
+
 Discharge Planning
 - Enter DC Orders day prior to DC (makes it easier to confirm meds and other needs available)
 - Call outpatient pharmacy to verify prescriptions and cost (or use discharge pharmacist)
 - FYI message to any consults (including outpatient physician if they directed for admission) before discharge to close loop on any additional recommendations.
+
 Post-Discharge
 - DC Summary on day of discharge (if busy admit day, maybe defer one day, but no more)
 - Consider calling high risk patients few days after discharge
