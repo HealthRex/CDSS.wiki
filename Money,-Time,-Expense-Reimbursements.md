@@ -7,7 +7,7 @@
 - How much total compensation are you getting from a job vs. your salary? How much do you take home vs. goes to taxes?
 - Roth IRA vs. 401k vs. regular (taxable) investment accounts?
 
-[Workshop Presentation](https://docs.google.com/presentation/d/18g44VrZGMEU_wolN-0gkMktfMxtF2GF4/edit?usp=sharing&ouid=101546187336675740087&rtpof=true&sd=true)
+[Workshop Presentation](https://docs.google.com/presentation/d/1gBAgKhcLvD6Q-MLeP0yafDOUujaOAwhq/edit?usp=sharing&ouid=101546187336675740087&rtpof=true&sd=true)
 
 ### Building Net Worth and Cash Flow (Real Life Report Card)
 Most people live paycheck-to-paycheck, just trying to cover their monthly payments (cash flow). This is important to know where your money is going, but you also need to track your *net worth* every year. Though many of us like getting straight A's and padding our CV/Resume, banks won't care when you're applying for a mortgage/loan. They'll want to see your "real life report card" (e.g., debt-to-income ratio, credit score, net worth balance sheet).
