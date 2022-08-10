@@ -31,9 +31,13 @@ https://med.stanford.edu/datasecurity/amie/
 
 Notes to Admin on how to Respond to someone trying above for access
 
-Then one someone wants to access our databases, 
+When someone wants to access our databases, 
 1. I’ll forward to you to direct them to the above link to complete the training and attestations
-2. They send us copies of their CITI and HIPAA training certificates which we save in a shared GoogleDrive folder. 
+   Direct new applicants to https://github.com/HealthRex/CDSS/wiki/Data-usage-training-and-agreements 
+   to complete steps 1-8 as applicable.
+2. They send us copies of their CITI and HIPAA training certificates which we save in a shared GoogleDrive folder.
+   Create them a new folder under Collaborators/Hires in the shared Admin Files and have signed the appropriate DPA.
+   You also invite a new user to sign the DPA by clicking on Attestation link and invite the user by their email.
 3. If they’re accessing protected health information (not just deidentified data), then they also need to be added to IRB personnel list. You’ve been set as admin contact on IRB-47618. 
 https://eprotocol.stanford.edu/mydashboard
     * There will need to “Start Modification,”
@@ -42,7 +46,7 @@ https://eprotocol.stanford.edu/mydashboard
     * Set their “CITI training completed” to Yes
     * Click / Confirm the Obligations statement
     * Submit the revised Protocol for review
-4. For access to our non-PHI (deidentified) data resources, you’ll need to use this management interface to grant people BigQuery Data Viewer and Job User roles
+4. For access to our non-PHI (deidentified) data resources, you’ll need to use this management interface to grant people BigQuery Data Viewer and Job User roles (You must have the Stanford VPN on and be logged in to access the Platform yourself)
 https://console.cloud.google.com/iam-admin/iam?authuser=1&folder=&organizationId=&project=mining-clinical-decisions
 5. For access to our PHI (potentially identified) patient data, you’ll need to add them as bq-users via this workgroup interface
 https://workgroup.stanford.edu/main/WGApp
