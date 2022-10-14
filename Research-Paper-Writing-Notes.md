@@ -320,7 +320,7 @@ The content is solely the responsibility of the authors and does not necessarily
 # (Financial) Conflict of Interest Statements
 Jonathan H. Chen 
 - Co-founder of Reaction Explorer LLC that develops and licenses organic chemistry education software.
-- Paid consulting fees from Sutton Pierce and Younker Hyde MacFarlane PLLC.
+- Paid consulting fees from Sutton Pierce and Younker Hyde MacFarlane PLLC as a medical expert witness.
 
 # Preparing IRB protocols
 
