@@ -308,7 +308,7 @@ This research was supported in part by
 - NIH/National Library of Medicine via Award R56LM013365 
 - NIH/National Institute on Drug Abuse Clinical Trials Network (UG1DA015815 - CTN-0136)
 - Stanford Artificial Intelligence in Medicine and Imaging - Human-Centered Artificial Intelligence (AIMI-HAI) Partnership Grant
-- Doris Duke Foundation, Rita Allen Foundation, and Stanford School of Medicine - Covid-19 Fund to Retain Early-Career Scientists
+- Doris Duke Charitable Foundation - Covid-19 Fund to Retain Clinical Scientists (20211260)
 - Google, Inc. Research collaboration Co-I to leverage EHR data to predict a range of clinical outcomes.
 - Stanford Aging and Ethnogeriatrics (SAGE) Research Center under NIH/NIA grant P30AG059307. The SAGE Center is part of the Resource Centers for Minority Aging Research (RCMAR) Program led by the National Institute on Aging (NIA) at the National Institutes of Health (NIH).
 - American Heart Association - Strategically Focused Research Network - Diversity in Clinical Trials
