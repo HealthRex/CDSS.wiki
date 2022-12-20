@@ -38,7 +38,8 @@ That I won a couple student research presentation awards with. Included in the N
 
 ## AI / Machine Learning
 - NeurIPS Healthcare Workshop? (Extended) Abstracts due in September
-- Machine Learning in Healthcare?
+- ICML (Papers due January, conference in July)
+- Machine Learning for Healthcare (Papers due April, conference August)
 
 ## General Medical
 - ACP National Meeting (Abstracts due November, conference April)
