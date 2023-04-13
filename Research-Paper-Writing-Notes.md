@@ -213,6 +213,11 @@ Scientific writing is not supposed to be creative writing. Don’t come up with 
 
 I would not consider these interchangeable, as they each apply to a different context.
 
+## Active Voice
+- Passive Voice: "It has been said...," "This was done..."
+- Active Voice: "Smith et. al said..., "We did this..."
+
+I never really understood the complaint in college writing classes about passive voice being "boring to read," and doesn't elicit as much "action" as active voice. What made more explicit sense to me is that passive voice phrases are incomplete. They are hiding information about who the "they" are that did the action. To be complete and objective then, you must write in active form to identify who the subject is. This makes it okay to reference yourself ("We did this...").
 
 ## Structured Communication Outline Suggestions
 https://twitter.com/rskudesia/status/1120324415424585728?s=19
