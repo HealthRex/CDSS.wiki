@@ -10,6 +10,8 @@ Avoid using oral presentations to transmit information / data / descriptions (e.
 - [Designing Effective Presentations](https://www.youtube.com/watch?v=Hp7Id3Yb9XQ) - Susan McConnell with extended discussion of designing slides for a scientific audience. Important foundational concepts, but just remember your slides are not your presentation. 
 - [Biomedical Informatics Training Resources](https://med.stanford.edu/bmi/biomedical-informatics-students/presentations.html) - Resources collected by Stanford's Biomedical Informatics Training Program with tips on good presentations. There's a link on our #group-meeting channel to a recording of a presentation I gave for a graduate class on how to deliver a compelling talk.
 
+- [Deliver Compelling Talks - Why, What, and How?](https://stanford.zoom.us/rec/play/dGqkm6AtbCYyUy4Pdk0TlFy66n02a1aiO2unPRGS59ysBKMWMZr5tmvjLOTDPQSCNufjoVFCgLf1-gtS.TJlEF0VqX0JaGs-O?autoplay=true&startTime=1682017408000) - Jonathan's talk to motivate everyone to enhance their own presentation skills.
+
 More general tips
 - Arresting Opening: Immediately start with a compelling story or motivation. NOT with reading your name, affiliation, and title. Imagine watching a blockbuster movie. It doesn't start with a long scroll of the credits. It starts with an action scene to get you excited and engaged. Once you have them hooked, you can then breathe for agenda, structure, etc.
 - If leave a last slide on screen, try to have a brief graphical abstract of your subject. Will remind people of what they wanted to ask about.
