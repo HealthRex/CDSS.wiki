@@ -313,7 +313,6 @@ Can also be past a tipping point. E.g., Had a few hot papers on AI image recogni
 Be sure to acknowledge any funding sources in paper. They specifically look for their grant numbers when compiling reports on measurable outputs. Usually add a disclaimer here as well. For example:
 
 This research was supported in part by 
-- NIH/National Library of Medicine via Award R56LM013365 
 - NIH/National Institute on Drug Abuse Clinical Trials Network (UG1DA015815 - CTN-0136)
 - Stanford Artificial Intelligence in Medicine and Imaging - Human-Centered Artificial Intelligence (AIMI-HAI) Partnership Grant
 - Doris Duke Charitable Foundation - Covid-19 Fund to Retain Clinical Scientists (20211260)
@@ -323,7 +322,7 @@ This research was supported in part by
 
 This research used data or services provided by STARR, STAnford medicine Research data Repository,” a clinical data warehouse containing live Epic data from Stanford Health Care (SHC), the University Healthcare Alliance (UHA) and Packard Children’s Health Alliance (PCHA) clinics and other auxiliary data from Hospital applications such as radiology PACS. The STARR platform is developed and operated by Stanford Medicine Research IT team and is made possible by Stanford School of Medicine Research Office. 
 
-The content is solely the responsibility of the authors and does not necessarily represent the official views of the NIH or Stanford Healthcare.
+The content is solely the responsibility of the authors and does not necessarily represent the official views of the NIH, Stanford Healthcare, or any other organization.
 
 # (Financial) Conflict of Interest Statements
 Jonathan H. Chen 
