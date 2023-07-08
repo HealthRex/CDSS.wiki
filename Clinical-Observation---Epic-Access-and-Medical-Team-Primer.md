@@ -67,8 +67,8 @@ Division managers can help request access for research staff.
 # Primer Notes and Expectations for Medical Teams
 
 Expectations
-- I will review H&Ps and Progress Notes before rounds, text resident ~8am if helps early plans
-- Round at 9am (or 930an if grand rounds end at 9am)
+- I will review H&Ps and Progress Notes before rounds, may text resident ~8am if helps early plans
+- Round at 9am (or 930am if grand rounds end at 9am)
 - Discuss existing patients briefly within first half hour (sick or time-sensitive decisions, just updates and problem list/plans).
 See new patients together and present right in front of them. See old patients together when helpful.
 Let nursing station know when seeing patients or text message them plan after. Otherwise I'll start the group text with bedside nurse to FYI rounding and one liner summary of plan for the day.
