@@ -313,6 +313,7 @@ Can also be past a tipping point. E.g., Had a few hot papers on AI image recogni
 Be sure to acknowledge any funding sources in paper. They specifically look for their grant numbers when compiling reports on measurable outputs. Usually add a disclaimer here as well. For example:
 
 This research was supported in part by 
+- NIH/National Institute of Allergy and Infectious Diseases (1R01AI17812101)
 - NIH/National Institute on Drug Abuse Clinical Trials Network (UG1DA015815 - CTN-0136)
 - Stanford Artificial Intelligence in Medicine and Imaging - Human-Centered Artificial Intelligence (AIMI-HAI) Partnership Grant
 - Doris Duke Charitable Foundation - Covid-19 Fund to Retain Clinical Scientists (20211260)
