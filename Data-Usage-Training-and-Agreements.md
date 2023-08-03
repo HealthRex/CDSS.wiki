@@ -49,6 +49,6 @@ https://eprotocol.stanford.edu/mydashboard
 4. For access to our non-PHI (deidentified) data resources, you’ll need to use this management interface to grant people BigQuery Data Viewer and Job User roles (You must have the Stanford VPN on and be logged in to access the Platform yourself)
 https://console.cloud.google.com/iam-admin/iam?authuser=1&folder=&organizationId=&project=mining-clinical-decisions
 5. For access to our PHI (potentially identified) patient data, you’ll need to add them as bq-users via this workgroup interface
-https://workgroup.stanford.edu/main/WGApp
+https://workgroup.stanford.edu/
 
 
