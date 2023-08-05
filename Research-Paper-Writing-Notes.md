@@ -172,7 +172,7 @@ Completely made-up publication distribution that should work reasonably well:
 - <25% perspective, reviews, editorials, etc.
 
 ## Gold open access publishing?
-As long as your study is valid and you pay $3,000+ open access publishing fee, you should get published, without judgement on the impact or novelty of the study. In my evaluation notes above, I interpret this to mean that the paper must have Clarity and Validity, even if it's not Compelling. Usually a last resort, but a backup option if there's no one left to drive the effort for a major overhaul of the project/paper and we just need to get the work already done out the door.
+As long as your study is valid and you pay $3,000+ open access publishing fee, you should get published, without judgement on the impact or novelty of the study. In my evaluation notes above, I interpret this to mean that the paper must have Clarity and Correctness, even if it's not Compelling. Usually a last resort, but a backup option if there's no one left to drive the effort for a major overhaul of the project/paper and we just need to get the work already done out the door.
 E.g., PLoS ONE, Nature Scientific Reports, Medicine
 
 ## Pre-Prints (https://www.biorxiv.org/, https://www.medrxiv.org/)
