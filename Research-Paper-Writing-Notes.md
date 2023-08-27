@@ -312,13 +312,12 @@ Can also be past a tipping point. E.g., Had a few hot papers on AI image recogni
 ## Acknowledgements
 Be sure to acknowledge any funding sources in paper. They specifically look for their grant numbers when compiling reports on measurable outputs. Usually add a disclaimer here as well. For example:
 
-This research was supported in part by 
+Dr. Chen has received research funding support in part by 
 - NIH/National Institute of Allergy and Infectious Diseases (1R01AI17812101)
 - NIH/National Institute on Drug Abuse Clinical Trials Network (UG1DA015815 - CTN-0136)
 - Stanford Artificial Intelligence in Medicine and Imaging - Human-Centered Artificial Intelligence (AIMI-HAI) Partnership Grant
 - Doris Duke Charitable Foundation - Covid-19 Fund to Retain Clinical Scientists (20211260)
 - Google, Inc. Research collaboration Co-I to leverage EHR data to predict a range of clinical outcomes.
-- Stanford Aging and Ethnogeriatrics (SAGE) Research Center under NIH/NIA grant P30AG059307. The SAGE Center is part of the Resource Centers for Minority Aging Research (RCMAR) Program led by the National Institute on Aging (NIA) at the National Institutes of Health (NIH).
 - American Heart Association - Strategically Focused Research Network - Diversity in Clinical Trials
 
 This research used data or services provided by STARR, STAnford medicine Research data Repository,” a clinical data warehouse containing live Epic data from Stanford Health Care (SHC), the University Healthcare Alliance (UHA) and Packard Children’s Health Alliance (PCHA) clinics and other auxiliary data from Hospital applications such as radiology PACS. The STARR platform is developed and operated by Stanford Medicine Research IT team and is made possible by Stanford School of Medicine Research Office. 
