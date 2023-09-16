@@ -68,7 +68,7 @@ Division managers can help request access for research staff.
 
 Expectations
 - I will review H&Ps and Progress Notes before rounds, may text resident ~8am if helps early plans
-- Round at 9am (or 930am if grand rounds end at 9am)
+- Round at 9am
 - Discuss existing patients briefly within first half hour (sick or time-sensitive decisions, just updates and problem list/plans).
 See new patients together and present right in front of them. See old patients together when helpful.
 Let nursing station know when seeing patients or text message them plan after. Otherwise I'll start the group text with bedside nurse to FYI rounding and one liner summary of plan for the day.
@@ -114,9 +114,10 @@ Med Students
 
 Admission
 - Med Rec at bedside with COW
-- H&P with COW at bedside. Soc Hx: Who do they live with, how did they get here, how are they getting back?
+- H&P with COW at bedside. 
+  Soc Hx: Who do they live with, how did they get here, how are they getting back?
 - PT/OT for everyone by default, as often directs discharge
-- When they ask for attending name, I'm "Jonathan Chen" and for unclear reasons, I'm listed under Pediatrics.
+- When they ask for attending name, I'm "Jonathan Hailin Chen" and for unclear reasons, I'm listed under Pediatrics.
 
 Discharge Planning
 - Enter DC Orders day prior to DC (makes it easier to confirm meds and other needs available)
@@ -129,7 +130,7 @@ Post-Discharge
 - Whiteboard or pended note for labs to follow-up
 
 Notes on Notes
-- Keep automatic SummaryLine updated everyday 4-5 lines (background/ID, presenting picture, core assessment/diagnosis, core plan for treatment/dispo), then use to auto-fill your sign-outs, notes, etc.
+- Keep automatic SummaryLine updated everyday (background/ID, presenting picture, core assessment/diagnosis, core plan for treatment/dispo), then use to auto-fill your sign-outs, notes, etc.
 - Assessment & Plan: Don't need to copy-paste everything, every day. It's already stored in the prior medical record note. Strip down to just the active issues and questions of the day.
   (For many chronic issues, you could just say, continuing home meds XXX)
 - Don't repeat yourself
@@ -138,12 +139,13 @@ Notes on Notes
 Night team basically only cares about keeping the patient alive until the morning. If they need more detail, they will go to the medical record.
 - Don't copy X-ray, CT reports into notes. If want to, instead write a one liner summary of key findings.
 Exception: DC summary if going to non-Stanford docs, since they can't access our radiology reports
-- Prep a SmartPhrase for a "normal" physical exam, review of systems, and discharge instructing that you can easily drop in based on descriptions that are usually true (so rarely have to edit).
+- Prep a SmartPhrase for a "normal" physical exam, review of systems, and discharge instructions that you can easily drop in based on descriptions that are usually true (so rarely have to edit).
 - Documentation Clarifications: Just copy and paste one line to an addendum. Don't have to explain more.
 
 Truisms
 - Assume sabotage? Or: Trust but verify
-- Don't go looking for trouble... enough trouble will come find you (Don't order diagnostics/tests unless essential)
+- Don't go looking for trouble... enough trouble will come find you 
+  (Don't order diagnostics/tests unless essential)
 - Hospital is only for things that can only be done in the hospital
 - Case Manager matters more than Attending for discharge
 
