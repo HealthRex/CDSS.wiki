@@ -319,6 +319,7 @@ Dr. Chen has received research funding support in part by
 - Doris Duke Charitable Foundation - Covid-19 Fund to Retain Clinical Scientists (20211260)
 - Google, Inc. Research collaboration Co-I to leverage EHR data to predict a range of clinical outcomes.
 - American Heart Association - Strategically Focused Research Network - Diversity in Clinical Trials
+- NIH-NCATS-CTSA grant (UL1TR003142) for common research resources.
 
 This research used data or services provided by STARR, STAnford medicine Research data Repository,” a clinical data warehouse containing live Epic data from Stanford Health Care (SHC), the University Healthcare Alliance (UHA) and Packard Children’s Health Alliance (PCHA) clinics and other auxiliary data from Hospital applications such as radiology PACS. The STARR platform is developed and operated by Stanford Medicine Research IT team and is made possible by Stanford School of Medicine Research Office. 
 
