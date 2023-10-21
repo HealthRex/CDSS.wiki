@@ -94,7 +94,7 @@ Clinical work is physically tiring and can be emotionally stressful, but we shou
 Resident
 - Overnight Admits / Pre-Screen - Use to rebalance team (add or copy-paste in a Summary Line immediately, so that Rounding Reports will have a summary)
 - Only block if patient safety issue where cannot provide (surgical) service. If able to manage patient, don't worry too much, can always discharge or transfer patient later if need.
-- If (surgical) service trying to transfer to you, redirect to Jeff Chi / Ashwin Nayak as they need to juggle overall medicine admitting capacity
+- If (surgical) service trying to transfer to you, redirect to Medicine Consult Attending (https://medwiki.stanford.edu/display/hospitalmedicine/Interservice+Transfer+Policy+for+General+Inpatient+Medicine) which in turn may need to include Jeff Chi / Ashwin Nayak to juggle overall medicine admitting capacity
 - Integrate interns into admit triage / patient evaluation
 - Outside hospital transfers usually have transfer back agreement after specialty service completed
 - When called for ICU/CDU transfers, immediately get moving, don't need to stall with re-eval
