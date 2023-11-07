@@ -13,11 +13,11 @@ Like [Test Driven Development](http://agiledata.org/essays/tdd.html), but for pa
 Before you start writing down paragraphs, sketch out the basic outline and logical flow of the paper. You can find an existing paper you like and then copy their structure, but beware of different formats like Nature/Science that put the Methods section at the end. You should be able to do this at the proposal phase, before any research experiments have even been done. Bonus points if you create placeholder figures/tables that you can fill in with real data once your experiments are completed. This makes it much easier to drive your primary research experiments and development when you have defined fill-in-the-blanks to tackle.
 
 Look for research reporting guidelines that match your study type. Particularly for clinically oriented journals, the checklists may even be required to reassure them you’ve done a valid study if they don’t have the relevant editorial expertise to fully understand it.
-- TRIPOD - Individual prediction models (closest for supervised machine learning)
-- RECORD - Observational research with routinely collected data (closest for EMR based clinical data studies)
-- STROBE - Observational research
-- SQUIRE - Quality improvement
-- CONSORT - Clinical trials
+- [TRIPOD](https://www.tripod-statement.org/wp-content/uploads/2020/01/Tripod-Checlist-Prediction-Model-Development.pdf) - Individual prediction models (closest for supervised machine learning)
+- [RECORD](http://www.record-statement.org/Files/checklist/RECORD%20Checklist.pdf) - Observational research with routinely collected data (closest for EMR based clinical data studies)
+- [STROBE](https://www.strobe-statement.org/download/strobe-checklist-cohort-case-control-and-cross-sectional-studies-combined-doc) - Observational research
+- [SQUIRE](https://www.equator-network.org/wp-content/uploads/2012/12/SQUIRE-2.0-checklist.pdf) - Quality improvement
+- [CONSORT](https://www.equator-network.org/wp-content/uploads/2017/05/CONSORT-2010-Checklist.doc) - Clinical trials
 
 
 # Objective/Hypothesis Statement ~ Specific Aim 
