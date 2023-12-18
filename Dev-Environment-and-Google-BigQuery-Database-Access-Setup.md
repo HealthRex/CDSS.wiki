@@ -65,6 +65,13 @@ Google Cloud Platform som-nero-phi-jonc101 is a Stanford Nero-PHI compliant rest
 
 # API and Script / Programmatic Access
 
+## Setting up GCP Virtual Machine Environment
+1. Navigate to GCP -> ComputeEngine -> VM Instances
+2. Click "Create Instance" and input necessary specifications (eg, compute power necessary)
+3. Click "Start VM"; there is a "SSH" button on the side to copy the CLI for your local machine (needs Stanford Full Tunnel VPN)
+4. Can use the instructions below for Authentication of GCP, including creating the JSON token for logging into a specific project.
+5. Install Rstudio Server or whichever language/software as necessary.
+
 ## Authenticating
 source: https://cloud.google.com/bigquery/docs/authentication/
 
