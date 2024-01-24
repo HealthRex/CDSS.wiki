@@ -271,7 +271,7 @@ Journals usually have an embargo period where you're not supposed to advertise o
 Notes from discussion with Stanford OCPA
 School of Medicine press Options:
 - Scope Blog: Designed to be easy for anyone to read (100K unique monthly visitors + Tweet out)
-- Stanford Medicine Magazine (quarterly) (next will focus on value)
+- Stanford Medicine Magazine (quarterly)
 - Inside Stanford Medicine
 - Press Release ~1 week prior to paper coming out.
   OCPA will pitch to external journalists to write about it based on their own database of contacts.
@@ -281,6 +281,18 @@ Looking for stories that "'sister" would respond to. Smart but of general intere
 Could be hot, timely topic trying to feed news cycle, or expectation defying novel results.
 Deep mechanistic papers or incremental changes on top of things already written about are likely important for science, but less likely going to work for news.
 Can also be past a tipping point. E.g., Had a few hot papers on AI image recognition that got a lot of attention, but many of them now so no one is picking up those stories anymore.
+
+- Stanford HAI Blog is another popular venue that is often interested in writing up many of our pieces. Here's what their content manager said before:
+
+Thanks for reaching out! I run the HAI blog and am always seeking great commentary on AI in medicine.
+
+I’m happy to write about specific research that has interesting implications, or do more high level commentary (we’ve done stories recently about how to evaluate medical AI tools, how useful LLMs are in medicine, etc.). For new research papers, I usually assign a writer to interview a faculty member, and for commentary, I usually ask the faculty to pen the article.
+
+Oh, and I often work with Hanae Armitage so we’re not duplicating stories (and am looking forward to seeing her upcoming Q&A with you).
+
+Let me know,
+Shana Lynch
+
 
 ### Example Message sent to a Press Office / Reporter
 
