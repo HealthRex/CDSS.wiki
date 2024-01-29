@@ -115,7 +115,7 @@ Rough order I try to tackle writing a paper:
 ```
 
 # Writing like Coding
-Every section and sentence in a paper should be like lines of code in a computer program. A deliberate logical flow of dependencies from one to another. You cannot just add or remove random lines of code into a program where they don’t make sense, nor can you include them out-of-order. Try to “execute” every sentence of the paper in your reader’s brain to precisely mind control them towards the specific conclusion you want.
+Every section and sentence in a paper should be like lines of code in a computer program. A deliberate logical flow of dependencies from one to another. You cannot just add or remove random lines of code in a program where they don’t make sense, nor can you include them out-of-order. Try to “execute” every sentence of the paper in your reader’s brain to precisely mind control them towards the specific conclusion you want.
 
 # Editing - Subtractive Design
 Once you’ve got a whole draft down, go back and ruthlessly cut down and rewrite everything. Many specific tips you can pick up such as avoid adverbs (just state the facts), rewrite sentences with 2+ commas, use parallel construction to simplify repetitive phrases, and more from references like [Strunk and White’s The Elements of Style](http://www.jlakes.org/ch/web/The-elements-of-style.pdf) for vigorous writing that has no unnecessary words or sentences. A simple unifying heuristic that helps me:
@@ -133,7 +133,7 @@ When writing and reviewing code, I care less about cool functions or minor tweak
 ## Conference Paper vs. Journal Article
 Strange cultural dynamics between disciplines. Cutting edge computer science work comes out in high-quality, peer-reviewed conference papers, because journal review cycles are too slow to keep up with a fast moving field. In contrast, most biomedical researchers barely understand what a “conference paper” is, thinking you mean a poster or 1-page abstract or something. For better or worse, many medical schools and the NIH will give much less credit for conference papers as compared to journal articles. General approaches I’ve adopted:
 
-If a conference has a poster or abstract submission option, that’s good for an excuse to attend while retaining full control to publish elsewhere.
+If a conference has a poster or abstract submission option, that can be a good excuse to attend while retaining full control to publish elsewhere.
 
 Otherwise, a reasonable strategy is to submit good papers to interdisciplinary conferences (e.g., AMIA, Pacific Symposium in Biocomputing) to get peer reviewed work down and gain some feedback from the conference, but then still retain the option to follow-up with an enriched journal paper with at least “25%+ more results.” I make that transparent in the cover letter to journals about this and is usually not a problem.
 
@@ -155,11 +155,12 @@ https://scholar.google.com/citations?view_op=top_venues&hl=en&vq=med_medgeneral
 # Drafts in Progress...
 # Nature, Science, Cell or die.
 Okay, but I’ve seen many people die on this road. I also think this is a false dichotomy.
+Aim high and broad whenever you can, but just about any valid work done should be published _somewhere_. It's a disservice to science overall to leave results unpublished, even if negative or incremental, as that knowledge will be lost and condemn others to repeat it.
 
 # First, middle, last and “co-first authorships”
 You primarily want first authorships. Your PI primarily wants last authorships. Any other middle authorship is credited substantially less (but also bad if you have zero middle authorships, because it makes you look like a jerk who doesn't work well with others).
 
-"Co-first authorship" can help in some cases, but I think this is largely fake. At the end of the day, the article is going to be referenced and indexed in PubMed as "Chen et al." With enough material, maybe you can produce two papers where the two co-first authors swap positions for a computational vs. clinical venue, but no guarantees.
+"Co-first authorship" can help in some cases, but is somewhat fake (especially if list 3+ people as co-first). At the end of the day, the article is going to be referenced and indexed in PubMed as "Chen et al." With enough material, maybe you can produce two papers where the two co-first authors swap positions for a computational vs. clinical venue, but no guarantees. Being a co-first author on a paper is still strong for your own CV/resume, as you can describe it respectively on your job and promotion applications.
 
 Either way, just make sure these choices and expectations are clear early on to minimize drama and disputes at the last minute. If I know I will be a middle author at the outset, I don't mind as long as I know, because then I will respectively throttle the amount of effort and attention I can credibly contribute to the project.
 
