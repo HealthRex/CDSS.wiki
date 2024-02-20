@@ -88,9 +88,9 @@ FYI: All of the above should be considered for educational entertainment purpose
 # Resources and Reimbursement
 
 ### Laptop
-You'll need a Stanford-encrypted device to work with patient data. Minimum spec recs (2021):
-* 16GB RAM
-* 512GB+ SSD
+You'll need a Stanford-encrypted device to work with patient data. Minimum spec recs (2024):
+* 16GB+ RAM  (Recommend 32GB+)
+* 512GB+ SSD  (Recommend 1TB+)
 
 To order a new device:
 1. Get authorization from Dr. Chen.
