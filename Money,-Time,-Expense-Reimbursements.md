@@ -14,10 +14,8 @@ Most people live paycheck-to-paycheck, just trying to cover their monthly paymen
 
 Many of you are likely broke, with a negative net worth having more (student loan) debt than assets. This makes you poorer than a penniless homeless person living under a bridge. Compounding interest means time has an _exponential_ impact. The sooner you can claw out of high interest debt and instead start investing, money starts working for you  instead of against you, even while you sleep. 
 
-- The Money Guy used to have a nice checklist guide to orient key concepts (e.g., net worth, cash flow, emergency fund, debt management, automated savings, estate planning, insurance, retirement accounts, etc.). Seems to be unavailable now, but they have other starter resources, as does the White Coat Investor. If you prefer to sit down with a book, Personal Finance for Dummies offers a good crash course as well. Spend a few weeks studying this material and you'll know more than most of your very smart colleagues and financial advisors and be in a position to control your finances instead of feeling like it controls you.
-https://moneyguy.com/where-to-start/
-https://www.whitecoatinvestor.com/personal-finance-for-doctors/
-https://www.amazon.com/Personal-Finance-Dummies-Eric-Tyson/dp/1394207549/
+- The Money Guy used to have a nice checklist guide to orient key concepts (e.g., net worth, cash flow, emergency fund, debt management, automated savings, estate planning, insurance, retirement accounts, etc.). Seems to be unavailable now, but they have other starter resources (https://moneyguy.com/where-to-start/), as does the White Coat Investor (https://www.whitecoatinvestor.com/personal-finance-for-doctors/). If you prefer to sit down with a book, Personal Finance for Dummies (https://www.amazon.com/Personal-Finance-Dummies-Eric-Tyson/dp/1394207549/) offers a good crash course as well. Spend a few weeks studying this material and you'll know more than most of your very smart colleagues and financial advisors and be in a position to control your finances instead of feeling like it controls you. 
+ 
 
 To achieve financial independence / retire, you need your passive investment income/growth to cover your expenses. A common heuristic is that you can safely withdraw ~4% of your retirement/investment savings per year. To achieve this in ~25 years, do not incur anymore debt and commit 20-25% of your gross income towards building your net worth. 
 
