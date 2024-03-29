@@ -1,5 +1,5 @@
 ## Personal Finance Primer 
-- Common Financial Mistakes in the Second Job you didn't realize you had?
+- Did you realize you have a second job (Financial Manager) that you are likely completely untrained for and making many common mistakes in?
 - How much does that fancy car or other luxury item _really_ cost you?
 - Start saving at 25 vs. saving MORE at 35?
 - Pay down debt or invest? Or both?
