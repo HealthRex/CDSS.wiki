@@ -342,6 +342,7 @@ The content is solely the responsibility of the authors and does not necessarily
 Jonathan H. Chen 
 - Co-founder of Reaction Explorer LLC that develops and licenses organic chemistry education software.
 - Paid consulting fees from Sutton Pierce, Younker Hyde MacFarlane, and Sykes McAllister as a medical expert witness.
+- Paid consulting fees from ISHI Health.
 
 # Preparing IRB protocols
 
