@@ -13,6 +13,20 @@
 - Google BigQuery
   Converging here for database hosting
 
+# Administrative On-Boarding for New Hires
+Checklist of items collated by prior post-doctoral fellows
+- I-9 Verification (within 3 days of start date)
+- Equipment – Laptop
+- Obtain the Stanford University ID (to be collected on Campus)
+- School of Medicine (SoM) Badge Access (access to this building)
+You probably have given the form to bring to the badging office and you can walk-in or set up an appointment by contacting this email: [DLSecurityServicesAccessOffice@stanfordhealthcare.org](mailto:DLSecurityServicesAccessOffice@stanfordhealthcare.org)
+Once you have the School of Medicine badge, bring this to admin (Chris) along with the access form (or to Garrett Joseph, who is the facilities coordinator)
+- Register for [Benefits Orientation](https://postdocbenefits.stanford.edu/postdoc-benefits-orientation)
+  For J-1 Scholars, complete the [Mandatory Confirmation of Arrival at Stanford](https://bechtel.stanford.edu/arrive-campus/new-scholars-arriving-campus/mandatory-confirmation-arrival-stanford)
+- Apply/request for a Social Security number here: https://www.ssa.gov/number-card
+- Complete your initial IDP: Your [initial Individual Development Plan (IDP)](https://postdocs.stanford.edu/current-postdocs/navigating-your-individual-development-plan-idp/your-individual-development-plan) meeting helps you set expectations with your faculty sponsor (mentor)
+- Sign-up for direct deposit (pay) in[ Axess](https://axess.sahr.stanford.edu/)
+
 # Expectations
 - Regular check-in (phone or in person) with Jonathan (generally every 1-2 weeks). Even if my meeting calendar looks full, you can request and I'll make extra time if you need support. This is much better than not asking for help, and then flailing afterwards.
 
