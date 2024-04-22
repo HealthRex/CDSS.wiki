@@ -21,7 +21,7 @@ Look for research reporting guidelines that match your study type. Particularly 
 
 
 # Objective/Hypothesis Statement ~ Specific Aim 
-Perhaps the most important sentence in the entire document. As a peer reviewer, I specifically search for this statement and evaluate the paper based on whether it achieved the stated Objective.
+Perhaps the most important sentence in the entire document. As a peer reviewer, I specifically search for this statement and evaluate the paper based on whether it achieved the stated Objective. While there can be fair debate about whether an Objective/Study is important, novel, or otherwise compelling, there should be no debate about whether a study's objective was completed or not. If it is debatable or unclear, that means either your objective is not well defined or the study is not properly or completely done.
 
 End the Introduction with the Objective statement that boil downs WHAT you are doing in this study into one (maybe two) sentences. Don't describe background context, methods, interpretation or potential future directions here. Those other items are material for the Intro (WHY), Methods (HOW), and Discussion. The Objective statement should closely map to a plain Specific Aim statement.
 
