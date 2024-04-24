@@ -16,9 +16,13 @@ As a prerequisite, you'll need proof of (1) recent immunizations and (2) HIPAA t
 ### Paperwork and Badge Clearance
 Once you've completed both, follow the steps below to complete the paperwork and get your badge.
 
-1. Complete an[Observer Request Form](https://raw.githubusercontent.com/wiki/HealthRex/CDSS/forms/Visiting_Observer_Request_Form.pdf). Use the following information:
+Visiting Observer Program at Stanford Health Care and Stanford Children's Health. Requests should now be submitted via Smartsheet by Hosts or Host delegates with a Stanford affiliated email address through the following link: https://app.smartsheet.com/b/form/61858f8fd6314326b8714f8b0c0e45ff
+
+Previous Notes on Steps (may be outdated now)
+
 * Host: Dr. Jonathan Chen, Physician Data Scientist, Hospital Medicine
 * Department Chair/Division Chief: Dr. Neera Ahuja
+* Clinic Manager / Administrator: ?
 * Address: 300 Pasteur Drive, Stanford, CA 94305
 
 2. Email Privacy Compliance (visitingobserver@stanfordhealthcare.org) and cc jonc101@stanford.edu:
