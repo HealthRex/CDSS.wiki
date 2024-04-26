@@ -26,7 +26,7 @@ I don't necessarily like the "solution" offered in the above video, but it does 
 Less is more. A poster isn't meant to stand alone (don't expect anyone to read it). It's meant to be your "banner ad" to prompt people walking by to ask you about it, and occasionally a visual prop you can point to while talking to them.
 
 [Example Poster](https://drive.google.com/file/d/0B01s8toiGe4NME5RV1Bna2wtVUU/view?usp=sharing)
-That I won a couple student research presentation awards with. Included in the Notes of the Poster is the "script" I used when presenting within 2-3 minutes. Note in particular how sparse the text is and that the emphasis is just on a couple figures I point to briefly in my presentation.
+That I won a couple student research presentation awards with. Download and view in PowerPoint as Google Slides seems to mess up the formatting. Note in particular how sparse the text is and that the emphasis is just on a couple figures I point to briefly in my presentation. Even more than the poster layout, look in the Notes of the Poster for a "script" I wrote and practiced to be able to present the content within 2-3 minutes (this is what poster judges will actually base most of their assessment on).
 
 
 
