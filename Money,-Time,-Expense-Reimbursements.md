@@ -1,11 +1,11 @@
 ## Personal Finance Primer (How to Make You All Millionaires)
-- Did you realize you have a second job (Financial Manager) that you are likely completely untrained for and making many common mistakes in?
-- How much does that fancy car or other luxury item _really_ cost you?
-- Start saving at 25 vs. saving MORE at 35?
-- Pay down debt or invest? Or both?
-- How will you react when your home and investments lose half of their value? (e.g., 2008-2009 financial crash)
-- How much total compensation are you getting from a job vs. your salary? How much do you take home vs. goes to taxes?
-- Roth IRA vs. 401k vs. regular (taxable) investment accounts?
+- Did you realize you have a second job that you are likely completely untrained for and making many common mistakes in? (Finance / Pension Manager)
+- How much does that fancy car or other luxury item _really_ cost you? (Opportunity Cost)
+- Start saving at 25 vs. saving MORE at 35? (Unintuitive Exponential Growth)
+- Pay down debt or invest? Or both? (Math vs. Human Behavior - Asset Allocation vs. Leverage)
+- How will you react when your home and investments lose half of their value? (e.g., 2008-2009 financial crash) (Risk Tolerance)
+- How much total compensation are you getting from a job vs. your salary? How much do you take home vs. goes to taxes? (Mental Accounting / Compartmentalization - Tax Optimization)
+- Roth IRA vs. 401k/403b vs. regular (taxable) investment accounts? (Tax Preferred Accounts)
 
 [Workshop Presentation](https://docs.google.com/presentation/d/1gBAgKhcLvD6Q-MLeP0yafDOUujaOAwhq/edit?usp=sharing&ouid=101546187336675740087&rtpof=true&sd=true)
 
@@ -56,7 +56,7 @@ Covers a good range of other questions such as...
   - If you have no idea as a trainee, at least just max out your Roth IRA every year and buy a low expense ratio total stock market index fund or target date retirement fund and forget about it. You can revisit and get fancier once you're out of training and earning more income to think about, but getting fancier is actually LESS likely to yield a better result.
     https://youtu.be/mW0HdLFXhRQ
 - Should I buy a house?
-  - As a trainee, almost certainly not. Even after you graduate and starting getting your first big paychecks, probably not immediately. There's enough likelihood you will move or change jobs shortly after starting your first one such that you should be sure you're going to stay in one place for many years before buying (otherwise you'll lose too much to the transaction costs of buying and selling property). Note that this doesn't mean you can't live in a house. Just means you may be better off renting frugally first. But you're just throwing away money on rent? True, but you also throw away money on transaction costs, property tax, mortgage interest, repairs and maintenance when you own. The money you save on those things could be invested elsewhere instead of your home.
+  - As a trainee, almost certainly not. Even after you graduate and starting getting your first big paychecks, probably not immediately. There's enough likelihood you will move or change jobs shortly after starting your first one such that you should be sure you're going to stay in one place for many years before buying (otherwise you'll lose too much to the transaction costs of buying and selling property). Note that this doesn't mean you can't live in a house. Just means you may be better off renting frugally first. But you're just throwing away money on rent? True, but you also throw away money on transaction costs, property tax, mortgage interest, repairs/maintenance and opportunity cost of capital when you own. The money you save on those things could be invested elsewhere instead of your home.
 
     Sensational but pointed commentary on why the house you live in is more of a consumption item that you're deciding to spend money on, and not a value generating asset/investment. https://youtu.be/-KhBRpKCfvQ?si=wRsb3QDnP8XCYB1e 
 
@@ -68,7 +68,7 @@ The above is all pretty simple and mundane, and completely NOT a get-rich-quick,
 Succinct essay summarizing many key principles.
 https://www.etf.com/docs/IfYouCan.pdf
 
-Building wealth is surprisingly simple (you've learned much harder things in your primary studies), but that doesn't make it easy. Requires income, a plan and systems. Even better to have automated "pay yourself first" systems to avoid decision fatigue and behavioral errors (that's why 401k/403k paycheck contributions and paying down mortgage debt into equity are such reliable methods).
+Building wealth is surprisingly simple (you've learned much harder things in your primary studies), but that doesn't make it easy. (Losing weight is also simple, but extremely hard, as it's driven more by our human behaviors.) Building wealth requires income, a plan and systems. Even better to have automated "pay yourself first" systems to avoid decision fatigue and behavioral errors (that's why 401k/403k paycheck contributions and paying down mortgage debt into equity are such reliable methods).
 
 
 ### Time vs. Money
