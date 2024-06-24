@@ -152,7 +152,6 @@ https://scholar.google.com/citations?view_op=top_venues&hl=en&vq=med_medgeneral
 
 
 
-# Drafts in Progress...
 # Nature, Science, Cell or die.
 Okay, but I’ve seen many people die on this road. I also think this is a false dichotomy.
 Aim high and broad whenever you can, but just about any valid work done should be published _somewhere_. It's a disservice to science overall to leave results unpublished, even if negative or incremental, as that knowledge will be lost and condemn others to repeat it.
@@ -320,6 +319,22 @@ Shana Lynch
 	 
 	This could be a nice follow-up to an article in the Washington Post:
 	https://www.washingtonpost.com/news/posteverything/wp/2018/10/05/feature/doctors-are-surprisingly-bad-at-reading-lab-results-its-putting-us-all-at-risk/?utm_term=.1511624cddeb
+
+
+## Social Media
+Can and should post your work as it comes out to social media (e.g., LinkedIn, X/Twitter) for additional exposure and potential to connect with others.
+
+Can be as simple as just posting a link to the article when it's out, but you'll get much better response with an image (e.g., graphical abstract or key results figure) and statement of the key conclusion/statement. If have the time, even better to have a few items in a row to outline describe the paper (for those who will read for 3 minutes, but won't read the whole paper).
+
+Some examples below (not perfect, but gets some ideas).
+
+https://x.com/jonc101x/status/1668132695573155840
+
+https://x.com/jyx_su/status/1791515982080675988
+
+https://x.com/jonc101x/status/1779877478124986586
+
+https://x.com/jonc101x/status/1760088082752401670
 
 
 ## Acknowledgements
