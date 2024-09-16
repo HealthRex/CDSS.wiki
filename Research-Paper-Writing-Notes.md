@@ -343,9 +343,8 @@ Be sure to acknowledge any funding sources in paper. They specifically look for 
 Dr. Chen has received research funding support in part by 
 - NIH/National Institute of Allergy and Infectious Diseases (1R01AI17812101)
 - NIH/National Institute on Drug Abuse Clinical Trials Network (UG1DA015815 - CTN-0136)
+- Stanford Bio-X Interdisciplinary Initiatives Seed Grants Program (IIP) [R12] [JHC]
 - Gordon and Betty Moore Foundation (Grant #12409)
-- Stanford Artificial Intelligence in Medicine and Imaging - Human-Centered Artificial Intelligence (AIMI-HAI) Partnership Grant
-- Google, Inc. Research collaboration Co-I to leverage EHR data to predict a range of clinical outcomes.
 - American Heart Association - Strategically Focused Research Network - Diversity in Clinical Trials
 - NIH-NCATS-CTSA grant (UL1TR003142) for common research resources.
 
