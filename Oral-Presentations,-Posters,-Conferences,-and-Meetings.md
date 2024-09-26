@@ -8,6 +8,7 @@ Avoid using oral presentations to transmit information / data / descriptions (e.
 - [Neil deGrasse Tyson's MasterClass](https://www.youtube.com/watch?v=iz42492xY20) - An incredibly well produced set of lessons on scientific communication and teaching to different audiences. This is valuable enough that I've paid for a lab subscription for people to watch. 
 - [Designing Effective Presentations](https://www.youtube.com/watch?v=Hp7Id3Yb9XQ) - Susan McConnell with extended discussion of designing slides for a scientific audience. Important foundational concepts, but just remember that your slides are NOT your presentation. 
 - [Biomedical Informatics Training Resources](https://dbds.stanford.edu/for-current-students/#presentations) - Resources collected by Stanford's Biomedical Informatics Training Program with tips on good presentations.
+- [Public Speaking Coach Resources](https://jdschramm.com/resource-hub/) - Resources provided by JD Schramm, who Stanford specifically hires to coach faculty to talk about their science in away that is accessible and compelling for broad (donor) audiences.
 
 - [Deliver Compelling Talks - Why, What, and How?](https://youtu.be/_RDjqWt67D8?si=2-B0YOl7-E4iL8R-) - Jonathan's talk to motivate everyone to enhance their own presentation skills.
 
