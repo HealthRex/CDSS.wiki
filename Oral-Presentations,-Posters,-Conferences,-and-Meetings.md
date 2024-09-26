@@ -1,5 +1,8 @@
 ## Thoughts on Giving Oral Presentations
+For better or worse, communication and public speaking skills are a major differentiating skill for career success.
+
 Content must be the core value of what you say, but the delivery and presentation often has the majority effect on people's perceptions. YOU are the presentation, not your slides -> Don't turn back to audience. Don't read slides. Try to get away from podium and walk around to talk *with* audience members.
+
 Avoid using oral presentations to transmit information / data / descriptions (e.g., lengthy description of methods or dense results tables, unless the novel method is itself the result). Use papers/writing for those details. Oral communication should be at the level of core ideas and storytelling. Just be able to answer the details if someone asks about them.
 
 
