@@ -25,7 +25,7 @@ More general tips
 - Never ask: "Did I answer your question?" Only two possible results. One is you did answer the question, so it's just wasting air time. Second is you still didn't answer their question, so you're trapped in an even more awkward spot. As the speaker, you should dominate the space and just break eye contact with the person and move on to the next.
 
 - [Example Movie Monologues and Speeches](https://youtube.com/playlist?list=PLfCoV9P9T0m4FQKG5tYfeZsRCQw-gIeF7&si=Ih0MaNTgOsEINeRb) - 
-If you need some more inspiration or want to practice delivering a compelling speech, try finding an existing speech or movie monologue you enjoy, and see how it feels to perform it. You should find that simply reading the words is  ineffective, unless you can back up the content with the belief and conviction to speak it.
+If you need some more inspiration or want to practice delivering a compelling speech, try finding an existing speech or movie monologue you enjoy, and see how it feels to perform it. You should find that simply reading the words is  ineffective, unless you can back up the content with the belief and conviction to speak it. Note that you can click on the description section of a YouTube video and "Show Transcript" to get the text to review and edit.
 
 # Preparing Poster Presentations
 [Scientific Poster Design Issues](https://www.youtube.com/watch?v=1RwJbhkCA58&feature=youtu.be)  
