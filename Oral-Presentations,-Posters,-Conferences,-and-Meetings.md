@@ -11,7 +11,7 @@ Avoid using oral presentations to transmit information / data / descriptions (e.
 - [Neil deGrasse Tyson's MasterClass](https://www.youtube.com/watch?v=iz42492xY20) - An incredibly well produced set of lessons on scientific communication and teaching to different audiences. This is valuable enough that I've paid for a lab subscription for people to watch. 
 - [Designing Effective Presentations](https://www.youtube.com/watch?v=Hp7Id3Yb9XQ) - Susan McConnell with extended discussion of designing slides for a scientific audience. Important foundational concepts, but just remember that your slides are NOT your presentation. 
 - [Biomedical Informatics Training Resources](https://dbds.stanford.edu/for-current-students/#presentations) - Resources collected by Stanford's Biomedical Informatics Training Program with tips on good presentations.
-- [Public Speaking Coach Resources](https://jdschramm.com/resource-hub/) [Communication Matters](https://jdschramm.substack.com/) - Resources provided by JD Schramm, who Stanford specifically hires to coach faculty to talk about their science in away that is accessible and compelling for broad (donor) audiences.
+- [Public Speaking Coach Resources](https://jdschramm.com/resource-hub/) - [Communication Matters](https://jdschramm.substack.com/) - Resources provided by JD Schramm, who Stanford specifically hires to coach faculty to talk about their science in away that is accessible and compelling for broad (donor) audiences.
 
 - [Deliver Compelling Talks - Why, What, and How?](https://youtu.be/_RDjqWt67D8?si=2-B0YOl7-E4iL8R-) - Jonathan's talk to motivate everyone to enhance their own presentation skills.
 
@@ -23,6 +23,9 @@ More general tips
 
 - Asked a question you don't know the answer to? It's okay to say "I don't know," but even better to redirect towards something you do know or something you can hypothesize. Try something like, That's a great question and suggestion. We haven't gotten to that phase of the work yet, but here's how I imagine tackling it... I'm not sure, that's somewhat of an open research question, but it does relate to XXX which makes me think of YYY... (politician's technique: 30 seconds later, people won't even remember what the question was. They'll just think that you said a bunch of stuff that sounded smart).
 - Never ask: "Did I answer your question?" Only two possible results. One is you did answer the question, so it's just wasting air time. Second is you still didn't answer their question, so you're trapped in an even more awkward spot. As the speaker, you should dominate the space and just break eye contact with the person and move on to the next.
+
+- [Example Movie Monologues and Speeches](https://youtube.com/playlist?list=PLfCoV9P9T0m4FQKG5tYfeZsRCQw-gIeF7&si=Ih0MaNTgOsEINeRb) - 
+If you need some more inspiration or want to practice delivering a compelling speech, try finding an existing speech or movie monologue you enjoy, and see how it feels to perform it. You should find that simply reading the words is  ineffective, unless you can back up the content with the belief and conviction to speak it.
 
 # Preparing Poster Presentations
 [Scientific Poster Design Issues](https://www.youtube.com/watch?v=1RwJbhkCA58&feature=youtu.be)  
