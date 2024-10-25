@@ -342,11 +342,11 @@ Be sure to acknowledge any funding sources in paper. They specifically look for 
 
 Dr. Chen has received research funding support in part by 
 - NIH/National Institute of Allergy and Infectious Diseases (1R01AI17812101)
+- NIH-NCATS-Clinical & Translational Science Award (UM1TR004921)
 - NIH/National Institute on Drug Abuse Clinical Trials Network (UG1DA015815 - CTN-0136)
 - Stanford Bio-X Interdisciplinary Initiatives Seed Grants Program (IIP) [R12] [JHC]
 - Gordon and Betty Moore Foundation (Grant #12409)
 - American Heart Association - Strategically Focused Research Network - Diversity in Clinical Trials
-- NIH-NCATS-CTSA grant (UL1TR003142) for common research resources.
 
 This research used data or services provided by STARR, STAnford medicine Research data Repository,” a clinical data warehouse containing live Epic data from Stanford Health Care (SHC), the University Healthcare Alliance (UHA) and Packard Children’s Health Alliance (PCHA) clinics and other auxiliary data from Hospital applications such as radiology PACS. The STARR platform is developed and operated by Stanford Medicine Research IT team and is made possible by Stanford School of Medicine Research Office. 
 
