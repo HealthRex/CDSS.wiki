@@ -345,6 +345,7 @@ Dr. Chen has received research funding support in part by
 - NIH-NCATS-Clinical & Translational Science Award (UM1TR004921)
 - NIH/National Institute on Drug Abuse Clinical Trials Network (UG1DA015815 - CTN-0136)
 - Stanford Bio-X Interdisciplinary Initiatives Seed Grants Program (IIP) [R12] [JHC]
+- Stanford Institute for Human-Centered Artificial Intelligence (HAI)
 - Gordon and Betty Moore Foundation (Grant #12409)
 - American Heart Association - Strategically Focused Research Network - Diversity in Clinical Trials
 
