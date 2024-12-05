@@ -46,6 +46,7 @@ That I won a couple student research presentation awards with. Download and view
 - AMIA Clinical Informatics (Papers due November, conference May)
 - Pacific Symposium Biocomputing (Papers due August, conference January)
 - Stanford Big Data in Precision Health (Internal Abstracts, conference May) 
+- CHIL (Submissions due February, Conference in June)
 
 ## AI / Machine Learning
 - NeurIPS Healthcare Workshop? (Extended) Abstracts due in September
