@@ -357,8 +357,9 @@ The content is solely the responsibility of the authors and does not necessarily
 # (Financial) Conflict of Interest Statements
 Jonathan H. Chen 
 - Co-founder of Reaction Explorer LLC that develops and licenses organic chemistry education software.
-- Paid consulting fees from Sutton Pierce, Younker Hyde MacFarlane, and Sykes McAllister as a medical expert witness.
+- Paid medical expert witness fees from Sutton Pierce, Younker Hyde MacFarlane, and Sykes McAllister.
 - Paid consulting fees from ISHI Health.
+- Paid honoraria or travel expenses for invited presentations by Cozeva and many industry conferences, academic institutions, and health systems.
 
 # Preparing IRB protocols
 
