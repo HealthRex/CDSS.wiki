@@ -39,7 +39,9 @@ Previous Notes on Steps (may be outdated now)
 
 
 # EPIC Access For Researchers
-Students/researchers may find it useful to gain access to EPIC environments for projects that involve chart-review, CDSS implementation, or for a better understanding of what EHR data looks like from a clinician's perspective.  Students and researchers can request EPIC access through the process outlined below. 
+Students/researchers may find it useful to gain access to EPIC environments for projects that involve chart-review, CDSS implementation, or for a better understanding of what EHR data looks like from a clinician's perspective.  Students and researchers can request EPIC access through processes outlined below. 
+
+One simple way may be to request access to the [Epic Cosmos](https://med.stanford.edu/starr-tools/other-resources/cosmos.html) database system, which in turn will require the creation of an SID.
 
 If you are requesting access for an individual already within the SHC system, navigate to the website linked [here](https://stanfordhc.service-now.com/esm?id=sc_category&sys_id=c54f96cd2b337500972cc71317da1511&catalog_id=-1) and click on the Access Request.  Specify whether you are requesting access for yourself or another individual, click the EPIC checkbox and submit the request. 
 
