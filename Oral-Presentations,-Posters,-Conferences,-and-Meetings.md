@@ -15,6 +15,8 @@ Avoid using oral presentations to transmit information / data / descriptions (e.
 
 - [Deliver Compelling Talks - Why, What, and How?](https://youtu.be/_RDjqWt67D8?si=2-B0YOl7-E4iL8R-) - Jonathan's talk to motivate everyone to enhance their own presentation skills.
 
+- [List of YouTube Video Resources](https://www.youtube.com/playlist?list=PLfCoV9P9T0m7_l4CA93IgloOBqvIm7ZPs) - Collection of different video resources I've found valuable including a few iterations of my own workshops.
+
 More general tips
 - Arresting Opening: Immediately start with a compelling story or motivation. NOT with reading your name, affiliation, and title. Imagine watching a blockbuster movie. It doesn't start with a long scroll of the credits. It starts with an action scene to get you excited and engaged. Once you have them hooked, you can then breathe for agenda, structure, etc.
 - If leave a last slide on screen, try to have a brief graphical abstract of your subject. Will remind people of what they wanted to ask about.
