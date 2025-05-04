@@ -93,6 +93,49 @@ FYI: All of the above should be considered for educational entertainment purpose
 
 
 
+# Being/Getting Paid for Speaking/Presentations
+Not an expectation for anyone, but a natural part of an academic job is to communicate your results and teach others about complex topics.
+If you do this well enough, eventually organizers may want to book you (and pay you) to present at conferences and other venues.
+
+I haven't fully organized my thoughts on this topic, but below is adapted from some notes I shared with current/former fellows who were navigating this and trying to figure out how much to charge.
+
+
+For academic conferences, won't get paid so much, but can reasonably expect 4 figures + travel.
+For medical school / hospital grand rounds / education type programs, I've usually been offered $600-$1,000 without even asking.
+If it's some place local that I can drive to, I'm happy enough with $1,000, and I'll often do for free if it's virtual or easy to get to and back and for some non profit purpose.
+If it's a for-profit company then should easily be multiple thousands depending on setting.
+I was once offered $6k by Adobe to give a talk, but I blew it because had a schedule conflict.
+I've been paid $3k for guest talk at a medical retreat + resort. Given how quickly they agreed, I probably underbid.
+For a private hospital group (Hoag) they invited and said their speaker budget was $5k. I said I would take it and even deal with travel myself. They were so happy with the result that they invited me back to do it again for $5k.
+I've had a goal to get paid five figures for my AI in Medicine talk. A speaker agency contacted me in 2024 and did offer $12k for some company convention, but I got greedy, asked for $15k, and they ghosted me.
+Another corporate company hosting a summit saw our research featured in NY times and agreed to $15k just in 2025.
+I got invited by a medical society for special lecture after they saw/heard about my well honed presentation. They said default budget was $1,500+ travel. I said if they could make it $5k I would go, if not, I would recommend other names. They agreed.
+
+I'm making these heuristics up, but some minimums I now look for as of 2025.
+Note that these are for myself. The standards would be completely different for a trainee. 
+- Local stuff: Free to $1k fine.
+- Fly somewhere same day, $2-3k
+- Fly somewhere and need to spend a night, $5k
+- Fly across country and need to spend 2+ nights, $10k+.
+(I also consider other value, such as when I presented at HIMSS for $2k to get more visibility and video that I use to propagate further. It was also in Orlando, and thought I could use it as an excuse to go to Disney World with family. Turns out they couldn't make it, so missed opportunity.)
+
+
+For for-profit companies, I would ask for double or triple and even more if they want additional customization or prep work.
+From my perspective, I use $500+/hr as something being worth extra consulting time.
+From their perspective, if you deliver a high-value 1 hour session for 100 people, the value of the "ticket" per person is easily worth it.
+
+At this point, I'm pricing at a level so that some people will say no. I've been doing so many talks such that the travel has been too exhausting and impeding regular work.
+Go look at some speaker bureaus, it's not totally crazy. There are people who charge $50k to six figures.
+https://speakabout.ai/speakers
+Early on, you may want to price just to get booked to gain the experience to refine your product (presentation). As long you're being paid something that is more than you've ever gotten before, just take it and set a new bar for yourself. Do such a great job presenting that it triggers other people to invite you to the next thing. (Assuming you even like public speaking.) 
+This is a pretty good and practical book if you were so interested in developing this.
+https://www.akadrewdavis.com/product/the-referable-speaker-andrew-davis-michael-port
+
+If you read the "Referrable Speaker book" it's pretty good and short. I like the principles it has. It's not about flashy marketing. It's about creating one particularly strong and valuable workshop/presentation.  What you want is each time you do it, it's SO good that 2+ people in the audience refer/book you for the next thing, triggering a snowball that grows as big as you want it to
+
+I often don't charge at all for Stanford affiliated things (including my magic shows), but depends on setting and prep needed.
+If they won't name first price, I'll throw out one based on the above structures. But I've learned not to negotiate back and forth (one place was about to pay me $12K and then I asked for more, and they ghosted me).
+
 # Resources and Reimbursement
 
 ### Laptop
