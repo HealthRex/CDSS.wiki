@@ -108,7 +108,7 @@ I haven't fully organized my thoughts on this topic, but below is adapted from s
 - I've been paid $3k for guest talk at a medical retreat + resort. Given how quickly they agreed, I probably underbid.
 - For a private hospital group in SoCal, they invited me and said their speaker budget was $5k. I said I would take it and even deal with travel myself. - They were so happy with the result that they invited me back to do it again for another $5k.
 - I had a goal to get paid five figures for my AI in Medicine talk. A speaker agency contacted me in 2024 and did offer $12k for some company convention, but I got greedy, asked for $15k, and they ghosted me.
-- Another corporate company hosting a summit saw our research featured in NY times and agreed to $15k just in 2025.
+- Another corporate company hosting a summit saw our research featured in NY times and agreed to $15k just in 2025. After the session, the organizers were very happy with the result and told me I was undercharging.
 
 If you look at some speaker bureaus, it's not totally crazy. There are people who charge $50k to six figures.
 https://speakabout.ai/speakers
@@ -127,19 +127,19 @@ Note that these are for myself. The standards would be completely different for 
 - Fly somewhere same day, $2-3k
 - Fly somewhere and need to spend a night, $5k
 - Fly across country and need to spend 2+ nights, $10k+.
-(I also consider other value, such as when I presented at HIMSS for $2k a few years ago to get more visibility and a video recording that I use to propagate further to groups likely interested. It was also in Orlando, and thought I could use it as an excuse to go to Disney World with family. Turns out they couldn't make it, so didn't work quite as well as I had hoped.)
+(I also consider other value, such as when I presented at HIMSS a few years ago to get more visibility and a video recording that I use to propagate further to groups likely interested. It was also in Orlando, and thought I could use it as an excuse to go to Disney World with family. Turns out they couldn't make it, so didn't work quite as well as I had hoped.)
 
 
-For for-profit companies, I would ask for double or triple and even more if they want additional customization or prep work.
+For for-profit companies, I would ask for double or triple or more if they want additional customization or prep work.
 The above minimums are assuming I can walk in with one of my well-honed talks in the can, ready to deploy.
 Producing a new talk, session, or workshop is a substantial effort. Easily 10-20+ hours to prepare a new 1 hour session.
-From my perspective, I use $500+/hr as something being worth extra consulting time.
+I use $500+/hr as a benchmark for something being worth extra consulting time.
 From their perspective, if you deliver a high-value session for 100 people, the "ticket price" per person is still easily worth it for large groups.
 
 At this point, I'm pricing at a level so that some people will say no. I've been doing so many talks such that the travel has been too exhausting and impeding regular work.
 Early on, price may be less important than getting booked to gain the experience to refine your product (presentation). As long you're being paid something that is more than you've ever gotten before, just take it and set a new bar for yourself. Do such a great job that it triggers others to invite you to the next thing. (Assuming you even like public speaking.) 
 
-The "Referrable Speaker book" it's pretty good and practical book if you are interested in developing this. I like the principles it has. It's not about flashy marketing. It's about creating *one* particularly strong and valuable workshop/presentation.  What you want is each time you do it, it's SO good that 2+ people in the audience refer/book you for the next thing, triggering a snowball that grows as big as you want it to
+The "Referrable Speaker" is a good and practical book if you are interested in developing this. I like the principles it has. It's not about flashy marketing. It's about creating *one* particularly strong and valuable workshop/presentation.  What you want is each time you do it, it's SO good that 2+ people in the audience refer/book you for the next thing, triggering a snowball that grows as big as you want it to
 https://www.akadrewdavis.com/product/the-referable-speaker-andrew-davis-michael-port
 
 
