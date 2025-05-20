@@ -163,6 +163,16 @@ There are internal IRT request methods (linked below), but they have often been 
 ### Other Purchases
 For other work-related purchases (e.g., extra monitor for desk, office chair, software licenses, etc.), probably easiest to just find the thing you want on the web and email the link to the admin staff to purchase for you. This way you won't have to incur a credit card charge and be stuck waiting potentially months to get reimbursed. Just CC me on the request so I can confirm the appropriate charge account, and make sure the items are delivered to the office (not home) to make it clear they are business (not personal) expenses.
 
+Some heuristics to consider on whether you should spend money on something research-related:
+- $100, just do it, you don’t even really need to ask me
+- $1,000, let me know, but should be very doable if it’s related to our work.
+- $10,000, we could do it, but need to talk about it to plan how to make it work.
+- $100,000, we can’t do it unless we get a grant or other funding for it.
+
+As another heuristic, it costs ~$100,000 per research paper that comes out (mostly people's salaries/stipends).
+With that perspective, you can see why spending another $1,000 to enable a good study is easily justifiable.
+You should still go through the admins first if planning an expense. If you don't document it in the right way (e.g., put it on someone else's credit card or a gift card), you will get hassled (and maybe blocked) in the reimbursement processes after the fact.
+
 ### Stanford Medicine Box
 For undergraduates or those with previous Stanford University Box accounts, you will need to convert to a Stanford Medicine Box. To do so, opt-in to Stanford Medicine Box via this form here: http://med.stanford.edu/box/opt-in.html
 
