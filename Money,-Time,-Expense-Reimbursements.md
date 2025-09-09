@@ -177,7 +177,7 @@ Still go through the admins first if planning an expense. If you don't document 
 For undergraduates or those with previous Stanford University Box accounts, you will need to convert to a Stanford Medicine Box. To do so, opt-in to Stanford Medicine Box via this form here: http://med.stanford.edu/box/opt-in.html
 
 ### Conferences / Travel
-If you want to attend a conference, the lab will generally cover expenses if you get a first author paper or oral presentation accepted at the conference (or have "credit" from a recent first author paper published in a journal).
+If you want to attend a conference, the lab will generally cover expenses if you lead a first author paper or oral presentation accepted at the conference (or have "credit" from a recent first author paper published in a journal).
 If you get a paper accepted at a conference, you're also in a very strong position to find a (student) travel award to cover expenses.
 
 Stanford policy is that any travel expenses (airfare, hotel) have to be booked through internal systems (you're not supposed to just book a hotel online yourself).
@@ -189,6 +189,17 @@ https://web.stanford.edu/group/fms/fingate/docs/certification_student.pdf
  
 3) After your trip/conference, email our admin support (see group website) and copy Jonathan with line items and a total expense to be reimbursed.
 
+If you end up staying longer than the conference dates on travel for personal reasons, be sure to coordinate with admin team up front, as it will limit what flights and nights you can be reimbursed for. They need to capture flight comps for the travel plans:
+
+Flight comps should be: 
+
+•	Leaving the day before the conference starts 
+
+•	Directly from the Bay Area to the conference location 
+
+•	Leaving the day the conference ends (if not possible to leave that evening, show why) 
+
+•	Directly back to the Bay Area 
 
 ### Publication Expenses
 If you get a paper accepted for publication with an option for Open Access, generally okay and better for us to just pay for Open Access (increases accessibility and citations) in the vain of open science practices.
