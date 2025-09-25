@@ -322,19 +322,44 @@ Shana Lynch
 
 
 ## Social Media
-Can and should post your work as it comes out to social media (e.g., LinkedIn, X/Twitter) for additional exposure and potential to connect with others.
+Can and should post your work as it comes out to social media (e.g., LinkedIn, X/Twitter, BlueSky) for additional exposure and potential to connect with others.
 
-Can be as simple as just posting a link to the article when it's out, but you'll get much better response with an image (e.g., graphical abstract or key results figure) and statement of the key conclusion/statement. If have the time, even better to have a few items in a row to outline describe the paper (for those who will read for 3 minutes, but won't read the whole paper).
+Can be as simple as just posting a link to the article when it's out, but you'll get much better response with a few tips:
+
+(1) Include a provocative image / screenshot with a click-bait question or title
+Don't say, "I'm excited to share our latest work on XXX." This serves you, rather than serves the reader.
+Doing so will mostly just get some of your friends to Thumbs Up and comment, "Congratulations," without ever even reading the paper.
+
+Mention a big name, company, or other for significance signaling and then throw a grenade on the floor with a provocative question:
+"Who's to blame, doctors or patients, for the problem with XXX?"
+"What is worth learning anymore now that AI can do XXX?"
+
+When people see this, it triggers them to not just want to read, but to respond and give their opinion on XXX.
+
+(2) Don't include links in the main post
+Non-intuitive, but the social media algorithm will deprioritize such posts, because they want to discourage people from clicking on links that will take them away to different sites.
+Instead, include link to the article in your first comment/follow-up to the main post.
+
+(3) Include a few more follow-up comments/posts with graphical summary of related items or key points that outline the paper (for those who will read for 3 minutes, but won't read the whole paper).
+
+(4) Tag relevant people in the post
+Use @ symbol to identify them where possible. It ensures it will show up in their feed.
+Co-authors and collaborators are the obvious people to tag, but you might also tag other prominent people who would be interested.
+Maybe ask them explicitly to comment. If you get an Andrew Ng, Ethan Mollick, Eric Topol or similar to comment and post about your study, it will draw many more thousands of readers.
+
+(5) Engage with follow-up if people comment or respond to the post
+Beyond a thumbs up / heart, try commenting back a provocative thought in response.
+Shows active engagement and discussion on the topic that will encourage algorithm to share with more people.
 
 Some examples below (not perfect, but gets some ideas).
+
+https://www.linkedin.com/posts/jonathan-h-chen_in-a-recent-interview-bill-gates-said-that-activity-7375972847929733120-UCaW
+
+https://www.linkedin.com/posts/ethan-goh_himss25-ugcPost-7303926491254259712-YULG
 
 https://x.com/jonc101x/status/1668132695573155840
 
 https://x.com/jyx_su/status/1791515982080675988
-
-https://x.com/jonc101x/status/1779877478124986586
-
-https://x.com/jonc101x/status/1760088082752401670
 
 
 ## Acknowledgements
