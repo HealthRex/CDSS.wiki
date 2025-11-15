@@ -156,20 +156,53 @@ https://scholar.google.com/citations?view_op=top_venues&hl=en&vq=med_medgeneral
 Okay, but I’ve seen many people die on this road. I also think this is a false dichotomy.
 Aim high and broad whenever you can, but just about any valid work done should be published _somewhere_. It's a disservice to science overall to leave results unpublished, even if negative or incremental, as that knowledge will be lost and condemn others to repeat it.
 
-# First, middle, last and “co-first authorships”
+# Negotiating First, middle, last and “co-first authorships”
 You primarily want first authorships. Your PI primarily wants last authorships. Any other middle authorship is credited substantially less (but also bad if you have zero middle authorships, because it makes you look like a jerk who doesn't work well with others).
-
-"Co-first authorship" can help in some cases, but is somewhat fake (especially if list 3+ people as co-first). At the end of the day, the article is going to be referenced and indexed in PubMed as "Chen et al." With enough material, maybe you can produce two papers where the two co-first authors swap positions for a computational vs. clinical venue, but no guarantees. Being a co-first author on a paper is still strong for your own CV/resume, as you can describe it respectively on your job and promotion applications.
-
-Either way, just make sure these choices and expectations are clear early on to minimize drama and disputes at the last minute. If I know I will be a middle author at the outset, I don't mind as long as I know, because then I will respectively throttle the amount of effort and attention I can credibly contribute to the project.
-
-Guidance on who/what qualifies for authorship:
-http://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html
 
 Completely made-up publication distribution that should work reasonably well:
 - 50%+ primary research articles (first or last author)
 - 25% middle author articles
 - <25% perspective, reviews, editorials, etc.
+
+There are ICJME standards and in the CITI training on responsible conduct of biomedical research, there are established norms for authorship. 
+It shouldn’t be just whatever any one or few people feel like. 
+https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html
+
+Key principle: Do not misinterpret authorship (positions) as a privilege, prize, reward, or recognition. 
+What it should reflect is acceptance of responsibility.
+Rather than asking for authorship credit, one should ask what work and responsibility you can take on to justify that credit. 
+If you want an anchor (co-first or co-last) authorship position, you should never say you are too busy if asked to work on it. 
+If you are unsure about the source, reliability, or quality of the research data being published, you should strongly consider whether or not you want to accept the responsibility.
+If the paper turned out to have errors and had to be retracted, would you stand behind it, or would you say, oh sorry, I didn’t actually know anything about it. Not a very satisfactory answer.
+
+See how well that worked out for our former Stanford president. 
+https://stanforddaily.com/2023/12/31/blockbuster-alzheimers-paper-retracted-by-former-stanford-president-after-a-decade-of-resistance/
+
+Situation was even worse for a scientist in Japan. 
+https://www.theguardian.com/science/2014/aug/05/stem-cell-scientist-found-dead-in-wake-of-research-paper-scandal
+
+
+Ideally discuss early on with tentative anchor authors the plans for a paper. Circumstances can change, but I strongly recommend avoiding renegotiation of terms after the fact. This compromises trust, which will cripple effective working relationships. The conversation at the finish line should not be… Hey, I now think I’ve done a lot more work so should deserve more credit and others should be demoted. The conversation should be weeks/months beforehand, Hey, as co-first author, can you jump in and take on more of this part of the work? Or, Hey, if you can’t, is it okay if I run with it but as the sole first-author? This puts the person in a position to choose work or attribution (or look like a jerk if they say they only want attribution without work).
+
+Coordination, consensus building, conflict resolution are all obnoxious yet essential skills that will serve you far better than waiting for an authority figure to make a proclamation on how it should be (and far better than the glory of any one publication).
+
+Atul Butte would say “credit is infinitely divisible,” so better to get more credit/attribution to people. This is good, but beware of opposite principle. If we get extra attribution/authorship to some people, what about the rest of the middle author (or non-author) people? Are we short-changing them? Thus, we can’t arbitrarily gift extra credit to people either. You might think you’re being nice to them, but consider if you’re actually being cruel to everyone else. 
+
+For someone who is the first-first author of paper, there’s really nothing more to worry about. 
+For better and worse, people will just refer to the “First-first author name et al.” paper. You have essentially nothing to lose from having other co-first authors (unless there were 10 of them).
+For formal academic job applications and promotions, you are able to explicitly state what your contribution is to each paper to clarify how much it mattered. This is generally only needed for papers where you are not first or last author, as it’s hard to tell the difference for the pile in the middle. If you are first-first author, no one should doubt that you were the primary contributor and driver of the work.
+
+Setting up data, supporting analysis, contributing ideas can all be good co-authorship contributions. To be a co-first author vs. second author however, I would ask a pointed question:
+How many paragraphs of the manuscript were written? How many figures were produced? If >1 page of text and >1 figure, that would be a compelling basis to identify as a co-first author. If less than that, probably better matches a second/middle author designation. 
+
+
+Finite/Limited Resource mindset: I have to get more credit on this paper. 
+
+Growth/Unlimited Mindset: Let’s crank out so many great papers together that we all win more.
+
+
+
+
 
 ## Gold open access publishing?
 As long as your study is valid and you pay $3,000+ open access publishing fee, you should get published, without judgement on the impact or novelty of the study. In my evaluation notes above, I interpret this to mean that the paper must have Clarity and Correctness, even if it's not Compelling. Usually a last resort, but a backup option if there's no one left to drive the effort for a major overhaul of the project/paper and we just need to get the work already done out the door.
