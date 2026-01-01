@@ -68,7 +68,7 @@ Rough order I try to tackle writing a paper:
 - Discussion:
   - Lead with a summary of the most important findings in the Results followed by your interpretation of the _implications_ of your findings. So you found that X is greater than Y. What does that _mean_ for the world at large?
   - Limitations: Essential section to illustrate an understanding of how issues could alter your study conclusions. Try to end with an up-spin of how you mitigated those risks with replication, sensitivity analysis, external references, or ongoing work. This is great to proactively intercept reviewer critiques, but don't try to address every possible critique in advance. There are hundreds of limitations and issues with every study, and you could spin your wheels trying to proactively address things that no one cares about. If you’re not sure what issues reviewers will care about, you can just ask them (i.e., submit the paper).
-  - Future Directions? Don’t bother. Nobody cares what you promise you _might_ do in the future, unless it helps them understand the point of your current work. Just report on what you actually did do, and an intelligent reader will decide for themselves if there’s anything worth doing next.
+  - Future Directions? Don’t bother. Nobody cares what you promise you _might_ do in the future, unless it helps them understand the point of your current work. Just report on what you actually did do, and an intelligent reader will decide for themselves if there’s anything worth doing next. Creates risk if you describe (more) important things that you didn't get to as "future work." Editor/reviewer can complain about how that future work sounds much more important. Why don't you go finish it first and then come back when you're ready to publish that? What you've done so far needs to be able to stand on its own.
 - Conclusion: 
   - End with a brief one to two sentence statement that _directly answers_ the Objective statement/question.
   - Do NOT overreach. Common reason to kill a paper in peer review is if the conclusions do not entail from the results.
@@ -114,15 +114,15 @@ Rough order I try to tackle writing a paper:
 	[Corresponding Author Contact Info]
 ```
 
-# Writing like Coding
+# Writing like Coding 
 Every section and sentence in a paper should be like lines of code in a computer program. A deliberate logical flow of dependencies from one to another. You cannot just add or remove random lines of code in a program where they don’t make sense, nor can you include them out-of-order. Try to “execute” every sentence of the paper in your reader’s brain to precisely mind control them towards the specific conclusion you want.
 
-# Editing - Subtractive Design
+# Editing - Subtractive Design 
 Once you’ve got a whole draft down, go back and ruthlessly cut down and rewrite everything. Many specific tips you can pick up such as avoid adverbs (just state the facts), rewrite sentences with 2+ commas, use parallel construction to simplify repetitive phrases, and more from references like [Strunk and White’s The Elements of Style](http://www.jlakes.org/ch/web/The-elements-of-style.pdf) for vigorous writing that has no unnecessary words or sentences. A simple unifying heuristic that helps me:
 
 **Rewrite as if you have to pay $1 for every word that ends up in your manuscript.** (Not far from the truth given open access publication fees these days!) This will prompt you to make every important point you need to make, and nothing else, using the fewest words possible. Ruthlessly kill any fluff or tangents, and all that’s left will be highly concentrated with meaning. An odd analogy, but I enjoyed this article about video game design: http://www.sirlin.net/articles/subtractive-design
 
-# Evaluation Goals: Clear then Correct then Compelling
+# Evaluation Goals: Clear then Correct then Compelling 
 A nice video with general tips of emphasis for reviewing research papers (https://www.acpjournals.org/journal/aim/reviewers). 
 When writing and reviewing code, I care less about cool functions or minor tweaks for efficiency while I care most about readability and maintainability. If no one can understand, use, or modify your code, then nothing else is going to matter when your codebase eventually stagnates and dies. By analogy, I evaluate papers and presentations in order by:
 1. Clear: If a reader cannot understand what’s happening, then nothing else is going to matter. They won’t even be able to evaluate or comment on the other elements.
@@ -219,19 +219,30 @@ Computational fields are way ahead of the curve here in adopting pre-prints as f
 https://twitter.com/IAmSamFin/status/1176835504739880962?s=20
 
 # Tools
-- Collaborative Editing
+- Collaborative Editing 
   [ ] Google Docs - Overleaf for Latex
   I've pretty much dropped Microsoft Word at this point because the collaborative editing and commenting features of Google Docs makes it so much easier to work with teams (even though it makes it harder to manage figures and line art).
 
-- Reference Management
+- Reference Management 
   [ ] PaperPile, Mendeley, Papers, etc. (http://naepub.com/writing-basics/2016-26-4-4/)
   Setup an account with one of these ASAP. Don't ever waste your time trying to manually construct a bibliography.
   Whenever you read even the abstract of an article, just add it to your database. Very often I've otherwise been caught wanting to reference some number of finding I remember reading about a few months ago, but I just can't remember what the article name was.
 
-- Figure / Table Management
+- Figure / Table Management 
   [ ] Many journal submission formats want them as separate files
   [ ] Keep line art (e.g., graphs/charts) in vectorized graphics format (e.g., eps, svg, wmf/emf). 
       This keeps them looking clean when printing out or zooming in.
+
+- AI Drafting and Reviewing 
+AI cannot be a co-author on a paper (since it cannot take responsibility), but matter of fact now that people can, will, (and perhaps should) use it to improve the quality and efficiency of scientific writing.
+
+Brave new world, so hard to give precise advice. If don't know how to start, consider just taking the sections out of a research reporting guideline (e.g., TRIPOD, RECORD, SQUIRE) and then just stream-of-consciousness blast out (in transcribed verbal or typed out form) outline answers for all of those questions/parts of the paper structure. Then ask AI to reorganize into a more properly organized and written paper outline. Then come back to fill in, tweak, and edit specifics to ensure accuracy and matches your style.
+
+When you have a more whole draft, you can even use AI tools to act as a virtual peer reviewer to get accelerated feedback to keep refining before using up the time for a formal submission.
+https://paperreview.ai/
+
+
+
 
 ## Scientific Writing vs. Perspective/Opinion vs. Speaking/Sales Pitch
 Colloquial phrases you can get away with in speech generally do not belong in scientific writing. 
