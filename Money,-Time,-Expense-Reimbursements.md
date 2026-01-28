@@ -171,7 +171,9 @@ Heuristics to consider on whether you should spend money on something research-r
 
 It costs ~$100,000 per research paper that comes out (mostly people's salaries/stipends).
 With that perspective, you can see why spending another $1,000 to enable a good study is easily justifiable.
-Still go through the admins first if planning an expense. If you don't document it in the right way (e.g., put it on someone else's credit card or a gift card or on your personal email or home address), you will get hassled (and maybe blocked) in the reimbursement processes after the fact.
+Still confirm with admins if planning an expense. If you don't document it in the right way (e.g., put it on someone else's credit card or a gift card or on your personal email or home address), you will get hassled (and maybe blocked) in the reimbursement processes after the fact.
+
+For online services (e.g., ChatGPT, Claude Code, PaperPile, etc.), recommend setting lab/group accounts and just get yourself added as a user/member. Allows for consolidation of reimbursement paperwork (otherwise you'll have to haggle with admin processes over $30 bills).
 
 ### Stanford Medicine Box
 For undergraduates or those with previous Stanford University Box accounts, you will need to convert to a Stanford Medicine Box. To do so, opt-in to Stanford Medicine Box via this form here: http://med.stanford.edu/box/opt-in.html
