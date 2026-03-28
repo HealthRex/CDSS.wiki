@@ -68,7 +68,7 @@ The above is all pretty simple and mundane, and completely NOT a get-rich-quick,
 Succinct essay summarizing many key principles.
 https://www.etf.com/docs/IfYouCan.pdf
 
-Building wealth is surprisingly simple (you've learned much harder things in your primary studies), but that doesn't make it easy. (Losing weight is also simple, but extremely hard, as it's driven more by our human behaviors.) Building wealth requires income, a plan and systems. Even better to have automated "pay yourself first" systems to avoid decision fatigue and behavioral errors (that's why 401k/403k paycheck contributions and paying down mortgage debt into equity are such reliable methods).
+Building wealth is surprisingly simple (you've learned much harder things in your primary studies), but that doesn't make it easy. (Losing weight is also simple, but extremely hard, as it's driven more by our human behaviors.) Building wealth requires income, a plan and systems. Even better to have automated "pay yourself first" systems to avoid decision fatigue and behavioral errors (that's why 401k/403b paycheck contributions and paying down mortgage debt into equity are such reliable methods).
 
 
 ### Time vs. Money
