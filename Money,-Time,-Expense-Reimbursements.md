@@ -1,4 +1,4 @@
-## Personal Finance Primer (How to Make You All Millionaires)
+## Personal Finance Primer (How to Make You a Millionaire)
 - Did you realize you have a second job that you are likely completely untrained for and making many common mistakes in? (Finance / Pension Manager)
 - How much does that fancy car or other luxury item _really_ cost you? (Opportunity Cost)
 - Start saving at 25 vs. saving MORE at 35? (Unintuitive Exponential Growth)
@@ -38,6 +38,14 @@ https://www.bogleheads.org/wiki/Prioritizing_investments
 - Reddit Personal Finance Guide and Flowchart 
 Denser guide covers more scenarios and decision points. 
 https://www.reddit.com/r/personalfinance/wiki/commontopics/
+
+1 - Emergency Fund (3-6 months living expenses in cash / savings)
+2 - Employer Match (free money)
+3 - High-Interest Debt (>6% Interest)
+4 - Roth IRA / Tax-Advantaged (e.g., 401k/403b) Investing
+5 - Regular Taxable Brokerage/Investing
+6 - Low-Interest Dept Optimization
+
 
 ### Broader FAQ
 A broader FAQ intended for physicians, but applicable to any who will end up with a high income job after years of training. 
@@ -97,7 +105,7 @@ FYI: All of the above should be considered for educational entertainment purpose
 Not an expectation for anyone, but a natural part of an academic job is to communicate your results and teach others about complex topics.
 If you do this well enough, eventually organizers may offer to pay you to present at conferences and other venues.
 
-I haven't fully organized my thoughts on this topic, but below is adapted from some notes I shared with current/former fellows who were navigating this and trying to figure out how much to charge.
+I haven't fully organized my thoughts on this topic, but below is adapted from some notes I shared with current/former fellows who were navigating this and trying to figure out how much to charge once they started getting invited for talks as fellows/junior faculty.
 
 
 - For academic conferences, won't get paid so much, but can reasonably expect 4 figures + travel.
@@ -110,13 +118,13 @@ I haven't fully organized my thoughts on this topic, but below is adapted from s
 - I had a goal to get paid five figures for my AI in Medicine talk. A speaker agency contacted me in 2024 and did offer $12k for some company convention, but I got greedy, asked for $15k, and they ghosted me.
 - Another corporate company hosting a summit saw our research featured in NY times and agreed to $15k just in 2025. After the session, the organizers were very happy with the result and told me I was undercharging.
 
-If you look at some speaker bureaus, it's not totally crazy. There are people who charge $50k to six figures.
+If you look at some speaker bureaus, it's not totally crazy. There are people who charge $50k to $100k+.
 https://speakabout.ai/speakers
 
 You don't have to produce a dedicated landing page to describe services you offer, but having sample videos online is critical for prospective organizers to decide whether or not you would be a good match to hire. (When I organize conferences and symposia and consider guest speakers, I very explicitly look for any online video of them presenting to make sure they won't be a dud that will be boring or tedious to listen to.)
 https://www.healthrexlab.com/request-speaker
 
-I got invited by a medical society for special lecture after they heard about my well honed presentation (and saw my recordings on YouTube to confirm that it would be a good session). They said default budget was $1,500+ travel. I said if they could make it $5k I would go, if not, I would recommend other names. They agreed.
+I got invited by a medical society for special lecture after they heard about my well honed presentation (and saw my recordings on YouTube to confirm that it would be a good session). They said default budget was $1,500+ travel. I said if they could make it $5k I would go, if not, I would recommend other names. They came up with the money, so I flew out.
 
 Another colleague invited me to present and chair a conference session out of state.
 They offered registration and travel expenses, but at this point, I've largely decided I won't travel without additional fee (takes too much work time otherwise).
@@ -137,13 +145,14 @@ I use $500+/hr as a benchmark for something being worth extra consulting time.
 From their perspective, if you deliver a high-value session for 100 people, the "ticket price" per person is still easily worth it for large groups.
 
 At this point, I'm pricing at a level so that some people will say no. I've been doing so many talks such that the travel has been too exhausting and impeding regular work.
-Early on, price may be less important than getting booked to gain the experience to refine your product (presentation). As long you're being paid something that is more than you've ever gotten before, just take it and set a new bar for yourself. Do such a great job that it triggers others to invite you to the next thing. (Assuming you even like public speaking.) 
+Early on, price may be less important than getting booked to gain the experience to refine your product (presentation). As long you're being paid more than you've ever gotten before, just take it and set a new bar for yourself. Do such a great job that it triggers others to invite you to the next thing. (Assuming you even like public speaking.) 
 
-The "Referrable Speaker" is a good and practical book if you are interested in developing this. I like the principles it has. It's not about flashy marketing. It's about creating *one* particularly strong and valuable workshop/presentation.  What you want is each time you do it, it's SO good that 2+ people in the audience refer/book you for the next thing, triggering a snowball that grows as big as you want it to
+The "Referrable Speaker" is a practical book if you are interested in developing this. Not about flashy marketing. It's about creating *one* particularly strong and valuable workshop/presentation.  What you want is each time you do it, it's SO good that 2+ people in the audience refer/book you for the next thing, triggering a snowball that grows as big as you want it to
 https://www.akadrewdavis.com/product/the-referable-speaker-andrew-davis-michael-port
 
 
-I often don't charge at all for Stanford affiliated things (including my magic shows), but depends on setting and prep needed.
+I often don't charge for Stanford affiliated events (including my magic shows). Stanford entities usually can't pay me extra anyway, as it would be considered part of my job as a faculty member. Depends on setting and prep needed.
+
 If they won't name first price, I'll throw out one based on the above structures. But I've learned not to negotiate back and forth once I've hit my acceptance threshold (people will just get annoyed having to haggle, and drop you in favor of someone easier to work with).
 
 
