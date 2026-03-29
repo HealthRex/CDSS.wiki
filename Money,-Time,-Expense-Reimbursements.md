@@ -19,8 +19,10 @@ Many of you are likely broke, with a negative net worth having more (student loa
 
 To achieve financial independence / retire, you need your passive investment income/growth to cover your expenses. A common heuristic is that you can safely withdraw ~4% of your retirement/investment savings per year. To achieve this in ~25 years, do not incur anymore debt and commit 20-25% of your gross income towards building your net worth. 
 
-Home mortgage, business, and education loans can be reasonable exceptions for incurring debt towards something that produces more value over time, while credit cards and car loans are NOT.
+Home mortgage, business, and education loans can be reasonable exceptions for incurring debt towards something that produces more value over time, while credit cards and car loans are not.
 https://www.whitecoatinvestor.com/how-to-think-about-debt/
+
+### Savings and Investing Prioritization Steps
 
 Building your net worth can mean paying down debt, saving cash, or investing. If you're not sure which one to do next, these frameworks offer some simple and reasonable guidance. Though ultimately it's the _total amount_ of margin that you put towards any of these steps that matters more. 
 
@@ -39,12 +41,12 @@ https://www.bogleheads.org/wiki/Prioritizing_investments
 Denser guide covers more scenarios and decision points. 
 https://www.reddit.com/r/personalfinance/wiki/commontopics/
 
-1 - Emergency Fund (3-6 months living expenses in cash / savings)
-2 - Employer Match (free money)
-3 - High-Interest Debt (>6% Interest)
-4 - Roth IRA / Tax-Advantaged (e.g., 401k/403b) Investing
-5 - Regular Taxable Brokerage/Investing
-6 - Low-Interest Dept Optimization
+1. Emergency Fund (3-6 months living expenses in cash / savings) 
+1. Employer Match (free money) 
+1. High-Interest Debt (>6% Interest) 
+1. Roth IRA / Tax-Advantaged (e.g., 401k/403b) Investing 
+1. Regular Taxable Brokerage/Investing 
+1. Low-Interest Dept Optimization 
 
 
 ### Broader FAQ
@@ -63,6 +65,8 @@ Covers a good range of other questions such as...
 - What should I invest in? 
   - If you have no idea as a trainee, at least just max out your Roth IRA every year and buy a low expense ratio total stock market index fund or target date retirement fund and forget about it. You can revisit and get fancier once you're out of training and earning more income to think about, but getting fancier is actually LESS likely to yield a better result.
     https://youtu.be/mW0HdLFXhRQ
+- What are common mistakes people make?
+  - Lifestyle inflation, Trying to pick individual stocks, Waiting to "learn more" before investing, Panic selling during downturns, Overbuying house/car early
 - Should I buy a house?
   - As a trainee, almost certainly not. Even after you graduate and starting getting your first big paychecks, probably not immediately. There's enough likelihood you will move or change jobs shortly after starting your first one such that you should be sure you're going to stay in one place for many years before buying (otherwise you'll lose too much to the transaction costs of buying and selling property). Note that this doesn't mean you can't live in a house. Just means you may be better off renting frugally first. But you're just throwing away money on rent? True, but you also throw away money on transaction costs, property tax, mortgage interest, repairs/maintenance and opportunity cost of capital when you own. The money you save on those things could be invested elsewhere instead of your home.
 
@@ -130,7 +134,7 @@ Another colleague invited me to present and chair a conference session out of st
 They offered registration and travel expenses, but at this point, I've largely decided I won't travel without additional fee (takes too much work time otherwise).
 
 I'm making these heuristics up, but some minimums I now look for as of 2025.
-Note that these are for myself. The standards would be completely different for a trainee. 
+Note that these are for myself. The standards would be completely different for a trainee (where getting paid at all, hundreds to thousands is a great place to start). 
 - Local stuff: Free to $1k fine, depending on audience
 - Fly somewhere same day, $2-3k
 - Fly somewhere and need to spend a night, $5k
