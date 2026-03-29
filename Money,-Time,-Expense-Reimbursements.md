@@ -151,13 +151,18 @@ From their perspective, if you deliver a high-value session for 100 people, the 
 At this point, I'm pricing at a level so that some people will say no. I've been doing so many talks such that the travel has been too exhausting and impeding regular work.
 Early on, price may be less important than getting booked to gain the experience to refine your product (presentation). As long you're being paid more than you've ever gotten before, just take it and set a new bar for yourself. Do such a great job that it triggers others to invite you to the next thing. (Assuming you even like public speaking.) 
 
+If they won't name first price, I'll throw out one based on the above structures. But I've learned not to negotiate back and forth once I've hit my acceptance threshold (people will just get annoyed having to haggle, and drop you in favor of someone easier to work with).
+
+
+
 The "Referrable Speaker" is a practical book if you are interested in developing this. Not about flashy marketing. It's about creating *one* particularly strong and valuable workshop/presentation.  What you want is each time you do it, it's SO good that 2+ people in the audience refer/book you for the next thing, triggering a snowball that grows as big as you want it to
 https://www.akadrewdavis.com/product/the-referable-speaker-andrew-davis-michael-port
 
+I often don't charge for Stanford affiliated events (including my magic shows). Stanford entities usually can't pay me extra anyway, as it would be considered part of my job as a faculty member. Depends on setting and prep needed. 
 
-I often don't charge for Stanford affiliated events (including my magic shows). Stanford entities usually can't pay me extra anyway, as it would be considered part of my job as a faculty member. Depends on setting and prep needed.
+If you consider education (both to students and to society) as part of a professional mission, then the goal is not to maximize income. 
+It is instead to make deliberate choices about how to allocate the scarce and valuable resource of your time and expertise.
 
-If they won't name first price, I'll throw out one based on the above structures. But I've learned not to negotiate back and forth once I've hit my acceptance threshold (people will just get annoyed having to haggle, and drop you in favor of someone easier to work with).
 
 
 
