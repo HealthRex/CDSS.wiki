@@ -16,9 +16,9 @@ The above should be enough to work with deidentified data in our mining-clinical
 - "Group 7: IRB BioMed/GCP Research (All Medical Investigators and Staff)"
 3. Email a link to the Completion Certificate to jonc101@stanford.edu or admin (subject: Biomedical Responsible Conduct of Research Certificate).
 
-### STARS HIPAA Training
-1. Complete the self-paced course on HIPAA/Protecting Patient Privacy and HIPAA Privacy for Researchers.
-2. Email a copy of your completion certificate to jonc101@stanford.edu or admin
+### [STARS HIPAA Training Certification](https://privacy.stanford.edu/training/hipaa-trainingprotecting-patient-privacy)
+1. Complete these self-paced courses:  [HIPAA/Protecting Patient Privacy](https://axess.sahr.stanford.edu/group/guest/stars?psft_src=%2FEMPLOYEE%2FELM%2Fc%2FLM_SS_LEARNING.LM_BROWSE_LEARNER.GBL%3Ftype%3DCOURSE%26code%3DPRIV-2025) and [HIPAA Privacy For Researchers](https://starsexpress.stanford.edu/index.html?ref=LM_SS_LEARNING.LM_BROWSE_LEARNER.GBL&type=COURSE&code=CLIN-2025).
+2. Email the copies of your completion certificates to jonc101@stanford.edu or admin
 
 ### Health Data Protection / Hard Drive Encryption
 - Any computers you use to work on health data must be encrypted. This is usually a transparent option that is easy to turn on in the background and is generally a good idea anyway in case your computer gets lost or stolen.
