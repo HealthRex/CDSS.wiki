@@ -17,7 +17,7 @@ The above should be enough to work with deidentified data in our mining-clinical
 3. Email a link to the Completion Certificate to jonc101@stanford.edu or admin (subject: Biomedical Responsible Conduct of Research Certificate).
 
 ### STARS HIPAA Training
-1. Complete the self-paced course on HIPAA/Protecting Patient Privacy.
+1. Complete the self-paced course on HIPAA/Protecting Patient Privacy and HIPAA Privacy for Researchers.
 2. Email a copy of your completion certificate to jonc101@stanford.edu or admin
 
 ### Health Data Protection / Hard Drive Encryption
