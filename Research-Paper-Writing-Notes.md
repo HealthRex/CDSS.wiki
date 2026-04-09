@@ -426,7 +426,7 @@ The content is solely the responsibility of the authors and does not necessarily
 Jonathan H. Chen 
 - Co-founder of Reaction Explorer LLC that develops and licenses organic chemistry education software.
 - Paid medical expert witness fees from Elite Experts.
-- Paid one-time honoraria or travel expenses for invited presentations by insitro, General Reinsurance Corporation, AASCIF, and other industry conferences, academic institutions, and health systems.
+- Paid one-time honoraria or travel expenses for invited presentations by insitro, General Reinsurance Corporation, AASCIF, R1RCM, and other industry conferences, academic institutions, and health systems.
 
 # Preparing IRB protocols
 
