@@ -410,6 +410,7 @@ https://x.com/jyx_su/status/1791515982080675988
 Be sure to acknowledge any funding sources in paper. They specifically look for their grant numbers when compiling reports on measurable outputs. Usually add a disclaimer here as well. For example:
 
 Dr. Chen has received research funding support in part by 
+- ARPA-H PACT: Physician-AI Collaboration Teaming
 - NIH/National Institute of Allergy and Infectious Diseases (1R01AI17812101)
 - NIH-NCATS-Clinical & Translational Science Award (UM1TR004921)
 - Stanford Bio-X Interdisciplinary Initiatives Seed Grants Program (IIP) [R12] [JHC]
