@@ -418,6 +418,7 @@ Dr. Chen has received research funding support in part by
 - Stanford RAISE Health Seed Grant 2024
 - Josiah Macy Jr. Foundation (AI in Medical Education)
 - Stanford CARE AI Scholar Fellowship
+- Stanford Clinical Excellence Research Center
 
 This research used data or services provided by STARR, STAnford medicine Research data Repository,” a clinical data warehouse containing live Epic data from Stanford Health Care (SHC), the University Healthcare Alliance (UHA) and Packard Children’s Health Alliance (PCHA) clinics and other auxiliary data from Hospital applications such as radiology PACS. The STARR platform is developed and operated by Stanford Medicine Research IT team and is made possible by Stanford School of Medicine Research Office. 
 
