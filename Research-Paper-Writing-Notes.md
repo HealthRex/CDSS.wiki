@@ -415,7 +415,6 @@ Dr. Chen has received research funding support in part by
 - NIH-NCATS-Clinical & Translational Science Award (UM1TR004921)
 - Stanford Bio-X Interdisciplinary Initiatives Seed Grants Program (IIP) [R12] [JHC]
 - NIH/Center for Undiagnosed Diseases at Stanford (U01 NS134358)
-- Stanford RAISE Health Seed Grant 2024
 - Josiah Macy Jr. Foundation (AI in Medical Education)
 - Stanford CARE AI Scholar Fellowship
 - Stanford Clinical Excellence Research Center
