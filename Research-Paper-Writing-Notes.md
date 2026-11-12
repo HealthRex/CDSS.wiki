@@ -418,6 +418,7 @@ Dr. Chen has received research funding support in part by
 - Josiah Macy Jr. Foundation (AI in Medical Education)
 - Stanford CARE AI Scholar Fellowship
 - Stanford Clinical Excellence Research Center
+- Google
 
 This research used data or services provided by STARR, STAnford medicine Research data Repository,” a clinical data warehouse containing live Epic data from Stanford Health Care (SHC), the University Healthcare Alliance (UHA) and Packard Children’s Health Alliance (PCHA) clinics and other auxiliary data from Hospital applications such as radiology PACS. The STARR platform is developed and operated by Stanford Medicine Research IT team and is made possible by Stanford School of Medicine Research Office. 
 
@@ -427,7 +428,7 @@ The content is solely the responsibility of the authors and does not necessarily
 Jonathan H. Chen 
 - Co-founder of Reaction Explorer LLC that develops and licenses organic chemistry education software.
 - Paid medical expert witness fees via Elite Experts.
-- Paid one-time honoraria or travel expenses for invited presentations by Pfizer, insitro, General Reinsurance Corporation, AASCIF, R1RCM, and other industry conferences, academic institutions, and health systems.
+- Paid one-time honoraria or travel expenses for invited presentations by AbbVie, Pfizer, insitro, General Reinsurance Corporation, AASCIF, R1RCM, and other industry conferences, academic institutions, and health systems.
 
 # Preparing IRB protocols
 
