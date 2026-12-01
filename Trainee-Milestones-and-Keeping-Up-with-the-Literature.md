@@ -1,3 +1,24 @@
+Heuristics to guide directions and goals for trainees (graduate students and post-doctoral fellows).
+
+## Doctoral Students
+Adapted from a version Nigam Shah produced for his lab.
+| Year | Research Milestones | Competencies |
+| --- | --- | --- |
+| **Y1** | Complete rotations, choose a lab, and develop a conference paper. | Read a paper closely enough to explain what the evidence supports, where it falls short, and what you would test next. |
+| **Y2** | Pass qualifying exams, choose a research direction, and complete execution of one (review) paper. | Know the key papers, the people doing the work, and the major debates in your chosen area. Explain where your work fits. |
+| **Y3** | Produce results for at least one dissertation aim and develop one journal paper that includes more independent design. | Name the three most important open research problems in your field and explain why they matter. |
+| **Y4** | Lay out the experiments needed to complete your remaining aims. Review manuscripts for journals. | Identify adjacent areas where it would be valuable to build expertise and explain what questions you could pursue there. |
+| **Y5** | Write and defend your dissertation. Develop two journal papers from your thesis work. | Explain what your dissertation adds to the field, which questions it leaves open, and what you would pursue next. |
+
+
+## Postdoctoral Fellows
+
+| Year | Research Milestones | Competencies |
+| --- | --- | --- |
+| **Y1** | Get up to speed with the lab’s technical infrastructure and use it to lead one or two compelling projects through first-author publication.<br><br>Earn acceptance for an oral or other public presentation of your research, then attend and present it.<br><br>Build out additional infrastructure (e.g., code, data, protocols) that can be reused by others. | Track academic and industry trends. Make a case for which research areas are likely to matter, which skills are worth developing, and which questions at the frontier are still unanswered. <br><br>Project management to navigate people and resources and work to successful completion of work, including contributing to teammates’ projects in ways that help meet funded project aims. |
+| **Y2+** | Start, execute, and finish your own projects and papers with faculty guidance. Own the day-to-day work and follow-through.<br><br>Supervise and mentor junior team members, such as master’s students, through projects they lead and papers they can call their own.<br><br>Independently write a six-page research proposal in a new area. Define the aims and scope, present preliminary data, identify collaborators, and put together a project plan and budget. | Identify credible funding opportunities and industry roles where you could pursue your research. Explain which are worth pursuing and why.<br><br>Teach a complex topic or method clearly enough that teammates can explain it and apply it in their own work. Build collaborations where you contribute meaningfully to teammates’ projects and bring their expertise into yours.<br><br>Provide substantive peer review for journals or conferences. Build visibility in your field by presenting and discussing your work with researchers outside the lab and developing relationships with people working on related problems.<br><br>Manage conflicts and reconcile competing needs and demands across team members and personnel that results in win-wins. |
+
+
 ## Primer Reading and Videos
 
 Below are good foundational readings, videos, and thoughts into the nature of medicine and technology and data, but lab directions have grown beyond some of these themes as of 2026.
