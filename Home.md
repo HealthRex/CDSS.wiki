@@ -28,12 +28,13 @@ Once you have the School of Medicine badge, bring this to admin (Chris) along wi
 - Sign-up for direct deposit (pay) in[ Axess](https://axess.sahr.stanford.edu/)
 
 # Expectations
-- Regular check-in (phone or in person) with Jonathan (generally every 1-2 weeks). Even if my meeting calendar looks full, you can request and I'll make extra time if you need support. This is much better than not asking for help, and then flailing afterwards.
+- For regular team members contributing 10+ hours per week into our shared goals. If you're putting in <10 hours per week, question whether it's worth the overhead to keep track.
+- Regular check-in (generally every 1-2 weeks) with Jonathan or a supervising senior team member. Even if my meeting calendar looks full, you can request and I'll make extra time if you need support. This is much better than not asking for help, and then flailing afterwards.
 
 - If you're unclear what the expectations are, work together to clarify. If we have different ideas of what the expectations are, or if you know what they are and decide not to follow through with them, expect disaster.
 - If you're running into roadblocks or challenges in work, that is normal and will be glad if you communicate about them so we can figure out how to resolve them. If you let time pass without meaningful progress or communication on planned work (i.e., flake out), that is what people get fired for. 
 
-- Weekly (Monday) updates to Slack on your personal Goals, Accomplishments, Objectives, Issues, and Miscellania
+- Weekly (or at least monthly) updates to Slack on your personal Goals, Accomplishments, Objectives, Issues, and Miscellania
   - Goals: Months to years. Often helpful to frame these as a paper or conference submission, with a due date to aim for.
   - Accomplishments: What did you get done in the past week?
   - Objectives: What do you plan to get done in the next week? Even better to schedule milestones for the next 10 weeks.
