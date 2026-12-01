@@ -1,3 +1,11 @@
+## Primer Reading and Videos
+
+Below are good foundational readings, videos, and thoughts into the nature of medicine and technology and data, but lab directions have grown beyond some of these themes as of 2026.
+The general tips on keeping up with reading and foundational understanding can still be useful.
+Review key publications, reviews, podcasts, presentations, and more coming out of the lab should give a good sense of directions to follow.
+https://www.healthrexlab.com/research
+
+
 Collection of some primer reading and videos to spark some ideas of things to work on.
 (Besides of course the group's own publications and videos.)
 
