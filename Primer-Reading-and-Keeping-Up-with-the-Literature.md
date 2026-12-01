@@ -5,6 +5,10 @@ The general tips on keeping up with reading and foundational understanding can s
 Review key publications, reviews, podcasts, presentations, and more coming out of the lab should give a good sense of directions to follow.
 https://www.healthrexlab.com/research
 
+Good project for new team members can be writing an invited review article.
+You'd have to do a bunch of reading on the field to gain context anyway.
+Invited review option leads to near guaranteed accepted publication.
+
 
 Collection of some primer reading and videos to spark some ideas of things to work on.
 (Besides of course the group's own publications and videos.)
