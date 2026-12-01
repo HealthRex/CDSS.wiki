@@ -1,3 +1,10 @@
+Below is out of date as of 2026.
+All are appropriate bases in our underlying tech stack, but most team members are using officially sanctioned Codex or other tools for privacy-compliant building and evaluation.
+Lots of flux in that area presently, so hard to write down best practices here that are changing every couple months.
+For now, may need to connect with senior team members for setup guidance until more can be formally documented.
+
+
+
 Primary tech stack includes
 - Python (scipy, pandas, scikit-learn, matplotlib)
 - R for certain statistical analyses (e.g., propensity score matching)
