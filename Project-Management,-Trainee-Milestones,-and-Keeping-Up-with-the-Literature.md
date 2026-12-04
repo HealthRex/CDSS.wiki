@@ -8,7 +8,7 @@ Making it more explicit here if you want your project to be taken seriously with
 - [ ] **Named Slack channel** for day-to-day coordination.
 - [ ] **Shared (Google) Doc** for meeting notes, decisions, and action items. Put links to the Drive folder, Slack channel, and GitHub repo at the top so anyone joining the project knows where to start.
 - [ ] **GitHub repo** if the project has a codebase.
-- [ ] **Working Meeting Cadence.** Weekly is a reasonable default while the team is actively coordinating work or making decisions. If meetings mostly consist of status updates, move those updates to Slack and meet when there’s something to work through.
+- [ ] **Working Meeting Cadence.** Weekly is a reasonable default while the team is actively coordinating work or making decisions. Have link to the shared Doc + folder in the Calendar invite. If meetings mostly consist of status updates, move those updates to Slack and meet when there’s something to work through.
 
 - [ ] **Identity** State and clarify Project Goal/Objective. Identify expected project leads/ anchor "first" authors who will drive work forward and responsible faculty investigator. Revisit authorship expectations as the scope or contributions change, but these need discussion with faculty leads to avoid post-hoc conflict.
 
