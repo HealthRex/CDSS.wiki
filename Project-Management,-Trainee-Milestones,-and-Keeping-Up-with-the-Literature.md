@@ -1,3 +1,24 @@
+# Project Management Best Practices Checklist
+As ideas turn into real projects that teams of >1 person is working on, some best practices we've largely been doing ad hoc.
+Making it more explicit here if you want your project to be taken seriously with a greater chance of success.
+
+## Set up the project
+
+- [ ] **Shared (Google) Drive folder** for project documents and artifacts.
+- [ ] **Named Slack channel** for day-to-day coordination.
+- [ ] **Shared (Google) Doc** for meeting notes, decisions, and action items. Put links to the Drive folder, Slack channel, and GitHub repo at the top so anyone joining the project knows where to start.
+- [ ] **GitHub repo** if the project has a codebase.
+- [ ] **Working Meeting Cadence.** Weekly is a reasonable default while the team is actively coordinating work or making decisions. If meetings mostly consist of status updates, move those updates to Slack and meet when there’s something to work through.
+
+- [ ] **Identity** State and clarify Project Goal/Objective. Identify expected project leads/ anchor "first" authors who will drive work forward and responsible faculty investigator. Revisit authorship expectations as the scope or contributions change, but these need discussion with faculty leads to avoid post-hoc conflict.
+
+## Add issue tracking when it helps
+
+- [ ] **Shared doc for small teams.** For projects with fewer than 3-5 core contributors, a running doc is often enough.
+- [ ] **GitHub Issues if harder to track.** Signals include multiple parallel workstreams, missed handoffs, or needing a meeting just to figure out what’s open.
+- [ ] **Add a GitHub Project when the team needs a shared view across issues, owners, and milestones.**
+
+
 Heuristics to guide directions and goals for trainees (graduate students and post-doctoral fellows).
 
 ## Doctoral Students
