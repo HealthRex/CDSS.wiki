@@ -414,6 +414,7 @@ Dr. Chen has received research funding support in part by
 - NIH/National Institute of Allergy and Infectious Diseases (1R01AI17812101)
 - NIH-NCATS-Clinical & Translational Science Award (UM1TR004921)
 - Stanford Bio-X Interdisciplinary Initiatives Seed Grants Program (IIP) [R12] [JHC]
+- NIH/National Cancer Institute (1R37CA303148)
 - NIH/Center for Undiagnosed Diseases at Stanford (U01 NS134358)
 - Josiah Macy Jr. Foundation (AI in Medical Education)
 - Stanford CARE AI Scholar Fellowship
