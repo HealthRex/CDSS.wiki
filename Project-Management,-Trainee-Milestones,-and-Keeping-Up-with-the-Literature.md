@@ -1,6 +1,6 @@
 # Project Management Best Practices Checklist
-As ideas turn into real projects that teams of >1 person is working on, some best practices we've largely been doing ad hoc.
-Making it more explicit here if you want your project to be taken seriously with a greater chance of success.
+As ideas turn into real projects that teams of >1 person are working on, there are best practices we've largely been doing ad hoc.
+Worth being more systematic and explicit about it if you want your project to be taken seriously with a greater chance of success.
 
 ## Set up the project
 
@@ -10,7 +10,7 @@ Making it more explicit here if you want your project to be taken seriously with
 - [ ] **GitHub repo** if the project has a codebase.
 - [ ] **Working Meeting Cadence.** Weekly is a reasonable default while the team is actively coordinating work or making decisions. Have link to the shared Doc + folder in the Calendar invite. If meetings mostly consist of status updates, move those updates to Slack and meet when there’s something to work through.
 
-- [ ] **Identity** State and clarify Project Goal/Objective. Identify expected project leads/ anchor "first" authors who will drive work forward and responsible faculty investigator. Revisit authorship expectations as the scope or contributions change, but these need discussion with faculty leads to avoid post-hoc conflict.
+- [ ] **Identity** State and clarify Project Goal/Objective. Identify expected project leads/ anchor "first" authors who will drive work forward and responsible faculty investigator. Revisit authorship expectations if the scope or contributions change, but these need discussion with faculty leads to avoid post-hoc conflict.
 
 ## Add issue tracking when it helps
 
