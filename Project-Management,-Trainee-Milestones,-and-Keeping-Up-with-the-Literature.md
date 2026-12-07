@@ -68,6 +68,8 @@ Collection of some primer reading and videos to spark some ideas of things to wo
   Older video just before ACA was passed, but paints a compelling (if grim) picture of how nasty the problems in healthcare can be.
 
 ## Reviews
+- [Generative AI and Clinical Reasoning](https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2857047)
+  Basic review of concepts and state of medical AI reasoning in 2026.
 - [Best Care at Lower Cost - The Path to Continuously Learning Health Care in America](https://www.nap.edu/catalog/13444/best-care-at-lower-cost-the-path-to-continuously-learning)
   In particular, I very much enjoyed Chapter 6 - Generating and Applying Knowledge in Real Time, that motivated much of my early work (very helpful for building Intros and Motivation for papers and proposals).
 - [Is There a High Degree of Scientific Certainty in Modern Medicine?](https://www.scientificamerican.com/article/demand-better-health-care-book/)
@@ -75,12 +77,12 @@ Collection of some primer reading and videos to spark some ideas of things to wo
 - [Google Crash Course on Framing Machine Learning Problems](https://developers.google.com/machine-learning/problem-framing/)
 Not a technical review, but a very nice overview on how to frame problems that are (or are NOT) good to approach with machine learning.
 
-
 - [Demystifying AI in Healthcare](http://digitalhealthcoalition.org/wp-content/uploads/2017/09/ZWEIG2-AI-in-Healthcare_DHC-Midwest-Summit.pdf)
 Pretty good industry report breaking down some of the terminology and credible application dependencies.
 
 ## Miscellaneous / Books
 (I have copies of most of these, if you're interested in browsing)
+- [A Giant Leap: How AI is Transforming Healthcare](https://www.amazon.com/dp/B0F7G3216X?lv=shuf&hvlocphy=9031970) Bob Wachter's book on the wave of change in 2026. A decent chunk is covering history as well, seeing the changes that electronic health records had on medical practice. A good foundation if you need a core understanding of how and why the healthcare system and technology interacts in the ways it (often non-inuititively) does.
 - [Atul Gawande - The Case of the Red Leg](https://books.google.com/books/about/Complications.html?id=6yLE3tU3Gh8C)
   I don't know if there's a free version available, but this particular chapter is a riveting account of some very messy, high-stakes decisions to be made in medicine, with a cursory overview of decision analysis.
 - [Atul Gawande - Cowboys and Pit Crews](https://www.newyorker.com/news/news-desk/cowboys-and-pit-crews)
