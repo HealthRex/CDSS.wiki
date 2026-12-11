@@ -1,9 +1,13 @@
-Below is out of date as of 2026.
-All are appropriate bases in our underlying tech stack, but most team members are using officially sanctioned Codex or other tools for privacy-compliant building and evaluation.
+## Prior Tech Stack
+**[Knowledge Share of HealthRex Lab Tech Stack 2027](https://docs.google.com/document/d/1zWzky-JNGFQMPpofvoJ2yNH69AVDwc507ajlBubKLUM/edit?usp=sharing)**
+
 Lots of flux in that area presently, so hard to write down best practices here that are changing every couple months.
-For now, may need to connect with senior team members for setup guidance until more can be formally documented.
+Connect with senior team members for setup guidance until more can be formally documented.
+Here is a knowledge share document from a graduating PhD student with a summary of much of our advanced tech stack and capabilities as of 2027.
 
 
+
+Below is from 2023-era. The tech stack still exists, but the way we do work has changed a lot. We often don't directly write SQL queries or even Python code anymore, we use agentic tools. Though the below is still useful as a reference so you know what's operating under the hood.
 
 Primary tech stack includes
 - Python (scipy, pandas, scikit-learn, matplotlib)
